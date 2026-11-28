@@ -8,8 +8,17 @@
     <copyright>Stellar Property Group Inc.</copyright>
     <managingEditor>mirsad@stellarpropertygroup.com (Mirsad Cerimovic)</managingEditor>
     <webMaster>mirsad@stellarpropertygroup.com (Mirsad Cerimovic)</webMaster>
-    <lastBuildDate>Fri, 27 Nov 2026 17:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 17:00:00 GMT</lastBuildDate>
     <atom:link href="https://www.stellarpropertygroup.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What Condo Management Costs in Chicago — and What Drives the Fee</title>
+      <link>https://www.stellarpropertygroup.com/blog/chicago-condo-management-cost</link>
+      <guid isPermaLink="true">https://www.stellarpropertygroup.com/blog/chicago-condo-management-cost</guid>
+      <pubDate>Sat, 28 Nov 2026 17:00:00 GMT</pubDate>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Mirsad Cerimovic, CAM, CMCA, AMS</dc:creator>
+      <category>Choosing Management</category>
+      <description>How Chicago condo and HOA management fees are built and how to compare proposals. Starting at $30 per unit per month, everything included, with no extra fees.</description>
+    </item>
     <item>
       <title>Resale Disclosure Fees and Deadlines in Illinois: Condo vs. HOA</title>
       <link>https://www.stellarpropertygroup.com/blog/illinois-resale-disclosure-fees-turnaround</link>
@@ -180,15 +189,6 @@
       <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Mirsad Cerimovic, CAM, CMCA, AMS</dc:creator>
       <category>Illinois Association Law</category>
       <description>The new Illinois collection policy law lists what the policy must cover but leaves the hard choices to the board. Five decisions to settle before Jan. 1, 2027.</description>
-    </item>
-    <item>
-      <title>Illinois Condo Boards Must Have an Accessible Parking Policy</title>
-      <link>https://www.stellarpropertygroup.com/blog/illinois-condo-accessible-parking-policy</link>
-      <guid isPermaLink="true">https://www.stellarpropertygroup.com/blog/illinois-condo-accessible-parking-policy</guid>
-      <pubDate>Tue, 10 Nov 2026 17:00:00 GMT</pubDate>
-      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Mirsad Cerimovic, CAM, CMCA, AMS</dc:creator>
-      <category>Board Operations</category>
-      <description>Section 18.12 of the Illinois Condominium Property Act requires every condo board to adopt an accessible parking policy with a review period under 45 days.</description>
     </item>
   </channel>
 </rss>

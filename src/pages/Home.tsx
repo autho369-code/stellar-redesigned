@@ -5,6 +5,7 @@ import { Helmet } from 'react-helmet-async';
 import { Phone, ArrowRight, ArrowUpRight, Plus, Building, Building2, Home as HomeIcon, Fence, Check } from 'lucide-react';
 import ProposalStarter from '../components/ProposalStarter';
 import KenmoreCard from '../components/KenmoreCard';
+import LeadFormSection from '../components/LeadFormSection';
 import ReviewCards from '../components/ReviewCards';
 import { brand } from '../brand/brand.config';
 import { includedServices } from '../data/pricing';
@@ -276,7 +277,7 @@ export default function Home() {
             backgroundSize: '96px 96px',
           }}
         />
-        <div className="relative max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 pt-24 sm:pt-32 lg:pt-36 pb-14 lg:pb-16">
+        <div className="relative max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 pt-24 sm:pt-28 lg:pt-32 pb-10 lg:pb-12">
           <div className="grid lg:grid-cols-12 gap-12 lg:gap-12 items-center">
             <div className="lg:col-span-7">
               <p className="eyebrow text-gold-300 mb-6 flex items-center gap-4">
@@ -287,6 +288,13 @@ export default function Home() {
               <h1 className="font-display font-light text-[2.4rem] leading-[1.08] sm:text-5xl lg:text-[3.5rem] lg:leading-[1.07] text-paper mb-7 text-balance">
                 Condo and HOA management in Chicago, from ${business.priceFrom} per unit a month.
               </h1>
+
+              {/* Proof above the fold: the same figures and wording as the trust bar. */}
+              <ul aria-label="At a glance" className="mb-6 flex flex-wrap gap-x-5 gap-y-1.5 text-sm font-medium text-gold-300">
+                <li>{`${brand.stats.associationsDisplay} associations · about ${brand.stats.residencesDisplay} residences`}</li>
+                <li>{RETENTION.replace(/^./, (c) => c.toUpperCase())}</li>
+                <li>Illinois-licensed · CAI member</li>
+              </ul>
 
               <p className="text-lg text-paper/75 font-light leading-relaxed mb-5 max-w-xl">
                 {`A flat fee starting at $${business.priceFrom} per unit per month, ${business.priceTerms}. Your board gets a dedicated manager, monthly board-ready financials, and one phone number that answers building emergencies 24/7.`}
@@ -331,16 +339,16 @@ export default function Home() {
       <TrustBar />
 
       {/* ── 2. Proof: three Google reviews ───────────────────── */}
-      <section className="py-14 lg:py-16 bg-paper" aria-labelledby="home-proof">
+      <section className="py-10 lg:py-10 bg-paper" aria-labelledby="home-proof">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
-          <div className="max-w-3xl mb-9">
+          <div className="max-w-3xl mb-7">
             <Eyebrow>In Their Words</Eyebrow>
             <h2 id="home-proof" className="font-display font-light text-4xl lg:text-[2.75rem] text-ink leading-[1.08]">
               Boards that raised their <em className="font-medium text-gold-600">standard.</em>
             </h2>
           </div>
 
-          <ReviewCards placement="home-proof" />
+          <ReviewCards placement="home-proof" compact />
           <p className="mt-4 text-[15px]">
             <Link to="/reviews" className="text-gold-600 underline underline-offset-4 hover:text-ink">
               Share your experience
@@ -350,20 +358,20 @@ export default function Home() {
       </section>
 
       {/* ── 3. Who we manage ─────────────────────────────────── */}
-      <section className="py-14 lg:py-16 bg-white border-y border-slate-200" aria-labelledby="home-who">
+      <section className="py-10 lg:py-10 bg-white border-y border-slate-200" aria-labelledby="home-who">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
-          <div className="max-w-3xl mb-9">
+          <div className="max-w-3xl mb-7">
             <Eyebrow>Who We Manage</Eyebrow>
             <h2 id="home-who" className="font-display font-light text-4xl lg:text-[2.75rem] text-ink leading-[1.08]">
               Community associations only.
             </h2>
           </div>
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="-mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-3 sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-5 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-4">
             {buildingTypes.map(({ icon: Icon, title, desc, href }) => (
               <Link
                 key={href}
                 to={href}
-                className="group flex flex-col rounded-[var(--radius-lg)] border border-line bg-paper p-7 transition-shadow duration-300 hover:shadow-card"
+                className="group flex w-[80%] shrink-0 snap-start flex-col rounded-[var(--radius-lg)] border border-line bg-paper p-6 transition-shadow duration-300 hover:shadow-card sm:w-auto"
               >
                 <Icon className="w-8 h-8 text-gold-600 mb-5" strokeWidth={1.5} aria-hidden />
                 <h3 className="font-display text-xl text-ink mb-3">{title}</h3>
@@ -378,17 +386,17 @@ export default function Home() {
       </section>
 
       {/* ── 4. Why boards switch to us ───────────────────────── */}
-      <section className="py-14 lg:py-16 bg-ink text-paper" aria-labelledby="home-why">
+      <section className="py-10 lg:py-10 bg-ink text-paper" aria-labelledby="home-why">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
-          <div className="max-w-3xl mb-9">
+          <div className="max-w-3xl mb-7">
             <Eyebrow light>The Difference</Eyebrow>
             <h2 id="home-why" className="font-display font-light text-4xl lg:text-[2.75rem] leading-[1.08]">
               Why boards switch to us.
             </h2>
           </div>
 
-          <div className="grid gap-px overflow-hidden rounded-[var(--radius-lg)] bg-paper/15 md:grid-cols-2">
-            <div className="bg-ink p-7 lg:p-8">
+          <div className="-mx-5 flex snap-x snap-mandatory gap-3 overflow-x-auto px-5 pb-3 md:mx-0 md:grid md:gap-px md:overflow-hidden md:rounded-[var(--radius-lg)] md:bg-paper/15 md:px-0 md:pb-0 md:grid-cols-2 xl:grid-cols-4">
+            <div className="w-[85%] shrink-0 snap-start rounded-[var(--radius-lg)] border border-paper/15 bg-ink p-6 md:w-auto md:rounded-none md:border-0 lg:p-7">
               <h3 className="font-display text-2xl mb-4">Not another national management firm.</h3>
               <p className="text-paper/75 font-light leading-relaxed mb-6">
                 The chains manage by volume — thousands of doors, one playbook.
@@ -401,7 +409,7 @@ export default function Home() {
               </Link>
             </div>
 
-            <div className="bg-ink p-7 lg:p-8">
+            <div className="w-[85%] shrink-0 snap-start rounded-[var(--radius-lg)] border border-paper/15 bg-ink p-6 md:w-auto md:rounded-none md:border-0 lg:p-7">
               <div className="flex items-center gap-4 mb-4">
                 <img
                   src="/images/mirsad-cerimovic.jpg"
@@ -427,7 +435,7 @@ export default function Home() {
               </Link>
             </div>
 
-            <div className="bg-ink p-7 lg:p-8">
+            <div className="w-[85%] shrink-0 snap-start rounded-[var(--radius-lg)] border border-paper/15 bg-ink p-6 md:w-auto md:rounded-none md:border-0 lg:p-7">
               <h3 className="font-display text-2xl mb-4">One platform. Two experiences.</h3>
               <p className="text-paper/75 font-light leading-relaxed mb-6">
                 Powered by AppFolio — role-based access that gives boards command
@@ -446,7 +454,7 @@ export default function Home() {
               </a>
             </div>
 
-            <div className="bg-ink p-7 lg:p-8">
+            <div className="w-[85%] shrink-0 snap-start rounded-[var(--radius-lg)] border border-paper/15 bg-ink p-6 md:w-auto md:rounded-none md:border-0 lg:p-7">
               <h3 className="font-display text-2xl mb-4">{brand.contracts.line}.</h3>
               <p className="text-paper/75 font-light leading-relaxed mb-6">
                 A flat fee, {business.priceTerms}. It is never a percentage of
@@ -470,7 +478,7 @@ export default function Home() {
       </section>
 
       {/* ── 5 + 6. How a switch works, and the price ─────────── */}
-      <section className="py-14 lg:py-16 bg-paper" aria-labelledby="home-offer">
+      <section className="py-10 lg:py-10 bg-paper" aria-labelledby="home-offer">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
           <div className="grid lg:grid-cols-12 gap-12 lg:gap-14 items-start">
             <div className="lg:col-span-5">
@@ -538,42 +546,10 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── Where We Manage ─────────────────────────────────────
-          Crawlable links from the highest-authority page to the area hubs.
-          Glenview leads: it is the flagship North Shore market. */}
-      <section className="py-12 lg:py-14 bg-white">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
-          <Eyebrow>Where We Manage</Eyebrow>
-          <h2 className="font-display font-light text-3xl lg:text-4xl text-ink leading-tight mb-8 text-balance">
-            Chicago neighborhoods and the North Shore.
-          </h2>
-          <div className="flex flex-wrap gap-3">
-            {[
-              { name: 'Glenview', href: '/property-management-glenview' },
-              { name: 'North Shore', href: '/property-management-north-shore' },
-              { name: 'Evanston', href: '/property-management-evanston' },
-              { name: 'Wilmette', href: '/property-management-wilmette' },
-              { name: 'Northbrook', href: '/property-management-northbrook' },
-              { name: 'Chicago', href: '/property-management-chicago' },
-              { name: 'Lincoln Park', href: '/property-management-lincoln-park' },
-              { name: 'Lakeview', href: '/property-management-lakeview' },
-              { name: 'Edgewater', href: '/property-management-edgewater' },
-            ].map(({ name, href }) => (
-              <Link key={href} to={href} className="border border-slate-200 bg-paper px-5 py-2.5 text-sm text-ink hover:border-gold-400 hover:text-gold-600 transition-colors">
-                {name}
-              </Link>
-            ))}
-            <Link to="/service-areas" className="inline-flex items-center gap-2 px-5 py-2.5 text-sm text-gold-600 hover:text-gold-500">
-              All service areas <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
-        </div>
-      </section>
-
       {/* ── 8. Board resources ───────────────────────────────── */}
-      <section className="py-14 lg:py-16 bg-paper border-t border-slate-200" aria-labelledby="home-resources">
+      <section className="py-10 lg:py-10 bg-paper border-t border-slate-200" aria-labelledby="home-resources">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
-          <div className="max-w-3xl mb-9">
+          <div className="max-w-3xl mb-7">
             <Eyebrow>Board Resources</Eyebrow>
             <h2 id="home-resources" className="font-display font-light text-4xl lg:text-[2.75rem] text-ink leading-[1.08]">
               Guides and tools for your board.
@@ -615,13 +591,39 @@ export default function Home() {
               </Link>
             </div>
           </div>
+          {/* Where we manage: crawlable links from the highest-authority page to the area hubs. Glenview leads: flagship North Shore market. */}
+          <div className="mt-10 border-t border-slate-200 pt-8">
+            <h3 className="font-display font-light text-2xl lg:text-3xl text-ink leading-tight mb-5 text-balance">
+              Chicago neighborhoods and the North Shore.
+            </h3>
+            <div className="flex flex-wrap gap-3">
+            {[
+              { name: 'Glenview', href: '/property-management-glenview' },
+              { name: 'North Shore', href: '/property-management-north-shore' },
+              { name: 'Evanston', href: '/property-management-evanston' },
+              { name: 'Wilmette', href: '/property-management-wilmette' },
+              { name: 'Northbrook', href: '/property-management-northbrook' },
+              { name: 'Chicago', href: '/property-management-chicago' },
+              { name: 'Lincoln Park', href: '/property-management-lincoln-park' },
+              { name: 'Lakeview', href: '/property-management-lakeview' },
+              { name: 'Edgewater', href: '/property-management-edgewater' },
+            ].map(({ name, href }) => (
+              <Link key={href} to={href} className="border border-slate-200 bg-paper px-5 py-2.5 text-sm text-ink hover:border-gold-400 hover:text-gold-600 transition-colors">
+                {name}
+              </Link>
+            ))}
+            <Link to="/service-areas" className="inline-flex items-center gap-2 px-5 py-2.5 text-sm text-gold-600 hover:text-gold-500">
+              All service areas <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
+          </div>
         </div>
       </section>
 
       {/* ── FAQ ──────────────────────────────────────────────── */}
-      <section className="py-14 lg:py-16 bg-ivory-100 border-t border-slate-200">
+      <section className="py-10 lg:py-10 bg-ivory-100 border-t border-slate-200">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
-          <div className="max-w-3xl mb-9">
+          <div className="max-w-3xl mb-7">
             <Eyebrow>Questions, Answered</Eyebrow>
             <h2 className="font-display font-light text-4xl lg:text-[2.75rem] text-ink leading-[1.08]">
               What boards ask us <em className="font-medium text-gold-500">first.</em>
@@ -629,63 +631,40 @@ export default function Home() {
           </div>
 
           <div className="grid items-start lg:grid-cols-2 lg:gap-x-14">
-            {faqs.map(({ q, a }) => (
+            {faqs.slice(0, 8).map(({ q, a }) => (
               <details key={q} className="group border-b border-slate-200">
-                <summary className="flex items-center justify-between gap-6 py-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-                  <h3 className="font-display text-lg text-ink group-open:text-gold-600 transition-colors">{q}</h3>
+                <summary className="flex items-center justify-between gap-6 py-3 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                  <h3 className="font-display text-base lg:text-lg text-ink group-open:text-gold-600 transition-colors">{q}</h3>
                   <Plus className="w-5 h-5 text-gold-500 flex-shrink-0 transition-transform duration-300 group-open:rotate-45" />
                 </summary>
-                <p className="pb-8 text-slate-600 leading-relaxed font-light max-w-3xl">{a}</p>
+                <p className="pb-6 text-slate-600 leading-relaxed font-light max-w-3xl">{a}</p>
               </details>
             ))}
           </div>
+          {faqs.length > 8 && (
+            <details className="group/more mt-4">
+              <summary className="cursor-pointer list-none text-[15px] font-semibold text-gold-600 underline underline-offset-4 [&::-webkit-details-marker]:hidden">
+                More questions ({faqs.length - 8})
+              </summary>
+              <div className="mt-2 grid items-start lg:grid-cols-2 lg:gap-x-14">
+                {faqs.slice(8).map(({ q, a }) => (
+              <details key={q} className="group border-b border-slate-200">
+                <summary className="flex items-center justify-between gap-6 py-3 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                  <h3 className="font-display text-base lg:text-lg text-ink group-open:text-gold-600 transition-colors">{q}</h3>
+                  <Plus className="w-5 h-5 text-gold-500 flex-shrink-0 transition-transform duration-300 group-open:rotate-45" />
+                </summary>
+                <p className="pb-6 text-slate-600 leading-relaxed font-light max-w-3xl">{a}</p>
+              </details>
+                ))}
+              </div>
+            </details>
+          )}
         </div>
       </section>
 
-      {/* ── Final CTA ────────────────────────────────────────── */}
-      <section className="relative py-16 lg:py-[4.5rem] bg-ink text-paper overflow-hidden">
-        <div
-          className="absolute inset-0 opacity-[0.05] pointer-events-none"
-          style={{
-            backgroundImage:
-              'linear-gradient(#f7f5f0 1px, transparent 1px), linear-gradient(90deg, #f7f5f0 1px, transparent 1px)',
-            backgroundSize: '96px 96px',
-          }}
-          aria-hidden
-        />
-
-        <div className="relative max-w-4xl mx-auto px-5 sm:px-8 text-center">
-          <div>
-          <Eyebrow light center>A Private Consultation</Eyebrow>
-          <h2 className="font-display font-light text-4xl sm:text-5xl lg:text-6xl leading-[1.05] mb-7 text-balance">
-            Get your written flat-fee proposal.
-          </h2>
-          <p className="text-paper/75 text-lg font-light leading-relaxed mb-9 max-w-2xl mx-auto">
-            {`Tell us about your building and we send a written proposal${PROPOSAL_TURNAROUND ? ` ${PROPOSAL_TURNAROUND}` : ''}. Pricing starts at $${business.priceFrom} per unit per month, ${business.priceTerms}.`}
-          </p>
-
-          <div className="flex flex-wrap items-center justify-center gap-5">
-            <Link
-              to="/contact?source=home-final"
-              data-proposal-cta="final"
-              data-proposal-page="/"
-              className="group inline-flex items-center gap-3 bg-gold-600 hover:bg-gold-700 text-white font-medium px-10 py-4 transition-colors duration-300 text-sm tracking-wide"
-            >
-              Request a flat-fee proposal
-              <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
-            </Link>
-            <a
-              href={business.phoneHref}
-              data-track-location="cta-end"
-              className="inline-flex items-center gap-3 border border-paper/25 text-paper hover:border-gold-400 hover:text-gold-300 font-medium px-10 py-4 transition-colors duration-300 text-sm tracking-wide"
-            >
-              <Phone className="w-4 h-4" /> Call {business.phoneDisplay}
-            </a>
-          </div>
-
-          </div>
-        </div>
-      </section>
+      {/* ── Final CTA: the three-step proposal form itself (same fields and
+          endpoint as /contact), with the section's original heading and copy. */}
+      <LeadFormSection source="home-form" eyebrow="A Private Consultation" heading="Get your written flat-fee proposal." tone="white" />
     </>
   );
 }

@@ -10,6 +10,7 @@ import { ServiceAreasStrip } from '../../components/seo/ServiceAreasStrip';
 import { ServiceFAQ } from '../../components/seo/ServiceFAQ';
 import { maintenanceCoordinationFaqs } from '../../data/service-faqs';
 import { ServiceSchema } from '../../components/seo/ServiceSchema';
+import LeadFormSection from '../../components/LeadFormSection';
 
 export default function MaintenanceCoordination() {
   const features = [
@@ -215,6 +216,7 @@ export default function MaintenanceCoordination() {
       <ServiceAreasStrip service="maintenance-coordination" />
       <ServiceFAQ items={maintenanceCoordinationFaqs} title="Outages, repairs, and who is responsible." />
       <ReviewSection placement="service-maintenance-coordination" />
+      <LeadFormSection source="service-maintenance-coordination" />
       <CTASection />
     </>
   );

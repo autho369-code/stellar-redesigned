@@ -49,6 +49,7 @@ Also known as Stellar Property Group (legal name: Stellar Property Group Inc.). 
 Newest first; each guide opens with a short answer and ends with its sources.
 
 <!-- latest-guides:start -->
+- [What Condo Management Costs in Chicago — and What Drives the Fee](https://www.stellarpropertygroup.com/blog/chicago-condo-management-cost) (2026-11-28): How Chicago condo and HOA management fees are built and how to compare proposals. Starting at $30 per unit per month, everything included, with no extra fees.
 - [Resale Disclosure Fees and Deadlines in Illinois: Condo vs. HOA](https://www.stellarpropertygroup.com/blog/illinois-resale-disclosure-fees-turnaround) (2026-11-27): Illinois condo 22.1 disclosures: 10 business days, fee capped at $375 adjusted by CPI, $100 rush in 72 hours. HOAs under CICAA 1-35: 30 days, cost-based fee.
 - [Financial-Only vs Full-Service Condo and HOA Management in Chicago](https://www.stellarpropertygroup.com/blog/financial-only-vs-full-service-condo-hoa-management-chicago) (2026-11-26): A Chicago board guide to financial-only vs full-service association management: what each includes, how to compare proposals and when a fuller scope fits.
 - [What a Chicago Condo Management Transition Looks Like: The First 60 Days](https://www.stellarpropertygroup.com/blog/chicago-condo-management-transition-first-60-days) (2026-11-26): What Illinois condo and HOA boards should expect in the first 60 days after they hire a new manager: records, funds, vendors, notices and a clean handoff.
@@ -78,7 +79,6 @@ Newest first; each guide opens with a short answer and ends with its sources.
 - [Chicago Condo Porch and Deck Safety: What Boards of 3-Flats and Courtyard Buildings Should Do](https://www.stellarpropertygroup.com/blog/chicago-condo-porch-deck-safety-board-guide) (2026-11-03): Chicago porch rules for condo boards: when a permit is required, what City inspectors check, the 100 psf live load, and a yearly porch checklist.
 - [Illinois Condo Insurance Deductibles: When Can the Board Charge an Owner?](https://www.stellarpropertygroup.com/blog/illinois-condo-insurance-deductible-charge-owner) (2026-11-02): Section 12(c) of the Illinois Condo Act gives boards three ways to handle a master policy deductible. When an owner can be charged and the hearing step.
 - [Conflicts of Interest on Illinois Association Boards: Contracts With Directors](https://www.stellarpropertygroup.com/blog/illinois-condo-board-conflicts-of-interest) (2026-11-01): Can an Illinois condo or HOA board hire a director’s family business? Section 18(a)(16), CICAA 1-30(b), the 25% rule, owner notice and petitions.
-- [Keeping Reserves Safe: FDIC Limits for Illinois Associations](https://www.stellarpropertygroup.com/blog/illinois-association-reserve-funds-fdic-coverage) (2026-10-31): FDIC insures an association’s deposits up to $250,000 per bank in total, not per owner. How Illinois boards keep reserve funds protected.
 <!-- latest-guides:end -->
 
 ## Owner and resident guides

@@ -11,6 +11,7 @@ import { ServiceAreasStrip } from '../../components/seo/ServiceAreasStrip';
 import { ServiceFAQ } from '../../components/seo/ServiceFAQ';
 import { smallCondoManagementFaqs } from '../../data/service-faqs';
 import { business } from '../../data/business';
+import LeadFormSection from '../../components/LeadFormSection';
 
 const problems = [
   ['Volunteer overload', 'Replace scattered owner spreadsheets, inboxes, and verbal handoffs with an operating calendar, documented responsibilities, and one accountable manager.'],
@@ -130,6 +131,7 @@ export default function SmallCondoManagement() {
       <ClusterGuides cluster="management" />
       <ServiceAreasStrip service="small-condo-association-management" />
       <ReviewSection placement="service-small-condo-management" />
+      <LeadFormSection source="service-small-condo-association-management" />
       <CTASection />
     </>
   );

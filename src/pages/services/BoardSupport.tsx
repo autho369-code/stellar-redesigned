@@ -10,6 +10,7 @@ import { ServiceAreasStrip } from '../../components/seo/ServiceAreasStrip';
 import { ServiceFAQ } from '../../components/seo/ServiceFAQ';
 import { boardSupportFaqs } from '../../data/service-faqs';
 import { ServiceSchema } from '../../components/seo/ServiceSchema';
+import LeadFormSection from '../../components/LeadFormSection';
 
 export default function BoardSupport() {
   const features = [
@@ -230,6 +231,7 @@ export default function BoardSupport() {
       <ServiceAreasStrip service="board-support" />
       <ServiceFAQ items={boardSupportFaqs} title="What Illinois boards ask about meetings and governance." />
       <ReviewSection placement="service-board-support" />
+      <LeadFormSection source="service-board-support" />
       <CTASection />
     </>
   );

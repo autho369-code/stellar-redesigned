@@ -11,6 +11,7 @@ import { ServiceAreasStrip } from '../../components/seo/ServiceAreasStrip';
 import { ServiceFAQ } from '../../components/seo/ServiceFAQ';
 import { highRiseManagementFaqs } from '../../data/service-faqs';
 import { business } from '../../data/business';
+import LeadFormSection from '../../components/LeadFormSection';
 
 const operatingPriorities = [
   ['Building systems', 'Preventive schedules and vendor coordination for elevators, boilers, pumps, fire and life-safety systems, roofs, façades, garages, and domestic-water infrastructure.'],
@@ -130,6 +131,7 @@ export default function HighRiseManagement() {
       <ClusterGuides cluster="buildings" />
       <ServiceAreasStrip service="high-rise-condominium-management" />
       <ReviewSection placement="service-high-rise-management" />
+      <LeadFormSection source="service-high-rise-condominium-management" />
       <CTASection />
     </>
   );
