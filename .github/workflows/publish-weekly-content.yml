@@ -86,3 +86,4 @@ jobs:
         if: steps.release.outputs.active == 'true'
         continue-on-error: true
         run: npm run seo:indexnow:scheduled
+
