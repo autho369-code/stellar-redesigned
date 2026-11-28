@@ -9,6 +9,7 @@ import { ClusterGuides } from '../../components/seo/ClusterGuides';
 import { ServiceFAQ } from '../../components/seo/ServiceFAQ';
 import { resaleDisclosureFaqs } from '../../data/service-faqs';
 import { brand } from '../../brand/brand.config';
+import LeadFormSection from '../../components/LeadFormSection';
 
 const documents = [
   {
@@ -266,6 +267,7 @@ export default function ResaleDisclosures() {
       <ServiceFAQ items={resaleDisclosureFaqs} title="Resale and lender questions we answer weekly." />
       <ClusterGuides cluster="finance" />
       <ReviewSection placement="service-resale-disclosures" />
+      <LeadFormSection source="service-resale-disclosures" />
       <CTASection />
     </>
   );

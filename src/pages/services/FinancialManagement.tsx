@@ -10,6 +10,7 @@ import { ServiceAreasStrip } from '../../components/seo/ServiceAreasStrip';
 import { ServiceFAQ } from '../../components/seo/ServiceFAQ';
 import { financialManagementFaqs } from '../../data/service-faqs';
 import { ServiceSchema } from '../../components/seo/ServiceSchema';
+import LeadFormSection from '../../components/LeadFormSection';
 
 export default function FinancialManagement() {
   const features = [
@@ -215,6 +216,7 @@ export default function FinancialManagement() {
       <ServiceAreasStrip service="financial-management" />
       <ServiceFAQ items={financialManagementFaqs} title="What Chicago boards ask about association finances." />
       <ReviewSection placement="service-financial-management" />
+      <LeadFormSection source="service-financial-management" />
       <CTASection />
     </>
   );

@@ -10,6 +10,7 @@ import { ServiceAreasStrip } from '../../components/seo/ServiceAreasStrip';
 import { ServiceFAQ } from '../../components/seo/ServiceFAQ';
 import { violationManagementFaqs } from '../../data/service-faqs';
 import { ServiceSchema } from '../../components/seo/ServiceSchema';
+import LeadFormSection from '../../components/LeadFormSection';
 
 export default function ViolationManagement() {
   const features = [
@@ -215,6 +216,7 @@ export default function ViolationManagement() {
       <ServiceAreasStrip service="violation-management" />
       <ServiceFAQ items={violationManagementFaqs} title="How rule enforcement actually works." />
       <ReviewSection placement="service-violation-management" />
+      <LeadFormSection source="service-violation-management" />
       <CTASection />
     </>
   );

@@ -8,6 +8,7 @@ import { SEOHead } from '../components/seo/SEOHead';
 import { business } from '../data/business';
 import { includedServices, switchSteps } from '../data/pricing';
 import { brand } from '../brand/brand.config';
+import LeadFormSection from '../components/LeadFormSection';
 
 const pricingFactors = [
   { title: 'Community size', description: 'Unit count helps establish the baseline workload and per-unit economics.' },
@@ -323,6 +324,7 @@ export default function Pricing() {
         </div>
       </section>
 
+      <LeadFormSection source="pricing-form" />
       <section className="relative py-28 lg:py-36 bg-ivory-100 border-t border-slate-200">
         <div className="max-w-4xl mx-auto px-5 sm:px-8 text-center">
           <p className="eyebrow text-gold-600 mb-7 flex items-center justify-center gap-4"><span className="accent-rule" /> A Board-Specific Quote <span className="accent-rule" /></p>

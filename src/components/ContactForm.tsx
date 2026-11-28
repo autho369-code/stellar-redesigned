@@ -60,12 +60,19 @@ const ESTIMATOR_TYPES: Record<string, string> = {
   townhome: 'Townhome association',
 };
 
-export function ContactForm() {
+interface ContactFormProps {
+  /** Fixed lead source for a form embedded outside /contact (e.g. "home-form"). */
+  source?: string;
+  /** Embedded on another page: no page-style heading, no inquiry toggle, no portal footer. */
+  embedded?: boolean;
+}
+
+export function ContactForm({ source, embedded = false }: ContactFormProps = {}) {
   const [searchParams] = useSearchParams();
   const requestedInquiry = searchParams.get('inquiry');
   const initialInquiry: InquiryType = requestedInquiry === 'general' ? 'general' : 'quote';
   const navigate = useNavigate();
-  const sourceParam = searchParams.get('source');
+  const sourceParam = source ?? searchParams.get('source');
   // Lead source: the ?source= value set by a CTA, else the internal page the
   // visitor came from, else "direct". Resolved after mount so the prerendered
   // markup and the first client render match.
@@ -243,7 +250,8 @@ export function ContactForm() {
     errors[field] ? <p id={`${field}-error`} role="alert" className="mt-2 text-sm text-red-700">{errors[field]}</p> : null;
 
   return (
-    <div className="border border-slate-200 bg-paper p-7 sm:p-9 lg:p-11">
+    <div className={embedded ? '' : 'border border-slate-200 bg-paper p-7 sm:p-9 lg:p-11'}>
+      {!embedded && (<>
       <div className="mb-8">
         <p className="eyebrow mb-4 text-gold-600">Start here</p>
         <h2 className="font-display text-3xl font-light text-ink sm:text-4xl">
@@ -274,6 +282,7 @@ export function ContactForm() {
           General Inquiry
         </button>
       </div>
+      </>)}
 
       {submitStatus === 'error' && (
         <div role="alert" className="mb-7 border border-red-200 bg-red-50 p-5 text-red-900">
@@ -451,7 +460,22 @@ export function ContactForm() {
           {errorText('message')}
         </div>
 
-        {isBoardInquiry && (
+        {isBoardInquiry && embedded && (
+          <details className="border border-slate-200 bg-ivory-50 px-5 py-3">
+            <summary className="cursor-pointer text-[11px] uppercase tracking-luxe text-slate-600">Confidential: we will not contact your current manager</summary>
+            <div className="pt-2">
+            <p className="text-sm font-light leading-relaxed text-slate-600">
+              Most boards contact us while still under contract with their
+              current manager. That is the normal case, not an awkward one. We
+              will not contact your existing management company, your board, or
+              anyone at your association. Only the name and email fields are
+              required — leave the rest blank if you would rather not identify
+              the building yet.
+            </p>
+            </div>
+          </details>
+        )}
+        {isBoardInquiry && !embedded && (
           <div className="border border-slate-200 bg-ivory-50 p-5">
             <p className="mb-2 text-[10px] uppercase tracking-luxe text-slate-600">Confidential</p>
             <p className="text-sm font-light leading-relaxed text-slate-600">
@@ -493,6 +517,9 @@ export function ContactForm() {
         </p>
       </form>
 
+      {embedded ? (
+        <p className="mt-6 border-l-2 border-gold-500 pl-4 text-sm font-medium leading-relaxed text-ink">A licensed community association manager will respond within one business day.</p>
+      ) : (
       <div className="mt-8 border-t border-slate-200 pt-7 text-sm text-slate-600">
         <p className="mb-6 border-l-2 border-gold-500 pl-4 font-medium leading-relaxed text-ink">A licensed community association manager will respond within one business day.</p>
         <p className="font-medium text-ink">Already live in a Stellar-managed community?</p>
@@ -501,6 +528,7 @@ export function ContactForm() {
           Open AppFolio Portal <ArrowRight className="h-4 w-4" />
         </a>
       </div>
+      )}
     </div>
   );
 }
