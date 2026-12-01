@@ -215,9 +215,10 @@ export const scheduledOct2026GovernancePosts: BlogPost[] = [
   },
   {
     slug: 'illinois-condo-open-board-meetings-notice-comment',
-    title: 'Open Board Meetings in Illinois: Notice, Owner Comment and Recording',
+    title: 'Illinois Condo & HOA Board Meeting Notice Requirements (Open Meetings Guide)',
+    seoTitle: 'Illinois Condo & HOA Board Meeting Notice Requirements',
     metaDescription:
-      'Illinois condo and HOA board meetings must be open to owners: the 48-hour notice rule, budget-meeting notice, owner comment, recording and open votes.',
+      'Board meeting notice requirements in Illinois: the 48-hour notice rule for condo and HOA boards, budget-meeting notice, owner comment, recording and open votes.',
     date: '2026-10-28',
     author: 'Mirsad Cerimovic, CAM, CMCA, AMS',
     category: 'Board Governance',
