@@ -1,6 +1,6 @@
 {
  "origin": "https://www.stellarpropertygroup.com",
- "generated": "2026-11-28",
+ "generated": "2026-12-01",
  "urls": [
   {
    "path": "/",
@@ -2177,6 +2177,34 @@
    ]
   },
   {
+   "path": "/blog/townhome-association-maintenance-responsibilities-illinois",
+   "title": "Townhome Association Maintenance: Who Fixes What in Illinois",
+   "h1": "Townhome Association Maintenance: Who Fixes What in Illinois",
+   "h1Count": 1,
+   "description": "Who maintains roofs, siding, driveways and decks in an Illinois townhome community? The declaration decides. How to read it, budget for it, avoid disputes.",
+   "canonical": "https://www.stellarpropertygroup.com/blog/townhome-association-maintenance-responsibilities-illinois",
+   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "jsonLdTypes": [
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+   ]
+  },
+  {
+   "path": "/blog/condo-pet-noise-smoking-complaints-illinois",
+   "title": "Condo Pet, Noise and Smoking Complaints: A Fair Process",
+   "h1": "Pet, Noise and Smoking Complaints: A Fair Process for Illinois Boards",
+   "h1Count": 1,
+   "description": "How an Illinois condo or HOA board should handle pet, noise and smoking complaints: confirm the rule, document, send a courtesy letter, then notice and hearing.",
+   "canonical": "https://www.stellarpropertygroup.com/blog/condo-pet-noise-smoking-complaints-illinois",
+   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "jsonLdTypes": [
+    "Article",
+    "BreadcrumbList",
+    "FAQPage"
+   ]
+  },
+  {
    "path": "/blog/illinois-condo-master-policy-section-12-requirements",
    "title": "What Illinois Law Requires Your Condo Master Policy to Cover",
    "h1": "What Illinois Law Requires Your Condo Master Policy to Cover",
@@ -2444,10 +2472,10 @@
   },
   {
    "path": "/blog/illinois-condo-open-board-meetings-notice-comment",
-   "title": "Open Board Meetings in Illinois: Notice, Owner Comment and…",
-   "h1": "Open Board Meetings in Illinois: Notice, Owner Comment and Recording",
+   "title": "Illinois Condo & HOA Board Meeting Notice Requirements",
+   "h1": "Illinois Condo & HOA Board Meeting Notice Requirements (Open Meetings Guide)",
    "h1Count": 1,
-   "description": "Illinois condo and HOA board meetings must be open to owners: the 48-hour notice rule, budget-meeting notice, owner comment, recording and open votes.",
+   "description": "Board meeting notice requirements in Illinois: the 48-hour notice rule for condo and HOA boards, budget-meeting notice, owner comment, recording and open votes.",
    "canonical": "https://www.stellarpropertygroup.com/blog/illinois-condo-open-board-meetings-notice-comment",
    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
    "jsonLdTypes": [
