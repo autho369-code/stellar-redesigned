@@ -243,16 +243,16 @@ export default function Home() {
             /property-management-chicago, for "condo / HOA management companies
             Chicago" (629 impressions, avg position 26.9), so the homepage now
             carries that head term and the brand. */}
-        <title>{`Chicago Condo & HOA Management Company | ${brand.shortName}, from $${business.priceFrom}`}</title>
+        <title>{`${brand.name} | Chicago Condo & HOA Management`}</title>
         <meta
           name="description"
-          content={`Chicago condo, HOA and townhome association management company. Dedicated managers, flat-fee pricing, 24/7 response. ${brand.name}, since 2007.`}
+          content={`${brand.name} provides Chicago condo, HOA and townhome association management. Dedicated managers, flat-fee pricing, 24/7 response, since 2007.`}
         />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
         <meta name="theme-color" content="#0d2740" />
         <link rel="canonical" href="https://www.stellarpropertygroup.com/" />
-        <meta property="og:title" content={`Chicago Condo & HOA Management Company | ${brand.name}`} />
-        <meta property="og:description" content={`Chicago condo, HOA and townhome association management. A flat fee starting at $${business.priceFrom} per unit per month, ${business.priceTerms}. Chicago office, since 2007.`} />
+        <meta property="og:title" content={`${brand.name} | Chicago Condo & HOA Management`} />
+        <meta property="og:description" content={`${brand.name} provides Chicago condo, HOA and townhome association management. Dedicated managers, flat-fee pricing, 24/7 response, since 2007.`} />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="Stellar Property Management" />
         <meta property="og:locale" content="en_US" />
@@ -261,7 +261,8 @@ export default function Home() {
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:description" content={`Chicago condo, HOA and townhome association management. A flat fee starting at $${business.priceFrom} per unit per month, ${business.priceTerms}. Chicago office, since 2007.`} />
+        <meta name="twitter:title" content={`${brand.name} | Chicago Condo & HOA Management`} />
+        <meta name="twitter:description" content={`${brand.name} provides Chicago condo, HOA and townhome association management. Dedicated managers, flat-fee pricing, 24/7 response, since 2007.`} />
         <meta name="twitter:image" content="https://www.stellarpropertygroup.com/images/stellar-property-management-og.jpg" />
         <script type="application/ld+json">{JSON.stringify(schema)}</script>
       </Helmet>
