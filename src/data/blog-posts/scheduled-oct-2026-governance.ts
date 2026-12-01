@@ -315,9 +315,9 @@ export const scheduledOct2026GovernancePosts: BlogPost[] = [
   },
   {
     slug: 'removing-illinois-condo-board-member',
-    title: 'Removing a Condo Board Member in Illinois: What Owners and Boards Can Do',
+    title: 'How to Remove a Condo Board Member in Illinois',
     metaDescription:
-      'How a condo board member is removed in Illinois: bylaws, the two-thirds owner vote under the Not For Profit Act, court removal, and what boards can’t do.',
+      'How to remove a condo board member in Illinois: bylaws, the two-thirds owner vote under the Not For Profit Act, court removal, and what boards can’t do.',
     date: '2026-10-30',
     author: 'Mirsad Cerimovic, CAM, CMCA, AMS',
     category: 'Illinois Association Law',

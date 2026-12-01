@@ -627,9 +627,10 @@ export const scheduledBuildingPosts: BlogPost[] = [
   },
   {
     slug: 'condo-hoa-vendor-rfp-checklist',
-    title: 'Vendor RFPs for Condo and HOA Boards: Scope, Insurance, and Controls',
+    title: 'HOA and Condo Vendor RFPs: Scope, Insurance, and Controls',
+    seoTitle: 'HOA and Condo Vendor RFP Checklist for Illinois Boards',
     metaDescription:
-      'A vendor RFP framework for Illinois condo and HOA boards: write the scope, require insurance, compare bids fairly and build financial controls into contracts.',
+      'An HOA or condo vendor RFP for Illinois boards: write the scope, require insurance, compare bids fairly and build financial controls into contracts.',
     date: '2026-09-25',
     author: 'Mirsad Cerimovic, CAM, CMCA, AMS',
     category: 'Maintenance',

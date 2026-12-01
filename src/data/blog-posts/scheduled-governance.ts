@@ -308,9 +308,9 @@ export const scheduledGovernancePosts: BlogPost[] = [
   },
   {
     slug: 'adopting-enforcing-condo-hoa-rules-illinois',
-    title: 'Adopting and Enforcing Association Rules in Illinois',
+    title: 'Illinois Condo and HOA Rules and Bylaws: How Boards Adopt Them',
     metaDescription:
-      'How Illinois condo and HOA boards adopt rules that hold up: authority in the declaration, owner notice and comment, fair hearings, and consistent enforcement.',
+      'Illinois condo association bylaws and rules: how boards adopt them with declaration authority, owner notice and comment, hearings, and consistent enforcement.',
     date: '2026-09-03',
     author: 'Mirsad Cerimovic, CAM, CMCA, AMS',
     category: 'Board Governance',

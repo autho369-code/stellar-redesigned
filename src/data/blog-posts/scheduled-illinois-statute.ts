@@ -276,9 +276,9 @@ export const scheduledIllinoisStatutePosts: BlogPost[] = [
   },
   {
     slug: 'cook-county-property-tax-appeal-condo-association',
-    title: 'Cook County Property Tax Appeals: What Condo Boards Should Know',
+    title: 'Cook County Property Tax Appeals for Condo Associations',
     metaDescription:
-      'A Cook County condo association can appeal property taxes for every unit in one filing. How the two-stage process works and what the filing must include.',
+      'Cook County property tax appeals for condo associations: a board can appeal every unit in one filing. The two-stage process and what the filing must include.',
     date: '2026-08-31',
     author: 'Mirsad Cerimovic, CAM, CMCA, AMS',
     category: 'Association Finance',
@@ -365,9 +365,9 @@ export const scheduledIllinoisStatutePosts: BlogPost[] = [
   },
   {
     slug: 'chicago-condo-short-term-rental-prohibited-buildings-list',
-    title: 'Stopping Airbnb in Your Chicago Condo: The Prohibited Buildings List',
+    title: 'Chicago Airbnb Rules for Condos: The Prohibited Buildings List',
     metaDescription:
-      'Chicago lets a condo association opt its whole building out of short-term rentals. Over 90,000 units are on the Prohibited Buildings List. How to join.',
+      'Chicago Airbnb rules for condos: associations can opt a building out of short-term rentals. Over 90,000 units are on the Prohibited Buildings List. How to join.',
     date: '2026-09-26',
     author: 'Mirsad Cerimovic, CAM, CMCA, AMS',
     category: 'Rules & Leasing',

@@ -12,6 +12,7 @@ import { ServiceSchema } from '../../components/seo/ServiceSchema';
 import { ServiceFAQ } from '../../components/seo/ServiceFAQ';
 import { hoaManagementFaqs } from '../../data/service-faqs';
 import LeadFormSection from '../../components/LeadFormSection';
+import ServiceAreaLinks from '../../components/ServiceAreaLinks';
 
 const evaluationCriteria = [
   {
@@ -361,6 +362,7 @@ export default function HOAManagement() {
       <ClusterGuides cluster="governance" />
       <ServiceAreasStrip service="hoa-management" />
       <ReviewSection placement="service-h-o-a-management" />
+      <ServiceAreaLinks variant="hoa" />
       <LeadFormSection source="service-hoa-management" />
       <CTASection />
     </>
