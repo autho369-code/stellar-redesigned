@@ -156,12 +156,21 @@ export default function MobileMenu({
           </div>
 
           <div className="space-y-3 pt-5">
-            <Link
-              to={pathname === '/pricing' ? '/pricing#proposal-form' : '/contact?source=mobile-header'}
-              className={cn('flex h-12 items-center justify-center rounded-md bg-ink text-base font-semibold text-paper', focusRing)}
-            >
-              Get my flat-fee proposal
-            </Link>
+            {pathname === '/pricing' ? (
+              <a
+                href="#proposal-form"
+                className={cn('flex h-12 items-center justify-center rounded-md bg-ink text-base font-semibold text-paper', focusRing)}
+              >
+                Get my flat-fee proposal
+              </a>
+            ) : (
+              <Link
+                to="/contact?source=mobile-header"
+                className={cn('flex h-12 items-center justify-center rounded-md bg-ink text-base font-semibold text-paper', focusRing)}
+              >
+                Get my flat-fee proposal
+              </Link>
+            )}
             <a
               href={business.phoneHref}
               data-track-location="header"

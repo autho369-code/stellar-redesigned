@@ -346,15 +346,27 @@ export default function Header() {
             <Phone className="h-4 w-4 text-gold-600" aria-hidden />
             {business.phoneDisplay}
           </a>
-          <Link
-            to={location.pathname === '/pricing' ? '/pricing#proposal-form' : '/contact?source=header'}
-            className={cn(
-              'inline-flex h-11 items-center gap-2 rounded-md bg-ink px-3.5 text-[15px] font-semibold text-paper transition-colors hover:bg-navy-800 xl:px-5',
-              focusRing,
-            )}
-          >
-            Get my flat-fee proposal
-          </Link>
+          {location.pathname === '/pricing' ? (
+            <a
+              href="#proposal-form"
+              className={cn(
+                'inline-flex h-11 items-center gap-2 rounded-md bg-ink px-3.5 text-[15px] font-semibold text-paper transition-colors hover:bg-navy-800 xl:px-5',
+                focusRing,
+              )}
+            >
+              Get my flat-fee proposal
+            </a>
+          ) : (
+            <Link
+              to="/contact?source=header"
+              className={cn(
+                'inline-flex h-11 items-center gap-2 rounded-md bg-ink px-3.5 text-[15px] font-semibold text-paper transition-colors hover:bg-navy-800 xl:px-5',
+                focusRing,
+              )}
+            >
+              Get my flat-fee proposal
+            </Link>
+          )}
         </div>
 
         {/* Phone: call and menu */}
