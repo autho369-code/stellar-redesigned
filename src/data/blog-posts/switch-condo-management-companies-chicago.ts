@@ -16,7 +16,11 @@ export const switchCondoManagementCompaniesChicago = {
   excerpt:
     'A board-ready process for replacing a management company without losing records, missing deadlines, or disrupting owners and vendors.',
   content: `
+
+<p><strong>Quick answer:</strong> To switch condo management companies in Chicago, start with your current contract: the notice period comes from that agreement, not from an Illinois statute. Confirm the steps with your association attorney. Vote at a meeting open to unit owners under 765 ILCS 605/18(a)(9)(A) and recover the association's records under 765 ILCS 605/19. Stellar Property Management can provide a written proposal.</p>
 <p>To switch condo management companies in Chicago, your board reviews the current contract’s termination terms, runs a short building-specific RFP, compares total annual cost, checks references, and plans a controlled handoff of records, bank access, vendors and owner communication.</p>
+
+<p><strong>Illinois law in brief:</strong> The board can hire or replace a manager (765 ILCS 605/18(a)(5)). The notice period comes from your contract, so confirm with your association attorney. The board may discuss the change in closed session but must vote in an open meeting (605/18(a)(9)(A)), and must recover every record Section 19 requires.</p>
 
 <p>Changing condominium management companies is one of the most consequential decisions a Chicago board makes. The right process can improve financial visibility, response times, vendor accountability, and owner confidence. A rushed process can leave the association chasing records, untangling bank access, and explaining service gaps to residents.</p>
 
@@ -63,6 +67,14 @@ export const switchCondoManagementCompaniesChicago = {
 
 <p>Keep the initial review confidential within the board and its advisers. Staff, owners, and vendors need a coordinated message after the board has a defensible plan, not rumors while options are still being evaluated.</p>
 
+<h2>How much notice does the board have to give the current manager?</h2>
+
+<p>The notice period comes from your contract. Illinois statute does not set one for ending a management agreement, so confirm with your association attorney before the board votes. Check how notice must be delivered and to whom, whether the agreement renews automatically, and whether "for cause" and "without cause" terms differ. A missed renewal date can keep the association in the current agreement for another term.</p>
+
+<p>The Condominium Property Act requires every association's bylaws to provide "that the board may engage the services of a manager or managing agent" (<a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=076506050K18">765 ILCS 605/18(a)(5)</a>), and the board's powers include the employment and dismissal of personnel needed to operate the common elements (<a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=076506050K18.4">765 ILCS 605/18.4(e)</a>). Board members act with "the care required of a fiduciary of the unit owners" (605/18.4), which is one more reason to document the decision.</p>
+
+<p>Our own agreements let a board cancel with 60 days notice.</p>
+
 <h2>Build a Short, Building-Specific RFP</h2>
 
 <p>A generic checklist produces generic proposals. Give candidates enough information to price and staff the work accurately: unit count, building type and age, amenities, on-site employees, meeting schedule, annual operating budget, active capital projects, delinquency profile, expected inspection cadence, and the services the board wants included.</p>
@@ -97,6 +109,10 @@ export const switchCondoManagementCompaniesChicago = {
 
 <p>Also ask what happens when the manager is unavailable. Strong service depends on backup coverage, shared records, and defined escalation paths rather than one person's memory. For how to judge the manager’s workload, see <a href="/blog/how-many-associations-should-community-manager-handle">how many associations one community manager should handle</a>.</p>
 
+<h2>How do we confirm the new firm is licensed in Illinois?</h2>
+
+<p>Look it up before the vote. Illinois makes it unlawful to provide community association management services without a current license from the Illinois Department of Financial and Professional Regulation (IDFPR), unless exempt (<a href="https://ilga.gov/Documents/legislation/ilcs/documents/022504270K15.htm">225 ILCS 427/15</a>). A management firm must also designate a licensed community association manager to supervise it (<a href="https://ilga.gov/Documents/legislation/ilcs/documents/022504270K50.htm">225 ILCS 427/50</a>). Search both the firm and the manager assigned to your building in the <a href="https://online-dfpr.micropact.com/lookup/licenselookup.aspx">IDFPR license lookup</a>.</p>
+
 <h2>Check References for Comparable Associations</h2>
 
 <p>Reference calls are most useful when the buildings resemble yours. A six-unit vintage walk-up and a 300-unit high-rise require different staffing, systems, and vendor coordination. We describe both ends on our <a href="/services/small-condo-association-management">small condo association management</a> and <a href="/services/high-rise-condominium-management">high-rise condominium management</a> pages.</p>
@@ -106,6 +122,12 @@ export const switchCondoManagementCompaniesChicago = {
 <h2>Approve the Selection With a Written Record</h2>
 
 <p>Follow the association's governing documents and advice from counsel for notice, meeting, voting, and minute requirements. The board record should show that candidates were evaluated on consistent criteria and that the selected agreement was reviewed before signature. Avoid announcing a new firm until the contract is fully executed and the termination notice is ready.</p>
+
+<h2>Can the board discuss changing managers in a closed session?</h2>
+
+<p>The discussion can be closed; the vote cannot. Under <a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=076506050K18">765 ILCS 605/18(a)(9)(A)</a>, the board may close a portion of a noticed meeting to discuss "the appointment, employment, engagement, or dismissal of an employee, independent contractor, agent, or other provider of goods and services," and to interview a potential agent or provider. The same subsection requires that any vote on these matters "shall take place at a meeting of the board of managers or portion thereof open to any unit owner."</p>
+
+<p>Board meetings also need notice: to every board member and posted in the building at least 48 hours ahead, plus notice to owners who agreed to electronic delivery (605/18(a)(9)(D) and (E)).</p>
 
 <h2>Plan the Transition as a Controlled Handoff</h2>
 
@@ -121,6 +143,33 @@ export const switchCondoManagementCompaniesChicago = {
 </ul>
 
 <p>Protect the association against gaps by setting a record-transfer deadline before the outgoing agreement ends. Confirm that the incoming company has read access early enough to identify missing information. Keep a board-controlled copy of the transition tracker. On bank accounts and authorized signers, see <a href="/blog/illinois-management-company-segregated-accounts-commingling">the Illinois rules for association money held by a management company</a>.</p>
+
+<h2>Which records does Illinois law require the association to keep?</h2>
+
+<p>The checklist above is the practical list. Section <a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=076506050K19">605/19(a)</a> is the legal floor: the board must keep these records, or true and complete copies, at the association's principal office:</p>
+
+<ol>
+  <li>the declaration, bylaws, plats of survey and all amendments;</li>
+  <li>rules and regulations;</li>
+  <li>articles of incorporation and amendments, if incorporated;</li>
+  <li>minutes of all association and board meetings for the immediately preceding 7 years;</li>
+  <li>all current insurance policies;</li>
+  <li>all contracts, leases and other agreements in effect;</li>
+  <li>a current list of names, addresses, email addresses, telephone numbers and weighted votes of all voting members;</li>
+  <li>ballots and proxies for member votes during the immediately preceding 12 months;</li>
+  <li>books and records for the current and 10 immediately preceding fiscal years, including itemized receipts, expenditures and accounts;</li>
+  <li>any reserve study.</li>
+</ol>
+
+<p>Section 605/18.4(i) separately requires "detailed, accurate records of the receipts and expenditures." These are the association's records; a management company holds them on the association's behalf.</p>
+
+<p>Owner rights continue during a switch. Under 605/19(b), records not made available within 10 business days of a member's written request are deemed denied, and a member who wins an enforcement action can recover reasonable attorney's fees and costs. That is why the record-transfer deadline matters.</p>
+
+<h2>How is the association's money protected during the switch?</h2>
+
+<p>A firm that manages more than one association must keep separate, segregated accounts for each association, in that association's name, never commingled with the firm's funds (<a href="https://ilga.gov/Documents/legislation/ilcs/documents/022504270K55.htm">225 ILCS 427/55(b)</a>). A firm may not access and disburse association funds unless fidelity or crime insurance is in place (427/55(a)). Because the accounts belong to the association, the board's task is changing signers and online access, sequenced with the bank and counsel so bills keep getting paid.</p>
+
+<p>Failing "to account for or remit any moneys or documents" that belong to another is a ground for discipline of a licensee under <a href="https://ilga.gov/Documents/legislation/ilcs/documents/022504270K85.htm">225 ILCS 427/85(a)(22)</a>. If an outgoing firm will not release records or funds, involve the association's attorney and, where appropriate, IDFPR.</p>
 
 <h2>Communicate What Changes, What Does Not, and When</h2>
 
@@ -156,10 +205,44 @@ export const switchCondoManagementCompaniesChicago = {
 
 <p>The person who will actually manage the building, not only the executive who leads the sales meeting.</p>
 
+<h2>How much notice does the board have to give the current management company?</h2>
+<p>The notice period comes from your contract, not from Illinois statute. Read the signed agreement and every amendment for the notice period, delivery method, renewal date and any termination fees, and confirm with your association attorney before the board votes.</p>
+
+<h2>Does the board have to vote on changing managers in an open meeting?</h2>
+<p>Yes. 765 ILCS 605/18(a)(9)(A) lets the board discuss the engagement or dismissal of an agent, and interview candidates, in a closed portion of a noticed meeting, but any vote on these matters must take place in a portion open to unit owners.</p>
+
+<h2>Who owns the association's records, the board or the management company?</h2>
+<p>The association. 765 ILCS 605/19 requires the board to keep specific records at the association's principal office, including governing documents, minutes, contracts, insurance policies, the owner list, financial books and any reserve study. The management company keeps them on the association's behalf.</p>
+
+<h2>How long do owners wait for records during a management change?</h2>
+<p>The statute does not pause for a transition. Under 765 ILCS 605/19(b), records not made available within 10 business days of a member's written request are deemed denied.</p>
+
+<h2>Whose name should the association's bank accounts be in?</h2>
+<p>The association's. 225 ILCS 427/55(b) requires a firm managing more than one association to keep separate, custodial accounts in each association's name, never commingled with the firm's funds.</p>
+
+<h2>Does the same process apply to HOAs and townhome associations?</h2>
+<p>Mostly. Under the Common Interest Community Association Act, an association may engage a manager or management company (765 ILCS 160/1-30(e)), and a written records request with no response within 30 days is deemed denied (160/1-30(i)(2)). Confirm which Illinois law governs your association first.</p>
+
 <h2>How Stellar handles a switch</h2>
 
 <p>Stellar Property Management provides condominium, HOA, and townhome association management across Chicago and the North Shore. Our transition is a managed 30 to 60 day handover after your board signs. It covers records retrieval from the outgoing firm, banking migration, vendor transfers, owner communication and portal setup. <a href="/contact">Request a private proposal consultation</a> to compare your current operating model with a transition plan built for your association.</p>
 
 <p>For how we work across the city, see <a href="/property-management-chicago">Chicago condo association management</a>.</p>
+
+<p><em>This guide is general information, not legal advice. Your declaration, bylaws and management agreement control many details. Consult your association attorney before acting.</em></p>
+
+<p>Pricing: Starting at $30 per unit per month, everything included, with no extra fees. The exact flat fee is set after a walkthrough of the building and comes in a written proposal.</p>
+
+<p><strong>Sources (Illinois General Assembly):</strong></p>
+<ul>
+  <li><a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=076506050K18">765 ILCS 605/18, contents of bylaws</a></li>
+  <li><a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=076506050K18.4">765 ILCS 605/18.4, powers and duties of the board</a></li>
+  <li><a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=076506050K19">765 ILCS 605/19, records of the association</a></li>
+  <li><a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=076501600K1-30">765 ILCS 160/1-30, CICAA board duties and records</a></li>
+  <li><a href="https://ilga.gov/Documents/legislation/ilcs/documents/022504270K15.htm">225 ILCS 427/15, license required</a></li>
+  <li><a href="https://ilga.gov/Documents/legislation/ilcs/documents/022504270K50.htm">225 ILCS 427/50, community association management firm</a></li>
+  <li><a href="https://ilga.gov/Documents/legislation/ilcs/documents/022504270K55.htm">225 ILCS 427/55, insurance; segregation of accounts</a></li>
+  <li><a href="https://ilga.gov/Documents/legislation/ilcs/documents/022504270K85.htm">225 ILCS 427/85, grounds for discipline</a></li>
+</ul>
 `,
 };

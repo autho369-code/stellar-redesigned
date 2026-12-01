@@ -10,6 +10,8 @@ export const parkRidge: AreaContent = {
   managed: null,
   context:
     'Park Ridge is a Cook County city of mostly single-family streets, so its condominium buildings are a small, older slice of the housing stock. Roughly one in six homes here is a condo, and most of that stock was built before 1970.',
+  quickAnswer:
+    'Illinois-licensed condo and HOA management firms serve Park Ridge. 225 ILCS 427/15 requires a current license to provide community association management services, unless exempt. Stellar Property Management serves condominium, HOA and townhome associations in Chicago and the suburbs, including Park Ridge. Starting at $30 per unit per month, everything included, with no extra fees.',
   housing: {
     intro:
       'These figures come from the Census Bureau’s American Community Survey, 2020 to 2024, as published in the Chicago Metropolitan Agency for Planning’s Park Ridge community snapshot, and from DePaul’s Institute for Housing Studies.',

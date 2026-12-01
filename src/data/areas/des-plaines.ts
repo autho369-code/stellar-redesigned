@@ -10,6 +10,8 @@ export const desPlaines: AreaContent = {
   managed: null,
   context:
     'Des Plaines sits along the Des Plaines River next to O’Hare, with a mix of 1960s mid-rise condominiums, garden-style complexes and townhomes. One in five homes is a condo, and the city’s rental licensing and floodplain rules touch many of them.',
+  quickAnswer:
+    'Illinois-licensed condo and HOA management firms serve Des Plaines. 225 ILCS 427/15 requires a current license to provide community association management services, unless exempt. Stellar Property Management serves condominium, HOA and townhome associations in Chicago and the suburbs, including Des Plaines. Starting at $30 per unit per month, everything included, with no extra fees.',
   housing: {
     intro:
       'Figures are from the Census Bureau’s 2020 to 2024 American Community Survey as summarized by the Chicago Metropolitan Agency for Planning, plus DePaul’s Institute for Housing Studies for condo counts.',

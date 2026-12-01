@@ -126,6 +126,11 @@ export default function AreaPageUpgraded({ neighborhood, content, guides, guideT
               <em className="font-medium text-gold-600">{name},</em> {locale}
             </h1>
             <p data-area-lead className="max-w-3xl text-xl font-light leading-relaxed text-ink">{lead}</p>
+            {content.quickAnswer && (
+              <p data-quick-answer className="mt-5 max-w-3xl text-lg font-light leading-relaxed text-slate-600">
+                <strong className="font-semibold text-ink">Quick answer:</strong> {content.quickAnswer}
+              </p>
+            )}
             <p className="mt-5 max-w-3xl text-lg font-light leading-relaxed text-slate-600">{content.context}</p>
             <div className="mt-9 flex flex-wrap items-center gap-5">
               <Link

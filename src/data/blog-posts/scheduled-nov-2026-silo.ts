@@ -307,6 +307,8 @@ export const scheduledNov2026SiloPosts: BlogPost[] = [
     excerpt:
       'Boards comparing management proposals often compare the wrong number. Here is what actually drives a management fee in Chicago, and how to find the full annual cost.',
     content: `
+      <p><strong>Quick answer:</strong> Chicago condo association management is priced per unit per month. Compare written proposals for a customized flat monthly fee versus a base fee plus add-ons. Stellar Property Management pricing: Starting at $30 per unit per month, everything included, with no extra fees. Stellar contracts cancel with 60 days notice.</p>
+
       <p><strong>Short answer:</strong> Chicago condo and HOA management is usually quoted as a monthly fee built from a per-unit rate and adjusted for the building, and the number that matters is the full annual cost, not the monthly fee. Stellar’s pricing is starting at $30 per unit per month, everything included, with no extra fees; the exact flat fee comes in a written proposal after we review the property, the financials and the governing documents.</p>
 
       <p>“What does management cost?” is the first question most boards ask, and the headline number is usually the least useful answer. Two proposals with the same monthly fee can cost very different amounts over a year. This guide explains how fees are structured, what drives them and how to see the real total. It is about how to read a proposal; for our own price, see <a href="/pricing">management pricing</a>.</p>
@@ -348,6 +350,20 @@ export const scheduledNov2026SiloPosts: BlogPost[] = [
 
       <p>Our guide to <a href="/blog/community-association-management-agreement-review">reviewing a management agreement</a> lists the clauses where these appear.</p>
 
+      <h2>What costs are never part of the management fee?</h2>
+
+      <p>The management fee pays for the manager's work. The association still pays its own operating costs: insurance premiums, utilities, contractors, engineers, attorneys, auditors, permits and reserve contributions. Keep those out of the fee comparison so they don't hide inside one proposal.</p>
+
+      <p>One item boards often miss is fidelity or crime insurance. A management firm may not access and disburse association funds unless that coverage is in place, and unless the agreement says otherwise, the association may secure and pay for it (<a href="https://ilga.gov/Documents/legislation/ilcs/documents/022504270K55.htm">225 ILCS 427/55(a)</a>). Ask each firm who carries and pays for that coverage under its proposal.</p>
+
+      <h2>Who pays for resale disclosure documents?</h2>
+
+      <p>Usually the selling owner, not the association's budget. When a unit is resold, <a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=076506050K22.1">765 ILCS 605/22.1</a> requires the seller to obtain specific documents from the board, and lets the association charge the seller a reasonable fee covering the direct out-of-pocket cost of providing them. The statute caps that fee, adjusts the cap for inflation, and allows an extra charge for rush service. Ask each firm what it charges for these packets and who keeps the fee.</p>
+
+      <h2>Can an HOA add a manager's collection fees to one owner's account?</h2>
+
+      <p>Only in limited cases. For associations under the Common Interest Community Association Act, other than attorney's fees and court or arbitration costs, a manager's collection fees can be added to an owner's share of common expenses only if they relate to collecting common expenses, are set out in the management contract, and the declaration, bylaws or operating agreement specifically allows it (<a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=076501600K1-30">765 ILCS 160/1-30(h)</a>). Condo boards should ask their association attorney how their own documents treat these fees.</p>
+
       <h2>How do you work out the true annual cost of a proposal?</h2>
 
       <ol>
@@ -360,6 +376,19 @@ export const scheduledNov2026SiloPosts: BlogPost[] = [
 
       <p>Put the numbers side by side in our <a href="/tools/compare-management-proposals">proposal comparison tool</a>, and score the non-price items with <a href="/blog/score-condo-hoa-management-proposals">a scoring method for management proposals</a>. Scope matters as much as price: <a href="/blog/financial-only-vs-full-service-condo-hoa-management-chicago">financial-only versus full-service management</a> are not the same product, and neither is a manager carrying twice as many buildings (see <a href="/blog/how-many-associations-should-community-manager-handle">how many associations a manager should handle</a>).</p>
 
+      <h2>What does Illinois law say about add-ons and vendor payments?</h2>
+
+      <p>Two rules in the Community Association Manager Licensing and Disciplinary Act matter when you read a fee schedule:</p>
+
+      <ul>
+        <li><strong>Billing must match the contract.</strong> Under "gross overcharging," charging for services "not in accordance with the contract between the licensee and the community association" is a ground for discipline (<a href="https://ilga.gov/Documents/legislation/ilcs/documents/022504270K85.htm">225 ILCS 427/85(a)(20)</a>). If a charge is not in the written agreement, ask why it is on the invoice.</li>
+        <li><strong>Third-party payments must be disclosed.</strong> Licensees must disclose compensation they receive from a third party connected to a transaction for the association, and certain ownership interests in a third party they refer the association to (427/85(a)(32) and (33)). Ask every firm, in writing, whether it receives anything from vendors it recommends.</li>
+      </ul>
+
+      <h2>How does the management fee show up in the association's budget?</h2>
+
+      <p>It is a line in the operating budget, which owners see before the board adopts it. Illinois condo bylaws must give each owner a copy of the proposed annual budget at least 25 days before adoption (<a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=076506050K18">765 ILCS 605/18(a)(6)</a>), and the board prepares, adopts and distributes that budget (<a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=076506050K18.4">765 ILCS 605/18.4(b)</a>). If the board changes managers mid-year, show the new fee clearly in the next budget.</p>
+
       <h2>What does Stellar charge?</h2>
 
       <p>Starting at $30 per unit per month, everything included, with no extra fees. It is quoted as a flat monthly fee for the agreed scope. That starting price is not a quote: we review the property, financials, governing documents and contracts first. Our compensation does not rise because your budget or capital spending rises, and there is no separate capital-project planning or oversight fee. No long-term contracts — cancel with 60 days notice. Details are on our management pricing page, and the scope is described on our <a href="/services/condominium-management">condominium management</a> page.</p>
@@ -370,6 +399,38 @@ export const scheduledNov2026SiloPosts: BlogPost[] = [
 
       <p>Deciding whether to change managers at all? Read <a href="/blog/switch-condo-management-companies-chicago">switching condo management companies in Chicago</a> first.</p>
       <p>For associations across <a href="/property-management-chicago">Chicago</a>, we provide a written scope and flat fee after a walk-through. <a href="/contact">Request a proposal</a>.</p>
+
+      <h2>Frequently asked questions</h2>
+
+      <h2>Is insurance included in the management fee?</h2>
+      <p>No. Insurance premiums are association costs. Under 225 ILCS 427/55(a), a firm cannot access and disburse association funds unless fidelity or crime insurance is in place, and unless the agreement says otherwise, the association may secure and pay for that coverage.</p>
+
+      <h2>Who pays for a condo resale disclosure packet in Illinois?</h2>
+      <p>Generally the selling owner. 765 ILCS 605/22.1 lets the association charge the seller a reasonable fee for the required documents, capped by statute and adjusted for inflation, with a separate rush charge allowed.</p>
+
+      <h2>Can a management company bill for work that is not in the contract?</h2>
+      <p>It should not. Under 225 ILCS 427/85(a)(20), gross overcharging, including charging for services not in accordance with the contract between the licensee and the association, is a ground for discipline.</p>
+
+      <h2>Does a manager have to disclose payments from vendors?</h2>
+      <p>Yes. 225 ILCS 427/85(a)(32) and (33) make it a ground for discipline to fail to disclose compensation from a third party connected to a transaction for the association, or certain ownership interests in a third party the licensee refers the association to.</p>
+
+      <h2>Can an HOA add the manager's collection fees to one owner's account?</h2>
+      <p>Only in limited cases. Under 765 ILCS 160/1-30(h), apart from attorney's fees and court or arbitration costs, a manager's collection fees can be added only if they relate to collecting common expenses, are in the management contract, and the governing documents specifically allow it.</p>
+
+      <h2>How does Stellar set its fee, and can the board cancel?</h2>
+      <p>Starting at $30 per unit per month, everything included, with no extra fees. The exact flat fee is set after a walkthrough of the building and comes in a written proposal. No long-term contracts — cancel with 60 days notice.</p>
+
+      <p><em>This guide is general information, not legal advice. Your declaration, bylaws and management agreement control many details. Consult your association attorney before acting.</em></p>
+
+      <p><strong>Sources (Illinois General Assembly):</strong></p>
+      <ul>
+        <li><a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=076506050K18">765 ILCS 605/18, contents of bylaws</a></li>
+        <li><a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=076506050K18.4">765 ILCS 605/18.4, powers and duties of the board</a></li>
+        <li><a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=076506050K22.1">765 ILCS 605/22.1, resale disclosures</a></li>
+        <li><a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=076501600K1-30">765 ILCS 160/1-30, CICAA board duties</a></li>
+        <li><a href="https://ilga.gov/Documents/legislation/ilcs/documents/022504270K55.htm">225 ILCS 427/55, insurance; segregation of accounts</a></li>
+        <li><a href="https://ilga.gov/Documents/legislation/ilcs/documents/022504270K85.htm">225 ILCS 427/85, grounds for discipline</a></li>
+      </ul>
     `,
   },
   {

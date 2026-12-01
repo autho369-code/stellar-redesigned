@@ -10,6 +10,8 @@ export const schaumburg: AreaContent = {
   managed: null,
   context:
     'Schaumburg is the most rental-heavy suburb on our list, with 37 percent of households renting and one home in five attached to its neighbor. Most of its housing went up in the 1970s and 1980s, and the village asks associations for annual paperwork that few other suburbs require.',
+  quickAnswer:
+    'Illinois-licensed community association management firms serve Schaumburg HOA, condominium and townhome boards. Under 225 ILCS 427/15, a firm needs a current license to provide those services, unless exempt. Stellar Property Management serves associations in Chicago and the suburbs, including Schaumburg. Starting at $30 per unit per month, everything included, with no extra fees.',
   housing: {
     intro:
       'The figures below are from the Census Bureau’s 2020 to 2024 American Community Survey, as summarized in the Chicago Metropolitan Agency for Planning’s Schaumburg snapshot.',
