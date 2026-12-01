@@ -1,5 +1,5 @@
 import { useState, type RefObject } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { ArrowUpRight, ChevronDown, Phone } from 'lucide-react';
 import { business } from '../../data/business';
 import {
@@ -95,6 +95,7 @@ export default function MobileMenu({
   onOpenChange: (open: boolean) => void;
   returnFocusTo: RefObject<HTMLButtonElement>;
 }) {
+  const { pathname } = useLocation();
   const [sheetGroup, setSheetGroup] = useState<string | null>(null);
   const toggleGroup = (name: string) => setSheetGroup((current) => (current === name ? null : name));
 
@@ -156,7 +157,7 @@ export default function MobileMenu({
 
           <div className="space-y-3 pt-5">
             <Link
-              to="/contact?source=mobile-header"
+              to={pathname === '/pricing' ? '/pricing#proposal-form' : '/contact?source=mobile-header'}
               className={cn('flex h-12 items-center justify-center rounded-md bg-ink text-base font-semibold text-paper', focusRing)}
             >
               Get my flat-fee proposal

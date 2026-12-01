@@ -1,10 +1,7 @@
-import { useEffect, useRef, useState, type ComponentType } from 'react';
-import { Link } from 'react-router-dom';
-import { ArrowRight, Phone } from 'lucide-react';
+import { Phone } from 'lucide-react';
 import { business } from '../data/business';
 import { PROPOSAL_TURNAROUND } from '../data/ctaPosts';
-
-type FormComponent = ComponentType<{ source?: string; embedded?: boolean }>;
+import { ContactForm } from './ContactForm';
 
 interface Props {
   /** Lead source sent with the form, e.g. "home-form" or "service-hoa-management". */
@@ -16,44 +13,13 @@ interface Props {
 
 /**
  * The three-step proposal form (same fields, same Web3Forms endpoint as
- * /contact), embedded on money pages. The form code loads only when the
- * section nears the viewport, so it adds nothing to the first paint.
+ * /contact), embedded on money pages. The form is rendered in the page HTML
+ * so a #proposal-form jump lands on the fields, including with no JavaScript.
  * Copy here reuses the site's existing price and turnaround wording.
  */
 export default function LeadFormSection({ source, heading = 'Request a flat-fee proposal', eyebrow, tone = 'ivory' }: Props) {
-  const ref = useRef<HTMLElement>(null);
-  const [Form, setForm] = useState<FormComponent | null>(null);
-
-  useEffect(() => {
-    const node = ref.current;
-    if (!node) return;
-    let cancelled = false;
-    let started = false;
-    const load = () => {
-      if (started) return;
-      started = true;
-      import('./ContactForm').then((m) => {
-        if (!cancelled) setForm(() => m.ContactForm as FormComponent);
-      });
-    };
-    // Also load once the page is idle, so the form is ready before anyone scrolls to it.
-    const idle = window.setTimeout(load, 2500);
-    if (!('IntersectionObserver' in window)) {
-      load();
-      return () => { cancelled = true; window.clearTimeout(idle); };
-    }
-    const io = new IntersectionObserver((entries) => {
-      if (entries.some((e) => e.isIntersecting)) {
-        io.disconnect();
-        load();
-      }
-    }, { rootMargin: '600px 0px' });
-    io.observe(node);
-    return () => { cancelled = true; window.clearTimeout(idle); io.disconnect(); };
-  }, []);
-
   return (
-    <section ref={ref} id="proposal-form" aria-labelledby="lead-form-heading" className={`scroll-mt-24 border-t border-slate-200 py-12 lg:py-14 ${tone === 'white' ? 'bg-white' : 'bg-ivory-100'}`}>
+    <section id="proposal-form" aria-labelledby="lead-form-heading" className={`scroll-mt-24 border-t border-slate-200 py-12 lg:py-14 ${tone === 'white' ? 'bg-white' : 'bg-ivory-100'}`}>
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 grid gap-10 lg:grid-cols-12 lg:gap-14 items-start">
         <div className="lg:col-span-4">
           {eyebrow && <p className="eyebrow text-gold-600 mb-4">{eyebrow}</p>}
@@ -69,20 +35,7 @@ export default function LeadFormSection({ source, heading = 'Request a flat-fee 
           </a>
         </div>
         <div className="lg:col-span-8 rounded-[var(--radius-lg)] bg-white p-6 sm:p-8 shadow-card min-h-[640px]">
-          {Form ? (
-            <Form source={source} embedded />
-          ) : (
-            <div className="flex h-full min-h-[580px] flex-col items-start justify-center gap-4">
-              <p className="text-slate-600">Loading the proposal form…</p>
-              <Link
-                to={`/contact?source=${encodeURIComponent(source)}`}
-                data-proposal-cta="form-fallback"
-                className="inline-flex items-center gap-2 font-semibold text-ink underline underline-offset-4"
-              >
-                Open the proposal form <ArrowRight className="h-4 w-4" aria-hidden />
-              </Link>
-            </div>
-          )}
+          <ContactForm source={source} embedded />
         </div>
       </div>
     </section>
