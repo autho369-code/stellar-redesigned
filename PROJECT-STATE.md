@@ -19,6 +19,19 @@ the rounded "30+" and "approximately 1,500". 96% retention since 2007.
 - **Email:** mirsad@stellarpropertygroup.com
 - **Resident portal (AppFolio):** https://stellarpropertygrp.appfolio.com/connect/
 
+## Status update — 2026-11-30 (Search Console: indexing and sitemap)
+- Search Console, domain property `stellarpropertygroup.com`, done in a Chrome
+  session at Mirsad's request. No code change.
+- Request indexing sent and confirmed for `/pricing`, `/services/hoa-management`,
+  `/property-management-glenview` and `/property-management-evanston`.
+  `/services/hoa-management` had never been indexed ("Discovered - currently
+  not indexed").
+- The non-www `sitemap.xml` is removed. Only
+  `https://www.stellarpropertygroup.com/sitemap.xml` is submitted (188 pages).
+  No 2015-2019 sitemaps exist in this property.
+- Google Business Profile was read, not changed: primary category "Property
+  management company", no secondary categories. Edits wait for Mirsad.
+
 ## Status update — 2026-11-30 (apex redirect is now 308)
 - Vercel, project `stellar-redesigned`, Settings → Domains:
   `stellarpropertygroup.com` now redirects to `www.stellarpropertygroup.com`
