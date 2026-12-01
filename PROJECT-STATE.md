@@ -19,6 +19,16 @@ the rounded "30+" and "approximately 1,500". 96% retention since 2007.
 - **Email:** mirsad@stellarpropertygroup.com
 - **Resident portal (AppFolio):** https://stellarpropertygrp.appfolio.com/connect/
 
+## Status update — 2026-11-30 (apex redirect is now 308)
+- Vercel, project `stellar-redesigned`, Settings → Domains:
+  `stellarpropertygroup.com` now redirects to `www.stellarpropertygroup.com`
+  with **308 (permanent)**. It was 307 (temporary). Dashboard setting only:
+  no code change, no deployment needed for it.
+- Closes the "apex 307 → 308" item that the 2026-08-21 and 2026-10-21
+  updates below list as open, and the same line in `NEXT-STEPS.md`.
+- Confirmed in the Vercel domain list (308, valid configuration). No live
+  HTTP header check was run.
+
 ## Status update — 2026-11-26 (R9 checks and launch notes)
 - `docs/LAUNCH-NOTES.md`: speed table for 13 page types, Rich Results Test
   results, rollback commits, open items. Brand-swap dry run fails (97 files).

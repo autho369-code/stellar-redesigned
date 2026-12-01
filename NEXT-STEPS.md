@@ -1,6 +1,6 @@
 # Stellar — next steps (the one to-do list)
 
-Updated: 2026-11-27. Every session reads this first and updates it at the end.
+Updated: 2026-11-30. Every session reads this first and updates it at the end.
 
 ## For Claude
 - [x] Nov 27 evening: **Full-scope audit pass (PRs #96, #97).** Status of every audit item:
@@ -723,8 +723,8 @@ Updated: 2026-11-27. Every session reads this first and updates it at the end.
       (script in `docs/reputation-action-pack.md`).
 - [ ] Nextdoor listing shows a wrong email from another company
       (jeremy@stellar-properties-inc.com) — claim the page and fix it.
-- [ ] Vercel: change the stellarpropertygroup.com → www redirect from 307 to
-      308 (Settings → Domains).
+- [x] Nov 30: Vercel: the stellarpropertygroup.com → www redirect is now 308
+      (was 307). Changed in Settings → Domains; no code change.
 - [ ] When a caller says ChatGPT or AI sent them, note it.
 
 ## Done recently
