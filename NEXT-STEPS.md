@@ -3,6 +3,12 @@
 Updated: 2026-11-30. Every session reads this first and updates it at the end.
 
 ## For Claude
+- [ ] **Read first (Nov 30): `docs/gsc-2026-11-30.md`.** Buyer searches rank on pages 2-5
+      and got 0 clicks in 3 months. The site has only 69 links from other sites, mostly
+      Superpages and Yellow Pages. Mirsad is angry that months of site work brought no
+      traffic. Do not start more on-site work before the off-site work: listings and
+      links, reviews, Google profile. Take the facts for listings from
+      `src/data/business.ts`. Each outside action needs his OK.
 - [x] Nov 30 (night, Chrome session with Mirsad): **Search Console work, done in his account
       at his request.** (1) Request indexing sent and confirmed for `/pricing`,
       `/services/hoa-management`, `/property-management-glenview` and
