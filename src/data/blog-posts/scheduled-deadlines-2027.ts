@@ -183,6 +183,8 @@ export const scheduledDeadlines2027Posts: BlogPost[] = [
 
       <p>If your board is adopting a 2027 budget this fall, this is the moment to get it right. This guide covers only the 2026-2027 changes. For general project eligibility — what lenders review and why — see our earlier <a href="/blog/fannie-freddie-condo-eligibility-board-guide">Fannie Mae and Freddie Mac condo eligibility guide</a>.</p>
 
+      <p><strong>Illinois law in brief:</strong> Illinois condominiums must budget for reasonable reserves under 765 ILCS 605/9(c)(2). That is separate from the Fannie Mae and Freddie Mac 15% lending test. Owners must receive the proposed condominium budget at least 25 days before adoption (605/18(a)(6)); CICAA associations must send it 30 to 60 days before adoption (160/1-45(a)). Confirm with your association attorney.</p>
+
       <h2>What exactly changes on the reserve requirement, and when?</h2>
 
       <p>Both agencies are raising the minimum reserve allocation for capital expenditures and deferred maintenance from 10% to 15% of annual budgeted assessment income. Fannie Mae requires lenders to apply it under Full Review for loan applications dated on or after January 4, 2027. Freddie Mac applies it to mortgages with application received dates on or after January 4, 2027. Every other reserve and budget-adequacy requirement stays the same.</p>
@@ -225,6 +227,16 @@ export const scheduledDeadlines2027Posts: BlogPost[] = [
 
       <p>The agency rule and Illinois law are separate tests. The Illinois Condominium Property Act requires reasonable reserves; the agency 15% figure is a lending standard, not a legal mandate. A building can satisfy one and fall short of the other. Boards should budget to satisfy both, and document the reasoning in the minutes. For the state side, see our guide to <a href="/blog/reasonable-reserves-illinois-condo-law">reasonable reserves under Illinois condo law</a>.</p>
 
+      <h2>What does Illinois law require for reserves?</h2>
+      <p>For Illinois condominiums, the board must adopt a budget that provides for reasonable reserves for capital expenditures and deferred maintenance for repair or replacement of the common elements (<a href="https://ilga.gov/Documents/legislation/ilcs/documents/076506050K9.htm">765 ILCS 605/9(c)(2)</a>). To set the amount, the board must consider: (i) the repair and replacement cost, and the estimated useful life, of the property the association is obligated to maintain; (ii) the current and anticipated return on investment of association funds; (iii) any independent professional reserve study which the association may obtain; (iv) the financial impact on unit owners, and the market value of the condominium units, of any assessment increase needed to fund reserves; and (v) the ability of the association to obtain financing or refinancing.</p>
+      <p>That is a reasonableness test, not a 15% test. The Fannie Mae and Freddie Mac 15% figure already described on this page is a lending standard. Confirm the association's own reserve plan with the association's attorney and, where used, the reserve specialist. For a longer walk through the state-law test, see the existing guide to reasonable reserves under Illinois condo law.</p>
+      <h2>Can an Illinois association waive the statutory reserve requirement?</h2>
+      <p>Yes, in a limited way. An association without a reserve requirement in its condominium instruments may waive the reserve requirements of Section 9 in whole or in part by a vote of 2/3 of the total votes of the association (<a href="https://ilga.gov/Documents/legislation/ilcs/documents/076506050K9.htm">765 ILCS 605/9(c)(3)</a>). The association may later vote by the same margin to be governed by those requirements again.</p>
+      <p>If the association waives all or part of the reserve requirements, that fact must be disclosed in the association's financial statements and, highlighted in bold print, in the response to any request of a prospective purchaser for the information prescribed under Section 22.1 (<a href="https://ilga.gov/Documents/legislation/ilcs/documents/076506050K9.htm">765 ILCS 605/9(c)(4)</a>; <a href="https://ilga.gov/Documents/legislation/ilcs/documents/076506050K22.1.htm">765 ILCS 605/22.1</a>). A waiver under Illinois law does not change the lender tests described in this guide. Confirm any waiver vote with the association's attorney.</p>
+      <h2>When must Illinois owners receive the proposed annual budget?</h2>
+      <p>For condominiums, each unit owner must receive a copy of the proposed annual budget at least 25 days before the board adopts it, together with an indication of which portions are intended for reserves, capital expenditures or repairs or payment of real estate taxes (<a href="https://ilga.gov/Documents/legislation/ilcs/documents/076506050K18.htm">765 ILCS 605/18(a)(6)</a>). The board prepares, adopts and distributes that budget (<a href="https://ilga.gov/Documents/legislation/ilcs/documents/076506050K18.4.htm">765 ILCS 605/18.4(b)</a>).</p>
+      <p>For associations under the Common Interest Community Association Act, each member must receive a copy of the proposed annual budget, through a prescribed delivery method, at least 30 days but not more than 60 days before the board adopts it, with the same indication of portions intended for reserves, capital expenditures or repairs or payment of real estate taxes (<a href="https://ilga.gov/Documents/legislation/ilcs/documents/076501600K1-45.htm">765 ILCS 160/1-45(a)</a>). Confirm which statute governs the association, and the separate meeting-notice rules that also apply, with the association's attorney.</p>
+
       <h2>Board checklist for the 2027 budget</h2>
 
       <ul>
@@ -246,6 +258,14 @@ export const scheduledDeadlines2027Posts: BlogPost[] = [
 
       <p><em>This article is general information for community association boards and is not lending or legal advice. It summarizes Fannie Mae Lender Letter LL-2026-03 and Freddie Mac Bulletin 2026-C as announced on March 18, 2026; the agencies update their guides over time and lenders may apply overlays of their own. Confirm current requirements with your lender contacts, your reserve specialist and association counsel.</em></p>
 <p>Boards comparing management proposals can also review <a href="/pricing">what condo management costs in Chicago</a>.</p>
+      <p><strong>Sources (Illinois General Assembly, Documents/legislation pages verified 2026-12-01):</strong></p>
+      <ul>
+        <li><a href="https://ilga.gov/Documents/legislation/ilcs/documents/076506050K9.htm">765 ILCS 605/9, sharing of expenses; budget and reserves</a></li>
+        <li><a href="https://ilga.gov/Documents/legislation/ilcs/documents/076506050K18.htm">765 ILCS 605/18, contents of bylaws (budget copy, 18(a)(6))</a></li>
+        <li><a href="https://ilga.gov/Documents/legislation/ilcs/documents/076506050K18.4.htm">765 ILCS 605/18.4, powers and duties of the board</a></li>
+        <li><a href="https://ilga.gov/Documents/legislation/ilcs/documents/076506050K22.1.htm">765 ILCS 605/22.1, resale disclosures</a></li>
+        <li><a href="https://ilga.gov/Documents/legislation/ilcs/documents/076501600K1-45.htm">765 ILCS 160/1-45, CICAA finances (budget copy, 1-45(a))</a></li>
+      </ul>
 `,
   },
 ];

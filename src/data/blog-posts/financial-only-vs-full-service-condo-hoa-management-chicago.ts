@@ -11,6 +11,8 @@ export const financialOnlyVsFullService = {
   excerpt:
     'Some Illinois boards only want a bookkeeper with a license. Others need a manager who also runs vendors, meetings and capital work. Here is how to tell the difference and compare proposals fairly.',
   content: `
+<p><strong>Quick answer:</strong> Financial-only condo and HOA management covers bookkeeping, budgets, collections and reports, while the board runs operations and vendors. The proposal should say which duties are included before the board compares fees. Stellar Property Management: Starting at $30 per unit per month, everything included, with no extra fees.</p>
+
 <p>When a Chicago condo, HOA or townhome board starts shopping for a manager, the first fork in the road is often not the brand name. It is the scope. One firm offers to keep the books, pay the bills and produce monthly financials. Another offers <a href="/services/condominium-management">full-service condominium management</a> — that work plus vendor coordination, meeting support, rule administration and a defined role in capital projects. Those two proposals are not the same product, and they should not be compared on the monthly fee alone.</p>
 
 <p>Stellar Property Management is a Chicago community association management firm. We manage condominium, HOA and townhome associations only. This guide is for <a href="/property-management-chicago">Chicago association boards</a> that are trying to decide whether a financial-only engagement or a full-service engagement is the better fit, and how to read a proposal so the comparison is honest.</p>

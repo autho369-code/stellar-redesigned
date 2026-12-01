@@ -238,11 +238,25 @@ export const scheduledOct2026GovernancePosts: BlogPost[] = [
     content: `
       <p>New directors often assume board meetings are private business meetings that owners may sometimes attend. Illinois law works the other way around. Board meetings are open to owners by default, notice is required, and the board needs a specific statutory reason to step out of public view. This guide covers the open-meeting rules themselves. For the narrow closed-session exceptions, see our separate guide on closed sessions.</p>
 
+      <p><strong>Illinois law in brief:</strong> Illinois condo boards must post notice of every board meeting at least 48 hours in advance (765 ILCS 605/18(a)(9)(E)). Meetings to adopt the budget, regular assessments or a special assessment also require 10 to 30 days' written notice (605/18(a)(8)(i) and 18(b)(6)), and owners must receive the proposed budget at least 25 days before adoption (605/18(a)(6)). Confirm with your association attorney.</p>
+
       <h2>Do Illinois condo board meetings have to be open to owners?</h2>
 
       <p>Yes. Section 18(a)(9)(A) of the Condominium Property Act requires that every meeting of the board be open to any unit owner. The board may close part of a noticed meeting, or meet separately, only for six listed topics such as pending or probable litigation and rule violations, and any vote on those topics must still be taken in a portion of the meeting open to owners.</p>
 
       <p>CICAA Section 1-40(b)(5) sets the same rule for HOAs, with a similar list of six exceptions. The HOA list also allows closed discussion of third-party contracts.</p>
+
+      <h2>What are the six topics a board may discuss in a closed session?</h2>
+      <p>The live paragraphs above state the rule and point to the closed-session exceptions. The six condominium topics are listed in <a href="https://ilga.gov/Documents/legislation/ilcs/documents/076506050K18.htm">765 ILCS 605/18(a)(9)(A)</a>. A board may close a portion of a noticed meeting, or meet separately from a noticed meeting, only to:</p>
+      <ul>
+        <li>(i) discuss litigation when an action against or on behalf of the association has been filed and is pending, or when the board finds that such an action is probable or imminent;</li>
+        <li>(ii) discuss the appointment, employment, engagement, or dismissal of an employee, independent contractor, agent, or other provider of goods and services;</li>
+        <li>(iii) interview a potential employee, independent contractor, agent, or other provider of goods and services;</li>
+        <li>(iv) discuss violations of rules and regulations of the association;</li>
+        <li>(v) discuss a unit owner's unpaid share of common expenses; or</li>
+        <li>(vi) consult with the association's legal counsel.</li>
+      </ul>
+      <p>Any vote on these matters must take place in a portion of the meeting open to any unit owner. For HOAs, <a href="https://ilga.gov/Documents/legislation/ilcs/documents/076501600K1-40.htm">765 ILCS 160/1-40(b)(5)</a> uses a similar list and also allows closed discussion of third-party contracts. Confirm the right exception, and the vote, with the association's attorney. The longer walk-through remains the existing guide to closed sessions for Illinois condo boards.</p>
 
       <h2>How much notice must the board give before a meeting?</h2>
 
@@ -255,6 +269,10 @@ export const scheduledOct2026GovernancePosts: BlogPost[] = [
       <p>Yes. For condominiums, owners must receive notice of any board meeting concerning adoption of the annual budget, regular assessments, or a separate (special) assessment in the same manner the Act provides for membership meetings (Section 18(a)(8)(i)), which means 10 to 30 days' written notice (Section 18(b)(6)). Each owner must also receive a copy of the proposed budget at least 25 days before the board adopts it (Section 18(a)(6)).</p>
 
       <p>For HOAs under CICAA, notice of a board meeting to adopt the budget, regular assessments or a special assessment must be given 10 to 60 days before the meeting, unless another provision of the Act says otherwise (Section 1-40(b)(4)).</p>
+
+      <h2>When must HOA members receive the proposed budget itself?</h2>
+      <p>That deadline is separate from the meeting notice already described above. Under <a href="https://ilga.gov/Documents/legislation/ilcs/documents/076501600K1-45.htm">765 ILCS 160/1-45(a)</a>, each member of a Common Interest Community Association Act association must receive, through a prescribed delivery method, a copy of the proposed annual budget at least 30 days but not more than 60 days before the board adopts it, together with an indication of which portions are intended for reserves, capital expenditures or repairs or payment of real estate taxes.</p>
+      <p>The 10-to-60-day notice of the board meeting concerning adoption of the budget, regular assessments or a special assessment is in <a href="https://ilga.gov/Documents/legislation/ilcs/documents/076501600K1-40.htm">765 ILCS 160/1-40(b)(4)</a>, which also points to Section 1-45(a). For condominiums, the matching budget-copy rule is 25 days before adoption (<a href="https://ilga.gov/Documents/legislation/ilcs/documents/076506050K18.htm">765 ILCS 605/18(a)(6)</a>). Confirm which statute governs the association with the association's attorney.</p>
 
       <h2>Do owners have a right to speak at board meetings?</h2>
 
@@ -277,6 +295,10 @@ export const scheduledOct2026GovernancePosts: BlogPost[] = [
       <p>Ordinary business should wait for a noticed, open meeting. The Act gives the board an emergency route instead: Section 18(a)(21) lets the board ratify actions taken by directors in response to an emergency, which Section 18(a)(8)(iv) defines as an immediate danger to the structural integrity of the common elements or to the life, health, safety or property of the owners. The board must notify owners of the emergency within 7 business days and give a general description of the actions taken within 7 days.</p>
 
       <p>An email chain that settles a vendor selection is not an emergency. Bring it to the next open meeting and vote there.</p>
+
+      <h2>Does a workshop or an email discussion count as a board meeting?</h2>
+      <p>The Condominium Property Act defines a "meeting of the board of managers" as any gathering of a quorum of the members of the board held for the purpose of conducting board business (<a href="https://ilga.gov/Documents/legislation/ilcs/documents/076506050K2.htm">765 ILCS 605/2(w)</a>). Ordinary business should wait for a noticed, open meeting. The emergency-ratification route already described on this page is limited to the statutory definition of an emergency.</p>
+      <p>Confirm with the association's attorney before treating an informal workshop, a series of emails, or a discussion among a quorum as something other than a meeting.</p>
 
       <h2>What are the most common open-meeting mistakes?</h2>
 
@@ -311,6 +333,14 @@ export const scheduledOct2026GovernancePosts: BlogPost[] = [
 
       <p>Related reading: <a href="/blog/illinois-condo-board-closed-session-guide">When a board may meet in closed session</a>; <a href="/blog/illinois-association-annual-meeting-guide">annual meeting notice, quorum and minutes</a>.</p>
 <p>Boards comparing management proposals can also review <a href="/pricing">what condo management costs in Chicago</a>.</p>
+      <p><strong>Sources (Illinois General Assembly, Documents/legislation pages verified 2026-12-01):</strong></p>
+      <ul>
+        <li><a href="https://ilga.gov/Documents/legislation/ilcs/documents/076506050K2.htm">765 ILCS 605/2, definitions (board meeting, 2(w))</a></li>
+        <li><a href="https://ilga.gov/Documents/legislation/ilcs/documents/076506050K18.htm">765 ILCS 605/18, contents of bylaws (open meetings, notice, budget, emergency ratification)</a></li>
+        <li><a href="https://ilga.gov/Documents/legislation/ilcs/documents/076501600K1-30.htm">765 ILCS 160/1-30, CICAA board duties (meet at least 4 times annually, 1-30(a))</a></li>
+        <li><a href="https://ilga.gov/Documents/legislation/ilcs/documents/076501600K1-40.htm">765 ILCS 160/1-40, CICAA meetings</a></li>
+        <li><a href="https://ilga.gov/Documents/legislation/ilcs/documents/076501600K1-45.htm">765 ILCS 160/1-45, CICAA finances (budget copy, 1-45(a))</a></li>
+      </ul>
 `,
   },
   {
