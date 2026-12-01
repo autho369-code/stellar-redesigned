@@ -3,8 +3,8 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { PUBLISHING_FROZEN_AT } from './publication-date.mjs';
 
-if (PUBLISHING_FROZEN_AT) {
-  console.log(`Publishing is frozen at ${PUBLISHING_FROZEN_AT}; skipping IndexNow.`);
+if (PUBLISHING_FROZEN_AT && process.env.INDEXNOW_FORCE !== '1') {
+  console.log(`Publishing is frozen at ${PUBLISHING_FROZEN_AT}; skipping IndexNow. Set INDEXNOW_FORCE=1 to submit a named URL list.`);
   process.exit(0);
 }
 

@@ -2,6 +2,7 @@ import ReviewSection from '../../components/ReviewSection';
 import KenmoreCard from '../../components/KenmoreCard';
 import TrustBar from '../../components/TrustBar';
 import { business } from '../../data/business';
+import { brand } from '../../brand/brand.config';
 import HeroOffer from '../../components/HeroOffer';
 import { Link } from 'react-router-dom';
 import { SEOHead } from '../../components/seo/SEOHead';
@@ -172,6 +173,38 @@ export default function CondominiumManagement() {
                   </li>
                 ))}
               </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      {/* ── Boards comparing condo management companies in Chicago ── */}
+      <section className="py-24 lg:py-32 bg-white border-t border-slate-200" aria-labelledby="condo-companies-chicago">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+          <div className="max-w-3xl">
+            <h2 id="condo-companies-chicago" className="font-display font-light text-3xl lg:text-4xl text-ink leading-[1.1] mb-8">
+              For boards comparing condo management companies in Chicago
+            </h2>
+            <p className="text-lg text-slate-600 font-light leading-relaxed mb-6">
+              {`Stellar Property Management is an Illinois-licensed community association management firm (license ${business.licenseNumber}) that manages condominium associations, not rental apartments. We work with ${brand.stats.associationsDisplay} associations and about ${brand.stats.residencesDisplay} residences in Chicago and the North Shore. Pricing starts at $${business.priceFrom} per unit per month, ${business.priceTerms}.`}
+            </p>
+            <p className="text-lg text-slate-600 font-light leading-relaxed mb-8">
+              The process is a board consultation, a property and document review, a written flat-fee proposal, and a managed 30–60 day transition. There is no long-term contract; boards may cancel with 60 days notice.
+            </p>
+            <div className="flex flex-wrap gap-x-6 gap-y-3">
+              <Link
+                to="/how-to-choose-condo-management-company-chicago"
+                className="inline-flex items-center gap-2 text-sm text-gold-600 hover:text-gold-500 transition-colors"
+              >
+                How to choose a condo management company in Chicago <ArrowRight className="w-4 h-4" />
+              </Link>
+              <Link
+                to="/pricing"
+                className="inline-flex items-center gap-2 text-sm text-gold-600 hover:text-gold-500 transition-colors"
+              >
+                See pricing from $30 per unit <ArrowRight className="w-4 h-4" />
+              </Link>
             </div>
           </div>
         </div>
