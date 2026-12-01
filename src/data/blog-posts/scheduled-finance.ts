@@ -89,9 +89,9 @@ export const scheduledFinancePosts: BlogPost[] = [
   },
   {
     slug: 'how-to-read-condo-reserve-study',
-    title: 'How to Read a Condo Reserve Study Before the Next Budget',
+    title: 'Condo Reserve Studies: How to Read One Before Budget Season',
     metaDescription:
-      'A board-level guide to reading a condominium reserve study: components, useful life, funding plans, and the questions to ask before you adopt next year budget.',
+      'How to read a condo or HOA reserve study: components, useful life, funding plans, and the questions to ask before you adopt next year’s budget.',
     date: '2026-08-23',
     author: 'Mirsad Cerimovic, CAM, CMCA, AMS',
     category: 'Financial Management',

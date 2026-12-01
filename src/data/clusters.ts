@@ -57,12 +57,12 @@ const allClusters: Cluster[] = [
     money: '/services/financial-management',
     members: [
       { slug: 'reasonable-reserves-illinois-condo-law', areas: ['edgewater', 'uptown', 'rogers-park'], cross: ['vintage-chicago-condo-capital-planning'] },
-      { slug: 'how-to-read-condo-reserve-study', areas: ['west-loop', 'loop', 'edgewater'], siblings: ['fannie-freddie-condo-reserve-15-percent-2027'] },
+      { slug: 'how-to-read-condo-reserve-study', areas: ['west-loop', 'loop', 'edgewater', 'palatine', 'schaumburg'], siblings: ['fannie-freddie-condo-reserve-15-percent-2027'] },
       { slug: 'fannie-freddie-condo-reserve-15-percent-2027', areas: ['uptown', 'rogers-park', 'edgewater'], siblings: ['how-to-read-condo-reserve-study'] },
-      { slug: 'fannie-freddie-condo-eligibility-board-guide', areas: ['kenwood', 'south-loop', 'west-loop'], siblings: ['illinois-association-reserve-funds-fdic-coverage'] },
+      { slug: 'fannie-freddie-condo-eligibility-board-guide', areas: ['kenwood', 'south-loop', 'west-loop', 'arlington-heights', 'buffalo-grove'], siblings: ['illinois-association-reserve-funds-fdic-coverage'] },
       { slug: 'illinois-association-reserve-funds-fdic-coverage', areas: ['loop', 'edgewater', 'uptown'], siblings: ['condo-hoa-capital-project-loan-preparation', 'fannie-freddie-condo-eligibility-board-guide'] },
       { slug: 'condo-hoa-capital-project-loan-preparation', areas: ['rogers-park', 'kenwood', 'lakeview'], siblings: ['illinois-association-reserve-funds-fdic-coverage'] },
-      { slug: 'condo-special-assessments-illinois', areas: ['south-loop', 'west-loop', 'loop'], siblings: ['condo-hoa-capital-project-loan-preparation'] },
+      { slug: 'condo-special-assessments-illinois', areas: ['south-loop', 'west-loop', 'loop', 'des-plaines', 'mount-prospect'], siblings: ['condo-hoa-capital-project-loan-preparation'] },
       { slug: 'reserve-study-lender-will-accept-2027', areas: ['uptown', 'rogers-park', 'edgewater'] },
       { slug: 'condo-critical-repairs-lender-questionnaire', areas: ['kenwood', 'south-loop', 'west-loop'] },
     ],
@@ -74,7 +74,7 @@ const allClusters: Cluster[] = [
     money: '/services/financial-management',
     members: [
       { slug: 'illinois-condo-hoa-collection-policy-january-2027', areas: ['avondale', 'irving-park', 'portage-park'] },
-      { slug: 'condo-hoa-delinquency-escalation-process', areas: ['mayfair', 'north-park', 'albany-park'], siblings: ['illinois-association-late-fees-interest-policy'] },
+      { slug: 'condo-hoa-delinquency-escalation-process', areas: ['mayfair', 'north-park', 'albany-park', 'palatine', 'northfield'], siblings: ['illinois-association-late-fees-interest-policy'] },
       { slug: 'illinois-condo-association-liens-delinquency', areas: ['edison-park', 'ukrainian-village', 'avondale'], siblings: ['illinois-association-late-fees-interest-policy'] },
       { slug: 'illinois-condo-assessment-collection-possession-action', areas: ['irving-park', 'portage-park', 'mayfair'], siblings: ['illinois-association-late-fees-interest-policy', 'illinois-condo-association-liens-delinquency'] },
       { slug: 'illinois-association-late-fees-interest-policy', areas: ['north-park', 'albany-park', 'edison-park'], siblings: ['illinois-condo-assessment-collection-possession-action'] },
@@ -105,10 +105,10 @@ const allClusters: Cluster[] = [
     members: [
       { slug: 'condo-master-policy-vs-ho6-board-guide', areas: ['gold-coast', 'river-north', 'streeterville'], cross: ['who-pays-condo-water-leak-illinois'] },
       { slug: 'hoa-insurance-costs-illinois', areas: ['old-town', 'loop', 'south-loop'], siblings: ['condo-hoa-directors-officers-insurance-guide'] },
-      { slug: 'condo-hoa-insurance-renewal-checklist', areas: ['lakeview', 'gold-coast', 'river-north'], siblings: ['condo-hoa-directors-officers-insurance-guide'] },
+      { slug: 'condo-hoa-insurance-renewal-checklist', areas: ['lakeview', 'gold-coast', 'river-north', 'schaumburg', 'arlington-heights'], siblings: ['condo-hoa-directors-officers-insurance-guide'] },
       { slug: 'condo-hoa-directors-officers-insurance-guide', areas: ['streeterville', 'old-town', 'loop'], siblings: ['hoa-insurance-costs-illinois'] },
       { slug: 'illinois-association-fidelity-insurance-requirements', areas: ['south-loop', 'lakeview', 'gold-coast'], siblings: ['illinois-condo-insurance-deductible-charge-owner'] },
-      { slug: 'illinois-condo-insurance-deductible-charge-owner', areas: ['river-north', 'streeterville', 'old-town'], siblings: ['illinois-association-fidelity-insurance-requirements'] },
+      { slug: 'illinois-condo-insurance-deductible-charge-owner', areas: ['river-north', 'streeterville', 'old-town', 'buffalo-grove', 'des-plaines'], siblings: ['illinois-association-fidelity-insurance-requirements'] },
       { slug: 'illinois-condo-master-policy-section-12-requirements', areas: ['gold-coast', 'river-north', 'streeterville'] },
     ],
   },
@@ -143,8 +143,8 @@ const allClusters: Cluster[] = [
     pillar: 'adopting-enforcing-condo-hoa-rules-illinois',
     money: '/services/violation-management',
     members: [
-      { slug: 'adopting-enforcing-condo-hoa-rules-illinois', areas: ['wicker-park', 'logan-square', 'ukrainian-village'], cross: ['renting-out-your-condo-chicago-rules'] },
-      { slug: 'illinois-association-fines-notice-hearing', areas: ['wicker-park', 'logan-square', 'ukrainian-village'], siblings: ['common-condo-rule-violations-chicago'] },
+      { slug: 'adopting-enforcing-condo-hoa-rules-illinois', areas: ['wicker-park', 'logan-square', 'ukrainian-village', 'palatine', 'schaumburg'], cross: ['renting-out-your-condo-chicago-rules'] },
+      { slug: 'illinois-association-fines-notice-hearing', areas: ['wicker-park', 'logan-square', 'ukrainian-village', 'arlington-heights', 'mount-prospect'], siblings: ['common-condo-rule-violations-chicago'] },
       { slug: 'common-condo-rule-violations-chicago', areas: ['bucktown', 'roscoe-village', 'lakeview'], siblings: ['chicago-condo-short-term-rental-prohibited-buildings-list'] },
       { slug: 'chicago-condo-short-term-rental-prohibited-buildings-list', areas: ['wicker-park', 'logan-square', 'ukrainian-village'], siblings: ['common-condo-rule-violations-chicago'] },
       { slug: 'illinois-association-police-firefighter-vehicle-parking', areas: ['bucktown', 'roscoe-village', 'lakeview'] },
@@ -250,7 +250,7 @@ const allClusters: Cluster[] = [
     pillar: 'condo-repairs-owner-vs-association-illinois',
     money: '/condo-living',
     members: [
-      { slug: 'condo-repairs-owner-vs-association-illinois', areas: ['lakeview', 'lincoln-park', 'logan-square'], cross: ['chicago-condo-short-term-rental-prohibited-buildings-list'] },
+      { slug: 'condo-repairs-owner-vs-association-illinois', areas: ['lakeview', 'lincoln-park', 'logan-square', 'buffalo-grove', 'northfield'], cross: ['chicago-condo-short-term-rental-prohibited-buildings-list'] },
       { slug: 'moving-into-chicago-condo-guide', areas: ['wicker-park', 'roscoe-village', 'lincoln-square'], siblings: ['renting-out-your-condo-chicago-rules'] },
       { slug: 'renting-out-your-condo-chicago-rules', areas: ['bucktown', 'andersonville', 'lakeview'], siblings: ['moving-into-chicago-condo-guide'] },
       { slug: 'first-time-condo-buyer-guide-chicago', areas: ['lincoln-park', 'logan-square', 'wicker-park'], siblings: ['renting-out-your-condo-chicago-rules'] },
@@ -272,8 +272,8 @@ const allClusters: Cluster[] = [
     pillar: 'glenview-townhome-hoa-board-guide',
     money: '/services/townhome-management',
     members: [
-      { slug: 'glenview-townhome-hoa-board-guide', areas: ['glenview', 'northbrook', 'wilmette'] },
-      { slug: 'townhome-association-maintenance-responsibilities-illinois', areas: ['park-ridge', 'des-plaines', 'mount-prospect'] },
+      { slug: 'glenview-townhome-hoa-board-guide', areas: ['glenview', 'northbrook', 'wilmette', 'northfield'] },
+      { slug: 'townhome-association-maintenance-responsibilities-illinois', areas: ['park-ridge', 'des-plaines', 'mount-prospect', 'arlington-heights', 'palatine', 'buffalo-grove', 'schaumburg', 'northfield'] },
     ],
   },
 ];

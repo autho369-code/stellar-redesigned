@@ -13,6 +13,7 @@ import { ServiceSchema } from '../../components/seo/ServiceSchema';
 import { ServiceFAQ } from '../../components/seo/ServiceFAQ';
 import { condominiumManagementFaqs } from '../../data/service-faqs';
 import LeadFormSection from '../../components/LeadFormSection';
+import ServiceAreaLinks from '../../components/ServiceAreaLinks';
 
 const deliverables = [
   {
@@ -320,6 +321,7 @@ export default function CondominiumManagement() {
       <ClusterGuides cluster="management" />
       <ServiceAreasStrip service="condominium-management" />
       <ReviewSection placement="service-condominium-management" />
+      <ServiceAreaLinks variant="condo" />
       <LeadFormSection source="service-condominium-management" />
       <CTASection />
     </>

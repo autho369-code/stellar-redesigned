@@ -10,9 +10,10 @@ import type { BlogPost } from './index';
 export const scheduledOct2026FinancePosts: BlogPost[] = [
   {
     slug: 'illinois-condo-owners-independent-audit-rights',
-    title: 'Can Illinois Condo Owners Demand an Independent Audit?',
+    title: 'Condo Association Audits in Illinois: Owner Rights and Board Duties',
+    seoTitle: 'Condo Association Audits in Illinois: Owner and Board Rights',
     metaDescription:
-      'Illinois condo law gives owners an annual itemized accounting and records access, not a statutory audit petition. What boards should check and do.',
+      'Condo association audits in Illinois: owners get an annual itemized accounting and records access, not a statutory audit petition. What boards should do.',
     date: '2026-10-25',
     author: 'Mirsad Cerimovic, CAM, CMCA, AMS',
     category: 'Financial Management',

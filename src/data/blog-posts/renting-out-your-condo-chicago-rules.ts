@@ -1,10 +1,10 @@
 export const rentingOutYourCondoChicago = {
   slug: 'renting-out-your-condo-chicago-rules',
-  title: 'Renting Out Your Chicago Condo: Association Rules and City Law, Explained',
-  seoTitle: 'Renting Out a Chicago Condo: Rules for Owners and Boards',
+  title: 'Chicago Condo Rental Restrictions: Rules for Owners and Boards',
+  seoTitle: 'Chicago Condo Rental Restrictions for Owners and Boards',
   dateModified: '2026-11-26',
   metaDescription:
-    'Can you rent out your Chicago condo? Only if your association’s documents allow it. Rental caps, lease terms, board approval and city rules explained.',
+    'Chicago condo rental restrictions: you can rent only if the association’s documents allow it. Caps, lease terms, board approval and city rules explained.',
   date: '2026-08-13',
   author: 'Mirsad Cerimovic, CAM, CMCA, AMS',
   category: 'Rules & Leasing',

@@ -1,3 +1,4 @@
+import { brand } from '../../brand/brand.config';
 import ReviewSection from '../../components/ReviewSection';
 import TrustBar from '../../components/TrustBar';
 import HeroOffer from '../../components/HeroOffer';
@@ -11,6 +12,7 @@ import { ServiceFAQ } from '../../components/seo/ServiceFAQ';
 import { financialManagementFaqs } from '../../data/service-faqs';
 import { ServiceSchema } from '../../components/seo/ServiceSchema';
 import LeadFormSection from '../../components/LeadFormSection';
+import ServiceAreaLinks from '../../components/ServiceAreaLinks';
 
 export default function FinancialManagement() {
   const features = [
@@ -42,8 +44,8 @@ export default function FinancialManagement() {
   return (
     <>
       <SEOHead
-        title="HOA & Condo Financial Management Chicago | Stellar"
-        description="Association financial management in Chicago: budgets, reserves, assessment collection, monthly reporting, invoice support, and transparent board controls."
+        title={`Condo and HOA Financial Management in Illinois | ${brand.shortName}`}
+        description="HOA and condo financial management in Illinois: budgets, reserves, assessment collection, monthly reporting, invoice support, and transparent board controls."
         canonical="https://www.stellarpropertygroup.com/services/financial-management"
       />
       <ServiceSchema name="Chicago Association Financial Management" description="Financial management for condominium, HOA, and townhome associations, including budgets, reserves, assessment collection, reporting, and board controls." canonical="https://www.stellarpropertygroup.com/services/financial-management" serviceType="Community Association Financial Management" />
@@ -66,7 +68,7 @@ export default function FinancialManagement() {
                 The Practice · 04 · Financial Services
               </p>
               <h1 className="font-display font-light text-4xl sm:text-5xl lg:text-6xl text-ink leading-[1.04] text-balance">
-                Association Financial <em className="font-medium text-gold-600">Management</em>
+                Condo and HOA financial <em className="font-medium text-gold-600">management</em> in Illinois
               </h1>
             </div>
             <div className="lg:col-span-4 lg:col-start-9">
@@ -216,6 +218,7 @@ export default function FinancialManagement() {
       <ServiceAreasStrip service="financial-management" />
       <ServiceFAQ items={financialManagementFaqs} title="What Chicago boards ask about association finances." />
       <ReviewSection placement="service-financial-management" />
+      <ServiceAreaLinks variant="financial" />
       <LeadFormSection source="service-financial-management" />
       <CTASection />
     </>

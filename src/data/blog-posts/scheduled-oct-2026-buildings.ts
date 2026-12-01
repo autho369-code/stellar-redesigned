@@ -214,9 +214,10 @@ export const scheduledOct2026BuildingPosts: BlogPost[] = [
   },
   {
     slug: 'chicago-condo-frozen-pipes-winter-checklist',
-    title: 'Preventing Frozen and Burst Pipes in Chicago Condo Buildings: A Winter Checklist for Boards',
+    title: 'Frozen Pipe Prevention for Chicago Condo Buildings: A Winter Checklist',
+    seoTitle: 'Frozen Pipe Prevention for Chicago Condo Buildings',
     metaDescription:
-      'A winter checklist for Chicago condo boards to prevent frozen and burst pipes, what to do when one bursts, and where the who-pays answer comes from.',
+      'Frozen pipe prevention for Chicago condo boards: a winter checklist, what to do when a pipe bursts, and where the who-pays answer comes from.',
     date: '2026-11-05',
     author: 'Mirsad Cerimovic, CAM, CMCA, AMS',
     category: 'Maintenance',

@@ -11,6 +11,7 @@ import { ServiceSchema } from '../../components/seo/ServiceSchema';
 import { ServiceFAQ } from '../../components/seo/ServiceFAQ';
 import { townhomeManagementFaqs } from '../../data/service-faqs';
 import LeadFormSection from '../../components/LeadFormSection';
+import ServiceAreaLinks from '../../components/ServiceAreaLinks';
 
 export default function TownhomeManagement() {
   const features = [
@@ -225,6 +226,7 @@ export default function TownhomeManagement() {
       <ClusterGuides cluster="buildings" />
       <ServiceAreasStrip service="townhome-management" />
       <ReviewSection placement="service-townhome-management" />
+      <ServiceAreaLinks variant="townhome" />
       <LeadFormSection source="service-townhome-management" />
       <CTASection />
     </>
