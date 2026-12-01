@@ -127,6 +127,9 @@ export default function HOAManagement() {
               <p className="text-lg text-slate-600 font-light leading-relaxed">
                 {`Stellar provides full-service HOA and townhome management in Chicago: a dedicated manager, monthly board-ready financials and a flat fee starting at $${business.priceFrom} per unit per month, ${business.priceTerms}.`}
               </p>
+              <p className="mt-4 text-lg text-slate-600 font-light leading-relaxed">
+                <strong className="font-semibold text-ink">Quick answer:</strong> Illinois-licensed HOA, condominium and townhome management firms serve Chicago boards. 225 ILCS 427/15 requires a current license to provide community association management services, unless exempt, and 225 ILCS 427/50 covers licensed firms. Chicago HOA boards should compare licenses, what the monthly fee includes, and the written contract terms. Stellar Property Management is an Illinois-licensed community association management firm serving condominium, HOA and townhome associations in Chicago and the suburbs. Starting at $30 per unit per month, everything included, with no extra fees.
+              </p>
             </div>
           </div>
           <div className="mt-12 flex flex-wrap items-center gap-5">

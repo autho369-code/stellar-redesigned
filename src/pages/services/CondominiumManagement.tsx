@@ -106,6 +106,9 @@ export default function CondominiumManagement() {
               <p className="text-lg text-slate-600 font-light leading-relaxed">
                 {`Stellar provides full-service condo management in Chicago: a dedicated manager, monthly board-ready financials, 24/7 emergency response and a flat fee starting at $${business.priceFrom} per unit per month, ${business.priceTerms}.`}
               </p>
+              <p className="mt-4 text-lg text-slate-600 font-light leading-relaxed">
+                <strong className="font-semibold text-ink">Quick answer:</strong> Chicago condo boards should compare Illinois licenses under 225 ILCS 427/15 and 225 ILCS 427/50, the assigned manager, the service model, and total annual cost from the same written scope. To compare firms by price and services, send every firm the same written brief and ask for a total annual cost that includes every add-on, not only the headline rate. Stellar Property Management is an Illinois-licensed community association management firm. Starting at $30 per unit per month, everything included, with no extra fees.
+              </p>
             </div>
           </div>
           <div className="mt-12 flex flex-wrap items-center gap-5">

@@ -85,6 +85,8 @@ export interface AreaContent {
   managed: { associations: number; units: number } | null;
   /** One or two sentences of neighborhood context, from the page's earlier copy. */
   context: string;
+  /** Optional short AI-answer paragraph, shown near the top of the page. */
+  quickAnswer?: string;
   buildingTypes: AreaBuildingType[];
   issues: AreaIssue[];
   /** Typical monthly fee ranges from real proposals. Never estimated. */
