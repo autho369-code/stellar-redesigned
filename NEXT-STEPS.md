@@ -3,6 +3,25 @@
 Updated: 2026-11-30. Every session reads this first and updates it at the end.
 
 ## For Claude
+- [x] Nov 30 (night, Chrome session with Mirsad): **Search Console work, done in his account
+      at his request.** (1) Request indexing sent and confirmed for `/pricing`,
+      `/services/hoa-management`, `/property-management-glenview` and
+      `/property-management-evanston`. `/services/hoa-management` was never indexed
+      ("Discovered - currently not indexed"); the other three were indexed. (2) The non-www
+      `https://stellarpropertygroup.com/sitemap.xml` (submitted Jul 13, 2025, 149 pages) is
+      removed. Only `https://www.stellarpropertygroup.com/sitemap.xml` is left (188 pages,
+      read Nov 30). (3) There are **no 2015-2019 sitemaps** in the domain property
+      `stellarpropertygroup.com`, and his Google account has no other Stellar property
+      (only portier369.com and centerpointmgmt.com). Nothing more to delete.
+      **Google Business Profile, looked at only, nothing changed:** primary category is
+      "Property management company", no secondary categories. Google offers no condo or HOA
+      *management* category: the only matches are "Homeowners' association", "Condominium
+      complex" and "Condominium rental agency". The profile description still says
+      29 associations and about 1,422 residences. **Not done:** profile edits (waiting for
+      Mirsad's choice of categories and service list) and directory submissions (the fact
+      sheet `/workspace/orion-kb/directory-fact-sheet.md` was not in that session).
+      Recheck in Search Console Dec 3-7: are the four pages recrawled, and is
+      `/services/hoa-management` indexed?
 - [x] Nov 27 evening: **Full-scope audit pass (PRs #96, #97).** Status of every audit item:
       `/workspace/orion-kb/full_scope_status_2026-11-27.md` (58 checks: 40 done, 9 fixed now,
       5 need Mirsad, 4 excluded by owner rule). Shipped: chat launcher scroll-reveal on phones
@@ -112,7 +131,8 @@ Updated: 2026-11-30. Every session reads this first and updates it at the end.
         closest pair in the set is Edgewater / Streeterville at 30.4% (limit 35%). Run
         `scripts/check-uniqueness.mjs` before editing area pages or `src/data/clusters.ts`.
   - [ ] Glenview office address is not published anywhere: needs Mirsad.
-  - [ ] Search Console: request indexing again (quota was exceeded Nov 26).
+  - [x] Search Console: request indexing again (quota was exceeded Nov 26).
+        -> Done Nov 30 for four pages (see the Nov 30 night entry at the top).
 - [x] Nov 27: **Eight northwest-suburb area pages live** (PR #84): Park Ridge, Des Plaines,
       Mount Prospect, Arlington Heights, Palatine, Buffalo Grove, Schaumburg, Northfield.
       Each has a sourced housing snapshot (Census ACS via CMAP, DePaul IHS), village rules
@@ -576,8 +596,10 @@ Updated: 2026-11-30. Every session reads this first and updates it at the end.
       -> Done Nov 27: Avondale, River North, Morton Grove, Lincoln Park, Evanston, Uptown, Andersonville and Gold Coast are all upgraded.
 - [ ] **Do NOT add back** the 12 / 48 / 120-unit fee example on /pricing. It is
       still item 60 in the brief, but Mirsad said no (Nov 26). His word wins.
-- [ ] **Needs Mirsad's OK (outside account):** remove the stale 2015-2019
+- [x] **Needs Mirsad's OK (outside account):** remove the stale 2015-2019
       sitemaps in Search Console. Do not touch the current www sitemap.
+      -> Closed Nov 30: none exist in the domain property. The non-www sitemap.xml was
+      removed with Mirsad's OK; only the www sitemap is left.
 - [x] Nov 26: **Answers from Mirsad.** Vercel plan is **Pro**, so the custom
       click events are recorded. Proposal turnaround "within two business
       days" is true and is now in the end block (`PROPOSAL_TURNAROUND`).
@@ -698,6 +720,12 @@ Updated: 2026-11-30. Every session reads this first and updates it at the end.
 
       -> Done early on Nov 27 (see `geo-log.md` round 3): Stellar now appears for the Glenview and North Shore questions (0 of 3 on Oct 28); still absent from 'best condo management company Chicago'. Snippets still show stale $20 / 29 / 1,422.
 ## For Mirsad (only he can do these)
+- [ ] **Google profile (Nov 30):** say which secondary categories you want, if any, and
+      give the list of services to add. Google has no condo or HOA management category, so
+      "Property management company" stays the best primary. Also say if the description
+      should change from 29 / 1,422 to the 30+ / about 1,500 wording.
+- [ ] **Directory fact sheet:** paste or attach it in the session that will fill in the
+      directory forms.
 - [ ] **Phase 2 questions:** (1) Old Town was not in the brief's area lists —
       Claude put it with the vintage neighborhoods. OK? (2) The live guide
       "Why Stellar Runs on Portier369" says Stellar runs on Portier369; the
