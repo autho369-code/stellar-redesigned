@@ -60,10 +60,11 @@ test('contact submit: three steps, same fields, one Contact Form Submit, /contac
   await page.goto('/contact?source=test-suite');
   await page.waitForSelector('html[data-app-ready]');
 
+  await expect(page.locator('#name')).toBeVisible();
+  await expect(page.locator('#email')).toBeVisible();
   await page.selectOption('#property_type', 'Condominium association');
   await page.fill('#number_of_units', '24');
   await page.fill('#property_address', '1 Test St, Chicago');
-  await expect(page.locator('#name')).toBeHidden();
   await page.locator('[data-step-next]').click();
   await page.selectOption('#contract_timing', '1–3 months');
   await page.fill('#message', 'TEST message');
@@ -71,9 +72,9 @@ test('contact submit: three steps, same fields, one Contact Form Submit, /contac
 
   // Reaching the last step must not send the form or show errors by itself.
   await expect(page.locator('#name-error')).toHaveCount(0);
-  // Name and email are required: an empty send shows the errors and posts nothing.
+  // Name and email are required: an empty send is blocked by native validation and posts nothing.
   await page.locator('button[type="submit"]').click();
-  await expect(page.locator('#name-error')).toBeVisible();
+  await expect(page.locator('#name:invalid')).toBeVisible();
   expect(posts.length).toBe(0);
 
   await page.fill('#name', 'TEST Person');
@@ -108,7 +109,7 @@ test('contact form: general inquiry is one step and needs a message', async ({ p
   await page.fill('#name', 'TEST Person');
   await page.fill('#email', 'test@example.com');
   await page.locator('button[type="submit"]').click();
-  await expect(page.locator('#message-error')).toBeVisible();
+  await expect(page.locator('#message:invalid')).toBeVisible();
   expect(posts.length).toBe(0);
   await page.fill('#message', 'TEST general');
   await page.locator('button[type="submit"]').click();

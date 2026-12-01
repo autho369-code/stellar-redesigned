@@ -23,10 +23,12 @@ for (const [path, source] of pages) {
     await section.scrollIntoViewIfNeeded();
     await expect(section.locator('form')).toBeVisible({ timeout: 15000 });
     await expect(section.getByText('Step 1 of 3')).toBeVisible();
-    await section.locator('[data-step-next]').click();
-    await section.locator('[data-step-next]').click();
+    await expect(section.locator('#name')).toBeVisible();
+    await expect(section.locator('#email')).toBeVisible();
     await section.locator('#name').fill('Test Board');
     await section.locator('#email').fill('test@example.com');
+    await section.locator('[data-step-next]').click();
+    await section.locator('[data-step-next]').click();
     await section.locator('button[type=submit]').click();
     await page.waitForURL('**/contact/thanks');
     expect(posted?.lead_source).toBe(source);

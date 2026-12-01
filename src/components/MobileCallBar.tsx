@@ -22,7 +22,7 @@ export default function MobileCallBar() {
         Call {business.phoneDisplay}
       </a>
       <Link
-        to={`/contact?source=${encodeURIComponent(source)}`}
+        to={pathname === '/pricing' ? '/pricing#proposal-form' : `/contact?source=${encodeURIComponent(source)}`}
         data-proposal-cta="sticky-bar"
         data-proposal-page={pathname}
         className="flex items-center justify-center h-16 bg-gold-300 text-sm font-semibold text-ink"

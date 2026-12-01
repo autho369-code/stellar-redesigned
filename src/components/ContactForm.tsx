@@ -146,11 +146,8 @@ export function ContactForm({ source, embedded = false }: ContactFormProps = {})
 
   const handleSubmit = async (event: React.FormEvent) => {
     event.preventDefault();
-    // Enter inside an earlier step moves on; only the last step sends.
-    if (isBoardInquiry && step < STEPS.length - 1) {
-      goToStep(step + 1);
-      return;
-    }
+    // Name and email are on step 1 and stay visible, so a submit from any
+    // step can be sent. Next remains a type="button" and only advances.
     const found: typeof errors = {};
     if (!formData.name.trim()) found.name = 'Please enter your name.';
     if (!EMAIL_PATTERN.test(formData.email.trim())) found.email = 'Please enter a valid email address.';
@@ -291,7 +288,14 @@ export function ContactForm({ source, embedded = false }: ContactFormProps = {})
         </div>
       )}
 
-      <form onSubmit={handleSubmit} noValidate className="space-y-7">
+      <form
+        action="https://api.web3forms.com/submit"
+        method="POST"
+        onSubmit={handleSubmit}
+        className="space-y-7"
+      >
+        <input type="hidden" name="access_key" value={import.meta.env.VITE_WEB3FORMS_ACCESS_KEY ?? ''} />
+        <input type="hidden" name="redirect" value="https://www.stellarpropertygroup.com/contact/thanks" />
         <input type="hidden" name="inquiry_type" value={formData.inquiry_type} />
         <input type="hidden" name="lead_source" value={leadSource} />
         {/* Hidden from people; bots fill it in. */}
@@ -312,12 +316,25 @@ export function ContactForm({ source, embedded = false }: ContactFormProps = {})
             </ol>
             <h3 ref={stepHeading} tabIndex={-1} className="mt-7 scroll-mt-32 font-display text-xl text-ink outline-none">{STEPS[step]}</h3>
             <p className="mt-2 text-sm font-light text-slate-600">
-              {step === 0 && 'These details let us research the property before we call. Every question on this step is optional.'}
+              {step === 0 && 'Only your name and email are required.'}
               {step === 1 && 'Tell us where things stand. Every question on this step is optional.'}
               {step === 2 && 'Only your name and email are required.'}
             </p>
           </div>
         )}
+
+        <div className="grid gap-6 md:grid-cols-2">
+            <div>
+              <label htmlFor="name" className={labelClass}><User className="mr-2 h-4 w-4" />Full name *</label>
+              <input id="name" name="name" type="text" required aria-required="true" aria-invalid={!!errors.name} aria-describedby={errors.name ? 'name-error' : undefined} autoComplete="name" value={formData.name} onChange={handleChange} className={inputClass} placeholder="Your name" />
+              {errorText('name')}
+            </div>
+            <div>
+              <label htmlFor="email" className={labelClass}><Mail className="mr-2 h-4 w-4" />Email *</label>
+              <input type="email" id="email" name="email" required aria-required="true" aria-invalid={!!errors.email} aria-describedby={errors.email ? 'email-error' : undefined} autoComplete="email" value={formData.email} onChange={handleChange} className={inputClass} placeholder="you@example.com" />
+              {errorText('email')}
+            </div>
+        </div>
 
         {isBoardInquiry && (
           <>
@@ -393,16 +410,6 @@ export function ContactForm({ source, embedded = false }: ContactFormProps = {})
         <div className={onStep(2) ? undefined : 'hidden'}>
           <div className="grid gap-6 md:grid-cols-2">
             <div>
-              <label htmlFor="name" className={labelClass}><User className="mr-2 h-4 w-4" />Full name *</label>
-              <input id="name" name="name" aria-required="true" aria-invalid={!!errors.name} aria-describedby={errors.name ? 'name-error' : undefined} autoComplete="name" value={formData.name} onChange={handleChange} className={inputClass} placeholder="Your name" />
-              {errorText('name')}
-            </div>
-            <div>
-              <label htmlFor="email" className={labelClass}><Mail className="mr-2 h-4 w-4" />Email *</label>
-              <input type="email" id="email" name="email" aria-required="true" aria-invalid={!!errors.email} aria-describedby={errors.email ? 'email-error' : undefined} autoComplete="email" value={formData.email} onChange={handleChange} className={inputClass} placeholder="you@example.com" />
-              {errorText('email')}
-            </div>
-            <div>
               <label htmlFor="phone" className={labelClass}><Phone className="mr-2 h-4 w-4" />Phone</label>
               <input type="tel" id="phone" name="phone" autoComplete="tel" value={formData.phone} onChange={handleChange} className={inputClass} placeholder="(773) 555-0123" />
             </div>
@@ -456,7 +463,7 @@ export function ContactForm({ source, embedded = false }: ContactFormProps = {})
 
         <div className={isBoardInquiry && step !== 1 ? 'hidden' : undefined}>
           <label htmlFor="message" className={labelClass}><MessageSquare className="mr-2 h-4 w-4" />{isBoardInquiry ? 'Anything else we should know?' : 'Message *'}</label>
-          <textarea id="message" name="message" aria-required={!isBoardInquiry} aria-invalid={!!errors.message} aria-describedby={errors.message ? 'message-error' : undefined} value={formData.message} onChange={handleChange} rows={isBoardInquiry ? 4 : 6} className={`${inputClass} resize-none`} placeholder={isBoardInquiry ? 'Optional context about your board, building, or current management concerns' : 'How can we help?'} />
+          <textarea id="message" name="message" required={!isBoardInquiry} aria-required={!isBoardInquiry} aria-invalid={!!errors.message} aria-describedby={errors.message ? 'message-error' : undefined} value={formData.message} onChange={handleChange} rows={isBoardInquiry ? 4 : 6} className={`${inputClass} resize-none`} placeholder={isBoardInquiry ? 'Optional context about your board, building, or current management concerns' : 'How can we help?'} />
           {errorText('message')}
         </div>
 
@@ -497,19 +504,18 @@ export function ContactForm({ source, embedded = false }: ContactFormProps = {})
           )}
           {/* Separate keys: React must not turn the Next button into the send
               button in the middle of a click, or the click would send the form. */}
-          {isLastStep ? (
-            <button key="send" type="submit" disabled={isSubmitting} className="flex flex-1 items-center justify-center gap-3 bg-gold-600 px-8 py-4 text-sm font-semibold text-white transition-colors hover:bg-gold-700 disabled:cursor-not-allowed disabled:bg-slate-400">
-              {isSubmitting ? (
-                <><span className="h-5 w-5 animate-spin rounded-full border-2 border-white border-t-transparent" />Submitting…</>
-              ) : (
-                <><Send className="h-5 w-5" />{isBoardInquiry ? 'Request My Board Consultation' : 'Send Inquiry'}</>
-              )}
-            </button>
-          ) : (
-            <button key="next" type="button" data-step-next onClick={() => goToStep(step + 1)} className="flex flex-1 items-center justify-center gap-3 bg-gold-600 px-8 py-4 text-sm font-semibold text-white transition-colors hover:bg-gold-700">
+          {!isLastStep && (
+            <button key="next" type="button" data-step-next onClick={() => goToStep(step + 1)} className="flex flex-1 items-center justify-center gap-3 border border-slate-300 bg-white px-8 py-4 text-sm font-semibold text-ink transition-colors hover:border-gold-500">
               Next<ArrowRight className="h-5 w-5" />
             </button>
           )}
+          <button key="send" type="submit" disabled={isSubmitting} className="flex flex-1 items-center justify-center gap-3 bg-gold-600 px-8 py-4 text-sm font-semibold text-white transition-colors hover:bg-gold-700 disabled:cursor-not-allowed disabled:bg-slate-400">
+            {isSubmitting ? (
+              <><span className="h-5 w-5 animate-spin rounded-full border-2 border-white border-t-transparent" />Submitting…</>
+            ) : (
+              <><Send className="h-5 w-5" />{isBoardInquiry ? 'Request My Board Consultation' : 'Send Inquiry'}</>
+            )}
+          </button>
         </div>
 
         <p className="text-center text-xs leading-relaxed text-slate-600">
