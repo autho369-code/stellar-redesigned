@@ -33,6 +33,10 @@ export const condominiumManagementFaqs: ServiceFAQItem[] = [
     question: 'Do you manage high-rise condominiums with on-site staff?',
     answer: 'Yes. Our high-rise practice covers door staff and engineer supervision, building-system maintenance programs, elevator and life-safety compliance, and the capital planning cadence that towers on the lakefront require. High-rise communities receive the same dedicated-manager model with staffing oversight added to the scope.',
   },
+  {
+    question: 'How should a board compare condo management companies in Chicago?',
+    answer: 'Check for an active Illinois Community Association Management Firm license, a credentialed manager (CMCA, AMS or PCAM), a flat fee in writing instead of a percentage of the budget, a local office and a 24/7 emergency line, and a written 30–60 day transition plan. Stellar Property Management is Illinois-licensed (firm license 291000211), is led by a CMCA- and AMS-credentialed principal, prices a flat fee starting at $30 per unit per month, everything included, with no extra fees, and keeps a Chicago office at 5107 N Western Ave that answers building emergencies 24/7.',
+  },
 ];
 
 export const hoaManagementFaqs: ServiceFAQItem[] = [
@@ -67,6 +71,10 @@ export const hoaManagementFaqs: ServiceFAQItem[] = [
   {
     question: 'How is Stellar different from national HOA management firms?',
     answer: 'One dedicated manager instead of a rotating account team, a flat fee instead of percentage-based pricing, a Chicago office that answers its own 24/7 line instead of a national call center, and monthly board-ready financials instead of quarterly boilerplate. That model is why 96% of our client associations stay with us year over year.',
+  },
+  {
+    question: 'What should a board look for in Chicago HOA management?',
+    answer: 'Look for a firm that manages homeowners associations, not rental apartments; quotes a flat fee rather than a percentage of the budget; assigns a dedicated manager; delivers monthly board-ready financials; and answers building emergencies 24/7 from a Chicago office. Stellar Property Management starts at $30 per unit per month, everything included, with no extra fees, and boards may cancel with 60 days notice.',
   },
 ];
 

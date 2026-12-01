@@ -102,7 +102,7 @@ const schema = {
       // directories list both; naming them here lets Google and answer engines
       // join the listings into one business instead of two weak ones.
       legalName: business.legalName,
-      alternateName: [business.alternateName],
+      alternateName: [business.alternateName, 'Stellar Management Chicago'],
       disambiguatingDescription:
         'Chicago community association (condo, HOA and townhome) management firm at 5107 N Western Ave. Not affiliated with Stellar Properties Inc. of Carol Stream or Stellar Management of New York.',
       description:
@@ -287,7 +287,7 @@ export default function Home() {
               </p>
 
               <h1 className="font-display font-light text-[2.4rem] leading-[1.08] sm:text-5xl lg:text-[3.5rem] lg:leading-[1.07] text-paper mb-7 text-balance">
-                Condo and HOA management in Chicago, from ${business.priceFrom} per unit a month.
+                {`${brand.name}: condo and HOA management in Chicago, from $${business.priceFrom} per unit a month.`}
               </h1>
 
               {/* Proof above the fold: the same figures and wording as the trust bar. */}
@@ -298,12 +298,20 @@ export default function Home() {
               </ul>
 
               <p className="text-lg text-paper/75 font-light leading-relaxed mb-5 max-w-xl">
-                {`A flat fee starting at $${business.priceFrom} per unit per month, ${business.priceTerms}. Your board gets a dedicated manager, monthly board-ready financials, and one phone number that answers building emergencies 24/7.`}
+                {`${brand.name} — the Chicago firm boards also search for as Stellar Management Chicago — charges a flat fee starting at $${business.priceFrom} per unit per month, ${business.priceTerms}. Your board gets a dedicated manager, monthly board-ready financials, and one phone number that answers building emergencies 24/7.`}
               </p>
 
               <p className="text-base text-paper/75 font-light leading-relaxed mb-9 max-w-xl">
                 Condominium, HOA and townhome associations are all we do. We do
-                not manage apartment rentals.
+                not manage apartment rentals. See{' '}
+                <Link to="/services/condominium-management" className="underline decoration-gold-500 underline-offset-4 hover:text-gold-300">
+                  condo management in Chicago
+                </Link>
+                {' '}and{' '}
+                <Link to="/services/hoa-management" className="underline decoration-gold-500 underline-offset-4 hover:text-gold-300">
+                  Chicago HOA management
+                </Link>
+                .
               </p>
 
               <div className="flex flex-wrap items-center gap-x-7 gap-y-5">

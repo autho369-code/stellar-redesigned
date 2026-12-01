@@ -309,7 +309,7 @@ export function organizationNode() {
     '@id': ORG_ID,
     name: business.name,
     legalName: business.legalName,
-    alternateName: [business.alternateName],
+    alternateName: [business.alternateName, 'Stellar Management Chicago'],
     disambiguatingDescription:
       `Chicago community association (condo, HOA and townhome) management firm at ${brand.address.street}. Not affiliated with Stellar Properties Inc. of Carol Stream or Stellar Management of New York.`,
     description:
