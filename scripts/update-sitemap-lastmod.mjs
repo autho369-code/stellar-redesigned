@@ -10,7 +10,7 @@
 // the next deploy does not stamp a later date on the same content.
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { getChicagoCalendarDate } from './publication-date.mjs';
+import { getChicagoCalendarDate, PUBLISHING_FROZEN_AT } from './publication-date.mjs';
 import {
   buildUrls, contentHash, distFileFor, manifestPath, pageRoutes, readManifest, renderSitemap, root,
 } from './sitemap-lib.mjs';
@@ -19,6 +19,12 @@ const today = getChicagoCalendarDate();
 const manifest = readManifest();
 const routes = pageRoutes();
 const changed = [];
+
+if (PUBLISHING_FROZEN_AT) {
+  console.log(`[sitemap] publishing is frozen at ${PUBLISHING_FROZEN_AT}; lastmod dates and the sitemap are left unchanged.`);
+  process.exit(0);
+}
+
 
 for (const route of routes) {
   const file = distFileFor(route);

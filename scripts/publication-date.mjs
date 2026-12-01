@@ -1,9 +1,11 @@
-// Publishing resumed 2026-11-27 (owner decision: lift the freeze). A guide goes
-// live on its own date; guides dated in the future stay scheduled. To freeze
-// again, set this to a YYYY-MM-DD string in BOTH files (keep this file in sync
-// with src/utils/publication-date.ts) and disable the GitHub workflow
-// "Publish daily association guide".
-export const PUBLISHING_FROZEN_AT = null;
+// Publishing is frozen at 2026-11-30 (owner decision, Dec 1, 2026).
+// A guide goes live on its own date only when that date is on or before
+// this cutoff. Guides dated after it stay scheduled. To lift the freeze,
+// set this to null in BOTH files (keep this file in sync with
+// src/utils/publication-date.ts). The daily publisher workflow cannot be
+// disabled with the current token; verify-publication-schedule.mjs exits
+// non-zero while this is set so the cron cannot commit, push, or ping IndexNow.
+export const PUBLISHING_FROZEN_AT = '2026-11-30';
 
 /** Today's calendar date in Chicago, as YYYY-MM-DD. */
 export function getChicagoCalendarDate(date = new Date()) {

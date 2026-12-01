@@ -1,6 +1,18 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { PUBLISHING_FROZEN_AT } from './publication-date.mjs';
+
+// The daily publisher workflow cannot be edited (token lacks workflow scope).
+// Exiting non-zero here stops that job before it builds, commits a marker,
+// pushes to main, or pings IndexNow. Regular PR CI does not run this script.
+if (PUBLISHING_FROZEN_AT) {
+  console.error(
+    `Publishing is frozen at ${PUBLISHING_FROZEN_AT}. The daily publisher is a no-op until the freeze is lifted.`,
+  );
+  process.exit(1);
+}
+
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const blogDir = join(root, 'src/data/blog-posts');

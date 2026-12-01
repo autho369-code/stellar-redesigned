@@ -2,7 +2,12 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
-import { getChicagoPublicationDate } from './publication-date.mjs';
+import { getChicagoPublicationDate, PUBLISHING_FROZEN_AT } from './publication-date.mjs';
+
+if (PUBLISHING_FROZEN_AT) {
+  console.log(`Publishing is frozen at ${PUBLISHING_FROZEN_AT}; skipping IndexNow.`);
+  process.exit(0);
+}
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const today = getChicagoPublicationDate();
