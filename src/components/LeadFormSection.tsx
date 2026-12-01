@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { Phone } from 'lucide-react';
 import { business } from '../data/business';
 import { PROPOSAL_TURNAROUND } from '../data/ctaPosts';
@@ -18,6 +19,12 @@ interface Props {
  * Copy here reuses the site's existing price and turnaround wording.
  */
 export default function LeadFormSection({ source, heading = 'Request a flat-fee proposal', eyebrow, tone = 'ivory' }: Props) {
+  // Native hash links scroll on their own. This covers landing on /pricing#proposal-form
+  // after the client app hydrates, when the browser may not repeat the jump.
+  useEffect(() => {
+    if (window.location.hash !== '#proposal-form') return;
+    document.getElementById('proposal-form')?.scrollIntoView();
+  }, []);
   return (
     <section id="proposal-form" aria-labelledby="lead-form-heading" className={`scroll-mt-24 border-t border-slate-200 py-12 lg:py-14 ${tone === 'white' ? 'bg-white' : 'bg-ivory-100'}`}>
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 grid gap-10 lg:grid-cols-12 lg:gap-14 items-start">

@@ -21,14 +21,25 @@ export default function MobileCallBar() {
         <Phone className="h-4 w-4 text-gold-300" aria-hidden />
         Call {business.phoneDisplay}
       </a>
-      <Link
-        to={pathname === '/pricing' ? '/pricing#proposal-form' : `/contact?source=${encodeURIComponent(source)}`}
-        data-proposal-cta="sticky-bar"
-        data-proposal-page={pathname}
-        className="flex items-center justify-center h-16 bg-gold-300 text-sm font-semibold text-ink"
-      >
-        Get a flat-fee proposal
-      </Link>
+      {pathname === '/pricing' ? (
+        <a
+          href="#proposal-form"
+          data-proposal-cta="sticky-bar"
+          data-proposal-page={pathname}
+          className="flex items-center justify-center h-16 bg-gold-300 text-sm font-semibold text-ink"
+        >
+          Get a flat-fee proposal
+        </a>
+      ) : (
+        <Link
+          to={`/contact?source=${encodeURIComponent(source)}`}
+          data-proposal-cta="sticky-bar"
+          data-proposal-page={pathname}
+          className="flex items-center justify-center h-16 bg-gold-300 text-sm font-semibold text-ink"
+        >
+          Get a flat-fee proposal
+        </Link>
+      )}
     </nav>
   );
 }
