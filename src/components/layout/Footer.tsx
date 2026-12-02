@@ -163,9 +163,6 @@ export default function Footer() {
                 {link.name}
               </Link>
             ))}
-            <a href="/sitemap.xml" className="text-xs font-light text-paper/65 transition-colors hover:text-gold-300">
-              Sitemap
-            </a>
           </div>
         </div>
       </div>
