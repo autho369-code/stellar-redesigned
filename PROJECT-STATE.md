@@ -19,6 +19,13 @@ the rounded "30+" and "approximately 1,500". 96% retention since 2007.
 - **Email:** mirsad@stellarpropertygroup.com
 - **Resident portal (AppFolio):** https://stellarpropertygrp.appfolio.com/connect/
 
+## Status update — 2026-12-01 (footer shows one site map link)
+
+The footer showed two links side by side: "Site map" (`/site-map`, the visitor
+page) and "Sitemap" (`/sitemap.xml`, raw XML). The XML link is removed from the
+footer and from `LEGACY_FOOTER` in `tests/link-inventory.spec.ts`. The XML file
+and the `Sitemap:` line in `robots.txt` are unchanged.
+
 ## Status update — 2026-11-30 (apex redirect is now 308)
 - Vercel, project `stellar-redesigned`, Settings → Domains:
   `stellarpropertygroup.com` now redirects to `www.stellarpropertygroup.com`

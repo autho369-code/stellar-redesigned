@@ -70,7 +70,6 @@ const LEGACY_FOOTER = [
   '/privacy-policy',
   '/terms-of-service',
   '/ai-info',
-  '/sitemap.xml',
   'https://portier369.com',
   'https://www.google.com/maps?cid=6022006747972898171',
   'https://www.yelp.com/biz/stellar-property-management-chicago',
