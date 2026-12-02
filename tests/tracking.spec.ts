@@ -47,7 +47,7 @@ test('guide proposal button fires Proposal CTA Click', async ({ page }) => {
 
 // Contact form: the form request is mocked, so no real email or lead is ever
 // sent. The three steps must post the same field names as the one-page form.
-const CONTACT_FIELDS = ['name', 'email', 'phone', 'company', 'inquiry_type', 'property_address', 'number_of_units', 'property_type', 'board_role', 'contract_timing', 'primary_concern', 'preferred_contact', 'preferred_time', 'reason', 'how_heard', 'message', 'subject', 'lead_source', 'landing_page', 'referrer', 'utm_source', 'utm_medium', 'utm_campaign', 'from_name', 'replyto', 'access_key'];
+const CONTACT_FIELDS = ['name', 'email', 'phone', 'company', 'inquiry_type', 'property_address', 'number_of_units', 'property_type', 'board_role', 'contract_timing', 'primary_concern', 'preferred_contact', 'preferred_time', 'reason', 'how_heard', 'message', 'subject', 'lead_source', 'landing_page', 'referrer', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'gbraid', 'wbraid', 'fbclid', 'msclkid', 'submission_id', 'from_name', 'replyto', 'access_key'];
 
 test('contact submit: three steps, same fields, one Contact Form Submit, /contact/thanks', async ({ page }) => {
   await stub(page);
@@ -92,7 +92,9 @@ test('contact submit: three steps, same fields, one Contact Form Submit, /contac
   expect(posts[0]).toMatchObject({ name: 'TEST Person', email: 'test@example.com', number_of_units: '24', property_type: 'Condominium association', property_address: '1 Test St, Chicago', contract_timing: '1–3 months', message: 'TEST message', inquiry_type: 'quote', lead_source: 'test-suite', preferred_contact: 'email' });
   const hits = (await events(page)).filter((e) => e.name === 'Contact Form Submit');
   expect(hits.length, 'Contact Form Submit fired once').toBe(1);
-  expect(Object.keys(hits[0].data).sort()).toEqual(['page', 'source']);
+  expect(Object.keys(hits[0].data).sort()).toEqual(['landing_page', 'page', 'source']);
+  expect(JSON.stringify(hits[0].data)).not.toContain('TEST Person');
+  expect(JSON.stringify(hits[0].data)).not.toContain('test@example.com');
 });
 
 test('contact form: general inquiry is one step and needs a message', async ({ page }) => {

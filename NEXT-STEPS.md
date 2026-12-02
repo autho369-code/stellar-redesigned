@@ -1,8 +1,9 @@
 # Stellar — next steps (the one to-do list)
 
-Updated: 2026-11-30. Every session reads this first and updates it at the end.
+Updated: 2026-12-02. Every session reads this first and updates it at the end.
 
 ## For Claude
+- [x] Dec 2: **P0 conversion repair is in an open PR. Do not merge it.** It fixes proposal-button tracking, the `#proposal-form` jump, and form acceptance after #113 and #114. Mirsad approves before it publishes. Log: `docs/qa/conversion-defects-log.md`.
 - [x] Nov 27 evening: **Full-scope audit pass (PRs #96, #97).** Status of every audit item:
       `/workspace/orion-kb/full_scope_status_2026-11-27.md` (58 checks: 40 done, 9 fixed now,
       5 need Mirsad, 4 excluded by owner rule). Shipped: chat launcher scroll-reveal on phones

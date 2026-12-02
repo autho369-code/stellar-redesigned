@@ -1,4 +1,4 @@
-import { useState, type RefObject } from 'react';
+import { useRef, useState, type RefObject } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { ArrowUpRight, ChevronDown, Phone } from 'lucide-react';
 import { business } from '../../data/business';
@@ -20,6 +20,7 @@ import {
 } from '../../data/navigation';
 import { Sheet, SheetContent, SheetDescription, SheetTitle } from '../ui/sheet';
 import { cn } from '../../lib/cn';
+import { scrollToProposalForm } from '../../lib/scrollToProposalForm';
 
 const focusRing = 'focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold-600';
 
@@ -97,14 +98,20 @@ export default function MobileMenu({
 }) {
   const { pathname } = useLocation();
   const [sheetGroup, setSheetGroup] = useState<string | null>(null);
+  const focusFormOnClose = useRef(false);
   const toggleGroup = (name: string) => setSheetGroup((current) => (current === name ? null : name));
 
   return (
     <Sheet open={open} onOpenChange={onOpenChange}>
-      <SheetContent
+        <SheetContent
   id="mobile-navigation"
   onCloseAutoFocus={(event) => {
     event.preventDefault();
+    if (focusFormOnClose.current) {
+      focusFormOnClose.current = false;
+      window.setTimeout(() => scrollToProposalForm(), 50);
+      return;
+    }
     returnFocusTo.current?.focus();
   }}
 >
@@ -159,6 +166,12 @@ export default function MobileMenu({
             {pathname === '/pricing' ? (
               <a
                 href="#proposal-form"
+                data-proposal-cta="mobile-menu"
+                data-proposal-page={pathname}
+                onClick={() => {
+                  focusFormOnClose.current = true;
+                  onOpenChange(false);
+                }}
                 className={cn('flex h-12 items-center justify-center rounded-md bg-ink text-base font-semibold text-paper', focusRing)}
               >
                 Get my flat-fee proposal
@@ -166,6 +179,9 @@ export default function MobileMenu({
             ) : (
               <Link
                 to="/contact?source=mobile-header"
+                data-proposal-cta="mobile-menu"
+                data-proposal-page={pathname}
+                onClick={() => onOpenChange(false)}
                 className={cn('flex h-12 items-center justify-center rounded-md bg-ink text-base font-semibold text-paper', focusRing)}
               >
                 Get my flat-fee proposal

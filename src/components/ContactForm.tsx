@@ -2,9 +2,16 @@ import { business } from '../data/business';
 import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, Building, Mail, MessageSquare, Phone, Send, User } from 'lucide-react';
+import {
+  analyticsLandingPage,
+  analyticsReferrer,
+  captureFirstTouch,
+  type FirstTouch,
+} from '../lib/attribution';
 import { submitLeadToOps } from '../lib/leads';
 import { resolveLeadSource } from '../lib/leadSource';
 import { trackEvent } from '../lib/track';
+import { newSubmissionId, web3FormsAccepted } from '../lib/web3formsResult';
 
 type InquiryType = 'quote' | 'general';
 
@@ -137,6 +144,12 @@ export function ContactForm({ source, embedded = false }: ContactFormProps = {})
   };
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<'idle' | 'error'>('idle');
+  const inFlight = useRef(false);
+  const acceptedSubmission = useRef<string | null>(null);
+  const [attribution, setAttribution] = useState<FirstTouch | null>(null);
+  useEffect(() => {
+    setAttribution(captureFirstTouch());
+  }, []);
   const isBoardInquiry = formData.inquiry_type === 'quote';
 
   const setInquiryType = (inquiryType: InquiryType) => {
@@ -146,8 +159,11 @@ export function ContactForm({ source, embedded = false }: ContactFormProps = {})
 
   const handleSubmit = async (event: React.FormEvent) => {
     event.preventDefault();
-    // Name and email are on step 1 and stay visible, so a submit from any
-    // step can be sent. Next remains a type="button" and only advances.
+    // A second click while the request is open, or after this attempt was
+    // already accepted, must not send another lead or another conversion.
+    if (inFlight.current || acceptedSubmission.current) return;
+    // Name and email stay visible, so a submit from any step can be sent.
+    // Next and Back are type="button" and only change the step.
     const found: typeof errors = {};
     if (!formData.name.trim()) found.name = 'Please enter your name.';
     if (!EMAIL_PATTERN.test(formData.email.trim())) found.email = 'Please enter a valid email address.';
@@ -159,13 +175,19 @@ export function ContactForm({ source, embedded = false }: ContactFormProps = {})
       return;
     }
     // A filled hidden field means a bot. Send nothing and show the thanks page.
+    // Do not record a conversion for that visit.
     if (honeypot) {
       navigate('/contact/thanks');
       return;
     }
+
+    const submissionId = newSubmissionId();
+    inFlight.current = true;
     setIsSubmitting(true);
     setSubmitStatus('idle');
     const leadSource = resolveLeadSource(sourceParam);
+    const touch = captureFirstTouch();
+    setAttribution(touch);
 
     const leadSummary = isBoardInquiry
       ? [
@@ -182,46 +204,71 @@ export function ContactForm({ source, embedded = false }: ContactFormProps = {})
           `Phone: ${formData.phone || 'Not provided'}`,
           `Message: ${formData.message || 'No additional message'}`,
           `Source: ${leadSource}`,
-          `Landing page: ${window.location.href}`,
-          `Referrer: ${document.referrer || 'Direct / unavailable'}`,
+          `Landing page: ${touch.landing_page || window.location.pathname}`,
+          `Referrer: ${touch.referrer || 'Direct / unavailable'}`,
         ].join('\n')
       : `Phone: ${formData.phone || 'Not provided'}\nMessage: ${formData.message}`;
 
     try {
-      const [emailResponse] = await Promise.all([
-        fetch('https://api.web3forms.com/submit', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({
-            access_key: import.meta.env.VITE_WEB3FORMS_ACCESS_KEY,
-            ...formData,
-            subject: isBoardInquiry
-              ? `Board Consultation — ${formData.company} [${leadSource}]`
-              : `Website Inquiry — ${formData.name} [${leadSource}]`,
-            lead_source: leadSource,
-            landing_page: window.location.href,
-            referrer: document.referrer || 'Direct / unavailable',
-            utm_source: searchParams.get('utm_source') || '',
-            utm_medium: searchParams.get('utm_medium') || '',
-            utm_campaign: searchParams.get('utm_campaign') || '',
-            from_name: formData.name,
-            replyto: formData.email,
-          }),
+      const emailResponse = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          access_key: import.meta.env.VITE_WEB3FORMS_ACCESS_KEY,
+          ...formData,
+          subject: isBoardInquiry
+            ? `Board Consultation — ${formData.company} [${leadSource}]`
+            : `Website Inquiry — ${formData.name} [${leadSource}]`,
+          lead_source: leadSource,
+          submission_id: submissionId,
+          landing_page: touch.landing_page,
+          referrer: touch.referrer,
+          utm_source: touch.utm_source,
+          utm_medium: touch.utm_medium,
+          utm_campaign: touch.utm_campaign,
+          utm_term: touch.utm_term,
+          utm_content: touch.utm_content,
+          gclid: touch.gclid,
+          gbraid: touch.gbraid,
+          wbraid: touch.wbraid,
+          fbclid: touch.fbclid,
+          msclkid: touch.msclkid,
+          from_name: formData.name,
+          replyto: formData.email,
         }),
-        submitLeadToOps({
-          name: formData.name,
-          email: formData.email,
-          building: formData.company || formData.property_address,
-          source: `contact-${formData.inquiry_type}-${leadSource}`,
-          transcript: leadSummary,
-        }),
-      ]);
+      });
 
-      if (!emailResponse.ok) throw new Error('Form submission failed');
+      // Both are required. A 200 with success:false is a rejected lead.
+      if (!(await web3FormsAccepted(emailResponse))) throw new Error('Form submission failed');
+      if (acceptedSubmission.current) return;
+      acceptedSubmission.current = submissionId;
 
-      // Fires once, only after the submission request succeeded. No name,
-      // email, phone or message text is ever sent to analytics.
-      trackEvent('Contact Form Submit', { source: leadSource, page: window.location.pathname });
+      // The ops copy is sent only after Web3Forms has accepted this id once.
+      await submitLeadToOps({
+        name: formData.name,
+        email: formData.email,
+        building: formData.company || formData.property_address,
+        source: `contact-${formData.inquiry_type}-${leadSource}`,
+        transcript: leadSummary,
+      });
+
+      // One conversion for this accepted submission. No name, email, phone or message.
+      trackEvent('Contact Form Submit', {
+        source: leadSource,
+        page: window.location.pathname,
+        utm_source: touch.utm_source,
+        utm_medium: touch.utm_medium,
+        utm_campaign: touch.utm_campaign,
+        utm_term: touch.utm_term,
+        utm_content: touch.utm_content,
+        landing_page: analyticsLandingPage(touch.landing_page),
+        referrer: analyticsReferrer(touch.referrer),
+        gclid: touch.gclid,
+        gbraid: touch.gbraid,
+        wbraid: touch.wbraid,
+        fbclid: touch.fbclid,
+        msclkid: touch.msclkid,
+      });
       try {
         sessionStorage.removeItem(DRAFT_KEY);
       } catch {
@@ -233,7 +280,8 @@ export function ContactForm({ source, embedded = false }: ContactFormProps = {})
       console.error('Error submitting form:', error);
       setSubmitStatus('error');
     } finally {
-      setIsSubmitting(false);
+      inFlight.current = false;
+      if (!acceptedSubmission.current) setIsSubmitting(false);
     }
   };
 
@@ -292,12 +340,25 @@ export function ContactForm({ source, embedded = false }: ContactFormProps = {})
         action="https://api.web3forms.com/submit"
         method="POST"
         onSubmit={handleSubmit}
+        tabIndex={-1}
         className="space-y-7"
       >
         <input type="hidden" name="access_key" value={import.meta.env.VITE_WEB3FORMS_ACCESS_KEY ?? ''} />
         <input type="hidden" name="redirect" value="https://www.stellarpropertygroup.com/contact/thanks" />
         <input type="hidden" name="inquiry_type" value={formData.inquiry_type} />
         <input type="hidden" name="lead_source" value={leadSource} />
+        <input type="hidden" name="landing_page" value={attribution?.landing_page ?? ''} />
+        <input type="hidden" name="referrer" value={attribution?.referrer ?? ''} />
+        <input type="hidden" name="utm_source" value={attribution?.utm_source ?? ''} />
+        <input type="hidden" name="utm_medium" value={attribution?.utm_medium ?? ''} />
+        <input type="hidden" name="utm_campaign" value={attribution?.utm_campaign ?? ''} />
+        <input type="hidden" name="utm_term" value={attribution?.utm_term ?? ''} />
+        <input type="hidden" name="utm_content" value={attribution?.utm_content ?? ''} />
+        <input type="hidden" name="gclid" value={attribution?.gclid ?? ''} />
+        <input type="hidden" name="gbraid" value={attribution?.gbraid ?? ''} />
+        <input type="hidden" name="wbraid" value={attribution?.wbraid ?? ''} />
+        <input type="hidden" name="fbclid" value={attribution?.fbclid ?? ''} />
+        <input type="hidden" name="msclkid" value={attribution?.msclkid ?? ''} />
         {/* Hidden from people; bots fill it in. */}
         <div className="hidden" aria-hidden="true">
           <label htmlFor="botcheck">Leave this field empty</label>

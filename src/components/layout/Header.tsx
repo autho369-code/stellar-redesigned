@@ -349,6 +349,8 @@ export default function Header() {
           {location.pathname === '/pricing' ? (
             <a
               href="#proposal-form"
+              data-proposal-cta="header"
+              data-proposal-page={location.pathname}
               className={cn(
                 'inline-flex h-11 items-center gap-2 rounded-md bg-ink px-3.5 text-[15px] font-semibold text-paper transition-colors hover:bg-navy-800 xl:px-5',
                 focusRing,
@@ -359,6 +361,8 @@ export default function Header() {
           ) : (
             <Link
               to="/contact?source=header"
+              data-proposal-cta="header"
+              data-proposal-page={location.pathname}
               className={cn(
                 'inline-flex h-11 items-center gap-2 rounded-md bg-ink px-3.5 text-[15px] font-semibold text-paper transition-colors hover:bg-navy-800 xl:px-5',
                 focusRing,

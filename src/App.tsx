@@ -1,6 +1,7 @@
 import { Routes, Route, useLocation, matchPath } from 'react-router-dom';
 import { useEffect, lazy, Suspense, type ComponentType } from 'react';
 import Layout from './components/layout/Layout';
+import { installProposalHashClicks, scheduleProposalFormScroll } from './lib/scrollToProposalForm';
 
 // Public pages are imported eagerly so the prerendered HTML hydrates in place
 // instead of suspending into a spinner (see main.tsx). Keep this route table in
@@ -133,11 +134,27 @@ export function preloadRoute(pathname: string): Promise<void> {
 }
 
 function ScrollToTop() {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
 
   useEffect(() => {
+    if (hash === '#proposal-form') return scheduleProposalFormScroll();
     window.scrollTo(0, 0);
-  }, [pathname]);
+  }, [pathname, hash]);
+
+  useEffect(() => {
+    let cancel = () => {};
+    const onHash = () => {
+      cancel();
+      if (window.location.hash === '#proposal-form') cancel = scheduleProposalFormScroll();
+    };
+    window.addEventListener('hashchange', onHash);
+    return () => {
+      cancel();
+      window.removeEventListener('hashchange', onHash);
+    };
+  }, []);
+
+  useEffect(() => installProposalHashClicks(), []);
 
   return null;
 }
