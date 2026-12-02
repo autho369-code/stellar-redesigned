@@ -616,6 +616,9 @@ export default function Home() {
               { name: 'Lincoln Park', href: '/property-management-lincoln-park' },
               { name: 'Lakeview', href: '/property-management-lakeview' },
               { name: 'Edgewater', href: '/property-management-edgewater' },
+              { name: 'Ravenswood', href: '/property-management-ravenswood' },
+              { name: 'Morton Grove', href: '/property-management-morton-grove' },
+              { name: 'Lake Forest', href: '/property-management-lake-forest' },
             ].map(({ name, href }) => (
               <Link key={href} to={href} className="border border-slate-200 bg-paper px-5 py-2.5 text-sm text-ink hover:border-gold-400 hover:text-gold-600 transition-colors">
                 {name}

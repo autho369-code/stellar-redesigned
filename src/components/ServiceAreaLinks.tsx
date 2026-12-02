@@ -7,7 +7,7 @@ import { ArrowRight } from 'lucide-react';
  * does not change existing copy. "best" / "leading" language is avoided.
  */
 
-export type ServiceAreaLinksVariant = 'financial' | 'townhome' | 'hoa' | 'condo';
+export type ServiceAreaLinksVariant = 'financial' | 'townhome' | 'hoa' | 'condo' | 'pricing';
 
 const VARIANTS: Record<
   ServiceAreaLinksVariant,
@@ -58,6 +58,11 @@ const VARIANTS: Record<
       { to: '/property-management-mount-prospect', label: 'Mount Prospect HOA management' },
       { to: '/property-management-northfield', label: 'Northfield HOA management' },
       { to: '/property-management-north-shore', label: 'North Shore HOA management' },
+      { to: '/property-management-morton-grove', label: 'Morton Grove HOA management' },
+      { to: '/property-management-wilmette', label: 'Wilmette HOA management' },
+      { to: '/property-management-lake-forest', label: 'Lake Forest HOA management' },
+      { to: '/property-management-ravenswood', label: 'Ravenswood HOA management' },
+      { to: '/property-management-chicago', label: 'Chicago HOA management' },
     ],
   },
   condo: {
@@ -72,6 +77,26 @@ const VARIANTS: Record<
       { to: '/property-management-uptown', label: 'Uptown condo association management' },
       { to: '/property-management-northbrook', label: 'Northbrook condo management' },
       { to: '/property-management-north-shore', label: 'North Shore condo management' },
+      { to: '/property-management-ravenswood', label: 'Ravenswood condo management' },
+      { to: '/property-management-chicago', label: 'Chicago condo and HOA management' },
+      { to: '/property-management-morton-grove', label: 'Morton Grove condo management' },
+      { to: '/property-management-wilmette', label: 'Wilmette condo management' },
+      { to: '/property-management-lake-forest', label: 'Lake Forest condo management' },
+    ],
+  },
+  pricing: {
+    headingId: 'service-area-links-pricing',
+    heading: 'Management pricing in these Chicago-area communities.',
+    intro: 'Boards in these neighborhoods and suburbs can review local coverage and then request a flat-fee proposal from the form on this page.',
+    links: [
+      { to: '/property-management-chicago', label: 'Chicago condo and HOA management pricing' },
+      { to: '/property-management-ravenswood', label: 'Ravenswood condo management pricing' },
+      { to: '/property-management-morton-grove', label: 'Morton Grove association management pricing' },
+      { to: '/property-management-wilmette', label: 'Wilmette condo management pricing' },
+      { to: '/property-management-lake-forest', label: 'Lake Forest HOA management pricing' },
+      { to: '/blog/chicago-condo-management-cost', label: 'What Chicago condo management costs' },
+      { to: '/services/condominium-management', label: 'Chicago condominium management services' },
+      { to: '/services/hoa-management', label: 'Chicago HOA management services' },
     ],
   },
 };

@@ -8,6 +8,8 @@ export const ravenswood: AreaContent = {
     'Condo and HOA management for Ravenswood boards: boutique buildings, budgets, insurance renewals and water leaks. Flat fee from $30 per unit per month.',
   // Per-area managed counts are company-private (owner decision, Nov 27, 2026), so this stays null and nothing is shown.
   managed: null,
+  quickAnswer:
+    'Illinois-licensed condo and HOA management firms serve Ravenswood, a Chicago neighborhood of mostly boutique and low-rise associations that sits across the Lincoln Square and Uptown community areas. 225 ILCS 427/15 requires a current license to provide community association management services, unless exempt. Stellar Property Management serves condominium, HOA and townhome associations in Chicago and the suburbs, including Ravenswood. Starting at $30 per unit per month, everything included, with no extra fees.',
   context:
     'Ravenswood is a quiet, tree-lined neighborhood with a mix of single-family homes and boutique condominium buildings near its craft brewery corridor. Smaller building associations define the neighborhood.',
   housing: {

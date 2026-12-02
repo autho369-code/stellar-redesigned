@@ -8,6 +8,8 @@ export const lakeForest: AreaContent = {
     'Condo, HOA and townhome management for Lake Forest boards: winter contracts, insurance renewals and budget season. Flat fee from $30 per unit per month.',
   // Per-area managed counts are company-private (owner decision, Nov 27, 2026), so this stays null and nothing is shown.
   managed: null,
+  quickAnswer:
+    'Lake Forest townhome and condominium boards planning exterior work should check whether the parcel sits in a historic district, because Chapter 155 of the City Code can require a Certificate of Appropriateness before a permit is issued. Lake Forest is in Lake County, not Cook County. 225 ILCS 427/15 requires a current license to provide community association management services, unless exempt. Stellar Property Management serves condominium, HOA and townhome associations in Chicago and the suburbs, including Lake Forest. Starting at $30 per unit per month, everything included, with no extra fees.',
   context:
     'Lake Forest is a historic North Shore community known for Market Square and long-standing property standards. Its condominium, townhome and homeowner associations expect careful financial reporting and well-kept common areas.',
   housing: {
