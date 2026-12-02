@@ -20,6 +20,7 @@
  * contains an email address is dropped.
  */
 import { track } from '@vercel/analytics';
+import { containsEmail } from './attribution';
 
 export const EVENT_PROPERTIES = {
   'Contact Form Submit': [
@@ -50,7 +51,6 @@ export const EVENT_PROPERTIES = {
 export type TrackEventName = keyof typeof EVENT_PROPERTIES;
 
 const MAX_VALUE_LENGTH = 254;
-const EMAIL = /[^\s@]+@[^\s@]+\.[^\s@]+/;
 const BLOCKED_KEYS = new Set([
   'name',
   'email',
@@ -75,7 +75,7 @@ export function buildTrackData(
     if (BLOCKED_KEYS.has(key)) continue;
     const value = props[key];
     if (typeof value !== 'string' || !value) continue;
-    if (EMAIL.test(value)) continue;
+    if (containsEmail(value)) continue;
     clean[key] = value.slice(0, MAX_VALUE_LENGTH);
   }
   return clean;

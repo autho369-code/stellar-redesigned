@@ -21,6 +21,23 @@ export type FirstTouch = Record<AttributionField, string>;
 const EMAIL = /[^\s@]+@[^\s@]+\.[^\s@]+/;
 const MAX_LENGTH = 500;
 
+/** True for a literal address and for one that was percent-encoded (`%40` or `%2540`). */
+export function containsEmail(value: string): boolean {
+  if (EMAIL.test(value)) return true;
+  const once = decodeOnce(value);
+  if (once !== value && EMAIL.test(once)) return true;
+  const twice = decodeOnce(once);
+  return twice !== once && EMAIL.test(twice);
+}
+
+function decodeOnce(value: string): string {
+  try {
+    return decodeURIComponent(value);
+  } catch {
+    return value;
+  }
+}
+
 export function emptyFirstTouch(): FirstTouch {
   return {
     utm_source: '',
@@ -40,6 +57,23 @@ export function emptyFirstTouch(): FirstTouch {
 
 function clip(value: string): string {
   return value.slice(0, MAX_LENGTH);
+}
+
+/**
+ * `typeof sessionStorage` is not safe. In a browser that blocks storage, the
+ * getter throws SecurityError before the typeof result exists. Ask for the
+ * object inside try, and treat any throw as "no storage".
+ */
+function browserStorage(kind: 'sessionStorage' | 'localStorage'): Storage | null {
+  if (typeof window === 'undefined') return null;
+  try {
+    const store = window[kind];
+    if (!store) return null;
+    store.getItem(STORAGE_KEY);
+    return store;
+  } catch {
+    return null;
+  }
 }
 
 function readStore(store: Storage): FirstTouch | null {
@@ -78,30 +112,44 @@ function fromLocation(location: Pick<Location, 'pathname' | 'search'>, referrer:
   return touch;
 }
 
+function safeReferrer(): string {
+  try {
+    return typeof document === 'undefined' ? '' : document.referrer;
+  } catch {
+    return '';
+  }
+}
+
 /** Read the stored first touch, or record the current page if this is the first one. */
 export function captureFirstTouch(
   location?: Pick<Location, 'pathname' | 'search'>,
   referrer?: string,
 ): FirstTouch {
-  const hasWindow = typeof window !== 'undefined';
-  if (!hasWindow && !location) return emptyFirstTouch();
+  try {
+    if (typeof window === 'undefined' && !location) return emptyFirstTouch();
 
-  const session = typeof sessionStorage !== 'undefined' ? readStore(sessionStorage) : null;
-  if (session) return session;
+    const session = browserStorage('sessionStorage');
+    const local = browserStorage('localStorage');
+    const fromSession = session ? readStore(session) : null;
+    if (fromSession) return fromSession;
 
-  const stored = typeof localStorage !== 'undefined' ? readStore(localStorage) : null;
-  if (stored) {
-    if (typeof sessionStorage !== 'undefined') writeStore(sessionStorage, stored);
-    return stored;
+    const stored = local ? readStore(local) : null;
+    if (stored) {
+      if (session) writeStore(session, stored);
+      return stored;
+    }
+
+    const touch = fromLocation(location ?? window.location, referrer ?? safeReferrer());
+    if (session) writeStore(session, touch);
+    if (local) writeStore(local, touch);
+    return touch;
+  } catch {
+    try {
+      return fromLocation(location ?? { pathname: '/', search: '' }, referrer ?? '');
+    } catch {
+      return emptyFirstTouch();
+    }
   }
-
-  const touch = fromLocation(
-    location ?? window.location,
-    referrer ?? (typeof document !== 'undefined' ? document.referrer : ''),
-  );
-  if (typeof sessionStorage !== 'undefined') writeStore(sessionStorage, touch);
-  if (typeof localStorage !== 'undefined') writeStore(localStorage, touch);
-  return touch;
 }
 
 /** Landing page for analytics: path plus the attribution query only, never an email. */
@@ -112,23 +160,34 @@ export function analyticsLandingPage(landing: string): string {
     const keep = new URLSearchParams();
     for (const key of [...UTM_FIELDS, ...CLICK_ID_FIELDS]) {
       const value = url.searchParams.get(key);
-      if (value && !EMAIL.test(value)) keep.set(key, value.slice(0, 254));
+      if (value && !containsEmail(value)) keep.set(key, value.slice(0, 254));
     }
     const query = keep.toString();
     return `${url.pathname}${query ? `?${query}` : ''}`.slice(0, 254);
   } catch {
     const path = landing.split('?')[0] ?? '';
-    return EMAIL.test(path) ? '' : path.slice(0, 254);
+    return containsEmail(path) ? '' : path.slice(0, 254);
   }
 }
 
-/** Referrer for analytics. An address in the URL is dropped; the site origin is enough. */
+function urlCarriesEmail(url: URL): boolean {
+  if (containsEmail(url.username) || containsEmail(url.password) || containsEmail(url.pathname) || containsEmail(url.hash)) {
+    return true;
+  }
+  for (const [key, value] of url.searchParams) {
+    if (containsEmail(key) || containsEmail(value)) return true;
+  }
+  return false;
+}
+
+/** Referrer for analytics. An address in the URL, encoded or not, is dropped. The origin stays. */
 export function analyticsReferrer(referrer: string): string {
   if (!referrer) return '';
-  if (!EMAIL.test(referrer)) return referrer.slice(0, 254);
   try {
-    return new URL(referrer).origin.slice(0, 254);
+    const url = new URL(referrer);
+    if (containsEmail(referrer) || urlCarriesEmail(url)) return url.origin.slice(0, 254);
+    return referrer.slice(0, 254);
   } catch {
-    return '';
+    return containsEmail(referrer) ? '' : referrer.slice(0, 254);
   }
 }

@@ -58,6 +58,31 @@ describe('first-touch attribution', () => {
       landing_page: '/pricing',
     });
   });
+
+  it('does not throw when the storage getters themselves throw', () => {
+    const originals = {
+      sessionStorage: Object.getOwnPropertyDescriptor(window, 'sessionStorage'),
+      localStorage: Object.getOwnPropertyDescriptor(window, 'localStorage'),
+    };
+    const deny = () => {
+      throw new DOMException('denied', 'SecurityError');
+    };
+    Object.defineProperty(window, 'sessionStorage', { configurable: true, get: deny });
+    Object.defineProperty(window, 'localStorage', { configurable: true, get: deny });
+    try {
+      expect(() =>
+        captureFirstTouch({ pathname: '/pricing', search: '?utm_source=newsletter' }, 'https://example.test/board'),
+      ).not.toThrow();
+      expect(captureFirstTouch({ pathname: '/pricing', search: '?utm_source=newsletter' }, 'https://example.test/board')).toMatchObject({
+        utm_source: 'newsletter',
+        landing_page: '/pricing?utm_source=newsletter',
+        referrer: 'https://example.test/board',
+      });
+    } finally {
+      if (originals.sessionStorage) Object.defineProperty(window, 'sessionStorage', originals.sessionStorage);
+      if (originals.localStorage) Object.defineProperty(window, 'localStorage', originals.localStorage);
+    }
+  });
 });
 
 describe('analytics copies stay free of contact details', () => {
@@ -66,6 +91,9 @@ describe('analytics copies stay free of contact details', () => {
       '/pricing?utm_source=newsletter&gclid=g-1',
     );
     expect(analyticsReferrer('https://example.test/path?email=board@example.com')).toBe('https://example.test');
+    expect(analyticsReferrer('https://example.test/board?email=ada%40example.com')).toBe('https://example.test');
+    expect(analyticsReferrer('https://example.test/board?email=ada%2540example.com')).toBe('https://example.test');
+    expect(analyticsLandingPage('/pricing?utm_source=ada%40example.com&gclid=g-1')).toBe('/pricing?gclid=g-1');
     expect(analyticsReferrer('https://example.test/board')).toBe('https://example.test/board');
   });
 
@@ -109,6 +137,17 @@ describe('analytics copies stay free of contact details', () => {
     });
     expect(data.utm_source).toBeUndefined();
     expect(data.source).toBe('pricing-form');
+  });
+
+  it('drops a percent-encoded email in the referrer', () => {
+    const data = buildTrackData('Contact Form Submit', {
+      source: 'pricing-form',
+      page: '/pricing',
+      referrer: 'https://example.test/board?email=ada%40example.com',
+    });
+    expect(data.referrer).toBeUndefined();
+    expect(JSON.stringify(data)).not.toContain('ada');
+    expect(JSON.stringify(data)).not.toContain('%40');
   });
 });
 

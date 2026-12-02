@@ -60,7 +60,7 @@ Checked 2026-12-02 against the local production build (`npm run build`, then `vi
 
 **Test.** `tests/unit/attribution.test.ts` — “stores the landing page, referrer, utm fields and click ids once” and “does not replace an existing session touch”. Playwright: “MOCKED first-touch attribution survives a later page and stays off the lead source”.
 
-**Lesson.** First-touch has to be written on the landing page. Reading the query string at submit time measures the form page, not the ad click.
+**Lesson.** First-touch has to be written on the landing page. Reading the query string at submit time measures the form page, not the ad click. Reading `sessionStorage` itself can throw when the browser blocks storage, so that read has to sit inside `try` or the tracking effect takes down the page. A `%40` in a referrer is still an email address.
 
 ## 6. The conversion event could fire for a lead Web3Forms did not accept
 
@@ -72,7 +72,7 @@ Checked 2026-12-02 against the local production build (`npm run build`, then `vi
 
 **Test.** The rejection, honeypot, double-click, and thank-you tests above. `tests/unit/attribution.test.ts` — “sends CTA placement, page and attribution, and never name, email, phone or message”.
 
-**Lesson.** The thank-you URL is a page view. It is not proof that this submission was accepted. Fire the custom event at the moment of acceptance, not when the thank-you page renders.
+**Lesson.** The thank-you URL is a page view. It is not proof that this submission was accepted. Fire the custom event at the moment of acceptance, not when the thank-you page renders. Check the decoded URL, not only the raw string, before a referrer is allowed onto an analytics event.
 
 ## Vercel Web Analytics, as used here
 
