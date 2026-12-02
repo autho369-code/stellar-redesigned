@@ -165,11 +165,11 @@ function linkify(text: string) {
   });
 }
 
-export default function ArthurConcierge() {
-  const [open, setOpen] = useState(false);
+export default function ArthurConcierge({ initialOpen = false }: { initialOpen?: boolean } = {}) {
+  const [open, setOpen] = useState(initialOpen);
   // Phones: the launcher stays out of the way until the visitor scrolls (or tabs to it), so it
   // never sits on a hero button when a page opens. Desktop always shows it.
-  const [scrolled, setScrolled] = useState(false);
+  const [scrolled, setScrolled] = useState(initialOpen);
   useEffect(() => {
     const onScroll = () => { if (window.scrollY > 160) setScrolled(true); };
     onScroll();

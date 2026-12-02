@@ -240,6 +240,9 @@ export default function ChicagoPage() {
               </p>
             </div>
           </div>
+          <p data-quick-answer className="mt-10 max-w-3xl text-lg font-light leading-relaxed text-slate-600">
+            <strong className="font-semibold text-ink">Quick answer:</strong> Illinois-licensed firms provide condo and HOA management in Chicago, including work that follows the City’s exterior wall program for buildings 80 feet and taller and winter heat rules for centrally heated buildings. 225 ILCS 427/15 requires a current license to provide community association management services, unless exempt. Stellar Property Management serves condominium, HOA and townhome associations across Chicago and the suburbs. Starting at $30 per unit per month, everything included, with no extra fees.
+          </p>
         </div>
 
         {/* Stat strip */}
@@ -485,12 +488,30 @@ export default function ChicagoPage() {
             ))}
           </div>
 
-          <div className="mt-12 pt-8 border-t border-slate-200">
+          <div className="mt-12 pt-8 border-t border-slate-200 flex flex-col items-start gap-3">
             <Link
               to="/property-management-north-shore"
               className="inline-flex items-center gap-2 text-sm font-light text-ink hover:text-gold-600 transition-colors"
             >
               Explore North Shore property management <ArrowRight className="w-3.5 h-3.5" strokeWidth={1.25} />
+            </Link>
+            <Link
+              to="/property-management-morton-grove"
+              className="inline-flex items-center gap-2 text-sm font-light text-ink hover:text-gold-600 transition-colors"
+            >
+              Association management in Morton Grove <ArrowRight className="w-3.5 h-3.5" strokeWidth={1.25} />
+            </Link>
+            <Link
+              to="/property-management-wilmette"
+              className="inline-flex items-center gap-2 text-sm font-light text-ink hover:text-gold-600 transition-colors"
+            >
+              Condo management in Wilmette <ArrowRight className="w-3.5 h-3.5" strokeWidth={1.25} />
+            </Link>
+            <Link
+              to="/property-management-lake-forest"
+              className="inline-flex items-center gap-2 text-sm font-light text-ink hover:text-gold-600 transition-colors"
+            >
+              HOA management in Lake Forest <ArrowRight className="w-3.5 h-3.5" strokeWidth={1.25} />
             </Link>
           </div>
         </div>
@@ -532,6 +553,57 @@ export default function ChicagoPage() {
           >
             See pricing from $30 per unit monthly <ArrowRight className="w-4 h-4" />
           </Link>
+        </div>
+      </section>
+
+      <section className="py-24 lg:py-32 bg-white border-t border-slate-200" data-area-local>
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+          <h2 className="font-display font-light text-4xl lg:text-5xl text-ink leading-[1.08]">
+            Local rules and dates for Chicago boards
+          </h2>
+          <dl className="mt-8 border-t border-slate-200">
+            <div className="grid gap-3 border-b border-slate-200 py-6 sm:grid-cols-12">
+              <dt className="font-display text-xl text-ink sm:col-span-4">Exterior wall program</dt>
+              <dd className="font-light leading-relaxed text-slate-600 sm:col-span-8">
+                Chicago Municipal Code sections 13-196-032 through 037 require periodic inspection of the exterior walls of buildings 80 feet or taller. A building’s category sets the critical examination at 4, 8 or 12 years, with short-form reports filed in between. The City’s dates are November 1 for short forms and December 1 for critical examinations.
+              </dd>
+            </div>
+            <div className="grid gap-3 border-b border-slate-200 py-6 sm:grid-cols-12">
+              <dt className="font-display text-xl text-ink sm:col-span-4">Heat season</dt>
+              <dd className="font-light leading-relaxed text-slate-600 sm:col-span-8">
+                The City’s heat ordinance runs from September 15 to June 1. Where residents do not control their own heat, the required temperatures are 68°F from 8:30 a.m. to 10:30 p.m. and 66°F overnight.
+              </dd>
+            </div>
+            <div className="grid gap-3 border-b border-slate-200 py-6 sm:grid-cols-12">
+              <dt className="font-display text-xl text-ink sm:col-span-4">Reassessment</dt>
+              <dd className="font-light leading-relaxed text-slate-600 sm:col-span-8">
+                The City of Chicago was reassessed in 2024. The next Cook County reassessment of the city is 2027.
+              </dd>
+            </div>
+          </dl>
+          <h3 className="mt-12 font-display text-2xl text-ink">Helpful official links</h3>
+          <ul className="mt-5 space-y-3">
+            <li>
+              <a href="https://www.chicago.gov/city/en/depts/bldgs/provdrs/inspect/svcs/exterior_wall_program.html" className="text-gold-600 underline underline-offset-2 hover:text-gold-700">
+                Chicago exterior wall inspection program
+              </a>
+            </li>
+            <li>
+              <a href="https://www.chicago.gov/city/en/depts/bldgs/supp_info/chicago-heat-ordinance.html" className="text-gold-600 underline underline-offset-2 hover:text-gold-700">
+                Chicago heat ordinance
+              </a>
+            </li>
+            <li>
+              <a href="https://www.cookcountyassessoril.gov/cook-county-property-tax-system" className="text-gold-600 underline underline-offset-2 hover:text-gold-700">
+                Cook County property tax system and reassessment schedule
+              </a>
+            </li>
+            <li>
+              <a href="https://data.cityofchicago.org/Buildings/House-Share-Prohibited-Buildings-List-Map/k75w-468b/about" className="text-gold-600 underline underline-offset-2 hover:text-gold-700">
+                City of Chicago House Share Prohibited Buildings List
+              </a>
+            </li>
+          </ul>
         </div>
       </section>
 

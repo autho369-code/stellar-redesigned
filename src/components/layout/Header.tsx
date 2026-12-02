@@ -247,7 +247,7 @@ export default function Header() {
       <div className="mx-auto flex h-[60px] max-w-7xl items-center justify-between gap-4 px-5 sm:px-8 lg:h-[72px] lg:px-10">
         {/* Logo */}
         <Link to="/" className={cn('group flex shrink-0 items-center gap-2.5', focusRing)}>
-          <img src={brand.logo.src} alt={brand.logo.alt} width={44} height={44} className="h-10 w-10 lg:h-11 lg:w-11" />
+          <img src={brand.logo.src} alt={brand.logo.alt} width={44} height={44} fetchPriority="high" decoding="async" className="h-10 w-10 lg:h-11 lg:w-11" />
           {/* Wordmark only: six menus, the phone and the button fill the row. */}
           <span className="font-display text-[1.4rem] leading-none tracking-tight text-ink">{brand.shortName}</span>
         </Link>

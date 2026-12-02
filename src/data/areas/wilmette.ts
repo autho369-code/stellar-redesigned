@@ -8,6 +8,8 @@ export const wilmette: AreaContent = {
     'Condo, HOA and townhome management for Wilmette boards: vintage condos near the Metra, snow contracts and reserves. Flat fee from $30 per unit per month.',
   // Per-area managed counts are company-private (owner decision, Nov 27, 2026), so this stays null and nothing is shown.
   managed: null,
+  quickAnswer:
+    'Wilmette condo and HOA boards are responsible, under Village Code, for the sewer lateral from the building to the main, and east of Ridge Road street flooding can be tied to inlet restrictors that protect basements. 225 ILCS 427/15 requires a current license to provide community association management services, unless exempt. Stellar Property Management serves condominium, HOA and townhome associations in Chicago and the suburbs, including Wilmette. Starting at $30 per unit per month, everything included, with no extra fees.',
   context:
     'Wilmette is a North Shore village on the lakefront. It has vintage condominium buildings near the Metra and CTA, and townhome communities with shared exteriors.',
   housing: {

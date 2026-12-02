@@ -9,6 +9,7 @@ import { business } from '../data/business';
 import { includedServices, switchSteps } from '../data/pricing';
 import { brand } from '../brand/brand.config';
 import LeadFormSection from '../components/LeadFormSection';
+import ServiceAreaLinks from '../components/ServiceAreaLinks';
 
 const pricingFactors = [
   { title: 'Community size', description: 'Unit count helps establish the baseline workload and per-unit economics.' },
@@ -117,6 +118,13 @@ const schema = {
       },
     },
     {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.stellarpropertygroup.com' },
+        { '@type': 'ListItem', position: 2, name: 'Pricing', item: 'https://www.stellarpropertygroup.com/pricing' },
+      ],
+    },
+    {
       '@type': 'FAQPage',
       '@id': 'https://www.stellarpropertygroup.com/pricing#faq',
       mainEntity: faqs.map(({ question, answer }) => ({ '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer } })),
@@ -137,6 +145,11 @@ export default function Pricing() {
       <section className="relative bg-paper overflow-hidden border-b border-slate-200">
         <div className="absolute inset-0 opacity-[0.35] pointer-events-none" style={{ backgroundImage: 'linear-gradient(rgb(var(--color-ivory-200)) 1px, transparent 1px), linear-gradient(90deg, rgb(var(--color-ivory-200)) 1px, transparent 1px)', backgroundSize: '96px 96px' }} aria-hidden />
         <div className="relative max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 pt-36 lg:pt-44 pb-20 lg:pb-28">
+          <nav aria-label="Breadcrumb" className="mb-10 flex items-center gap-2 text-xs tracking-wide text-slate-500">
+            <Link to="/" className="transition-colors hover:text-gold-600">Home</Link>
+            <span>/</span>
+            <span className="text-ink">Pricing</span>
+          </nav>
           <div className="grid lg:grid-cols-12 gap-12 items-end">
             <div className="lg:col-span-7">
               <p className="eyebrow text-gold-600 mb-6 flex items-center gap-4"><span className="accent-rule" /> Transparent Association Management Pricing</p>
@@ -324,6 +337,7 @@ export default function Pricing() {
         </div>
       </section>
 
+      <ServiceAreaLinks variant="pricing" />
       <LeadFormSection source="pricing-form" />
       <section className="relative py-28 lg:py-36 bg-ivory-100 border-t border-slate-200">
         <div className="max-w-4xl mx-auto px-5 sm:px-8 text-center">

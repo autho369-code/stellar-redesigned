@@ -8,6 +8,8 @@ export const mortonGrove: AreaContent = {
     'Condo, HOA and townhome management for Morton Grove boards: reserves, Cook County tax appeals and budgets. Flat fee from $30 per unit per month.',
   // Per-area managed counts are company-private (owner decision, Nov 27, 2026), so this stays null and nothing is shown.
   managed: null,
+  quickAnswer:
+    'Morton Grove condo and HOA boards work under Illinois licensing rules and Village Ordinance 26-13, which requires structural inspections for many multi-family buildings with ten or more units or three or more stories. A building with a certificate of occupancy on or before December 31, 1997 must complete its first inspection by July 1, 2027. 225 ILCS 427/15 requires a current license to provide community association management services, unless exempt. Stellar Property Management serves condominium, HOA and townhome associations in Chicago and the suburbs, including Morton Grove. Starting at $30 per unit per month, everything included, with no extra fees.',
   context:
     'Morton Grove is a Cook County village west of Skokie with a Metra station on the Milwaukee District North Line. It has condominium buildings, townhome communities and homeowner associations, many of them long-established.',
   housing: {
