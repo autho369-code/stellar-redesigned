@@ -1,8 +1,13 @@
 import { brand } from '../brand/brand.config';
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
+import { captureFirstTouch } from '../lib/attribution';
 import { recordRoute } from '../lib/leadSource';
 import { trackEvent } from '../lib/track';
+
+// One event object is one click. A second listener (StrictMode, or a direct
+// handler plus this delegated one) must not record that click again.
+const trackedClicks = new WeakSet<Event>();
 
 const MAIN_PHONE_DIGITS = brand.phone.digits;
 const MAIN_EMAIL = brand.email;
@@ -25,10 +30,14 @@ export default function ConversionTracking() {
     // The app has hydrated and the click listener below is live (tests wait for this).
     document.documentElement.setAttribute('data-app-ready', '');
     recordRoute(pathname);
+    // First page of the visit only. Later routes keep the stored touch.
+    captureFirstTouch();
   }, [pathname]);
 
   useEffect(() => {
     const onClick = (event: MouseEvent) => {
+      if (trackedClicks.has(event)) return;
+      trackedClicks.add(event);
       const target = event.target as Element | null;
       const link = target?.closest('a');
       if (!link) return;

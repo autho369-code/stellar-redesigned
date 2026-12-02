@@ -6,6 +6,8 @@ import { defineConfig } from '@playwright/test';
  */
 export default defineConfig({
   testDir: './tests',
+  // Unit tests live in tests/unit and run under Vitest. Playwright only runs *.spec.ts.
+  testMatch: '**/*.spec.ts',
   timeout: 60_000,
   fullyParallel: true,
   reporter: [['list'], ['html', { open: 'never', outputFolder: 'test-results/html' }]],

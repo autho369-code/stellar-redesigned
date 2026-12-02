@@ -19,6 +19,10 @@ the rounded "30+" and "approximately 1,500". 96% retention since 2007.
 - **Email:** mirsad@stellarpropertygroup.com
 - **Resident portal (AppFolio):** https://stellarpropertygrp.appfolio.com/connect/
 
+## Status update — 2026-12-02 (proposal conversion repair, not published)
+
+Open pull request only. Not merged. The pricing hero, pricing close, header, and phone-menu proposal buttons send one tracked click and land on `#proposal-form`. A proposal is accepted only when Web3Forms returns HTTP 2xx and `success: true`. The first-touch campaign is stored and sent with the lead, separate from the button's source. Name, email, phone, and message are not sent to analytics. Local preview: Playwright 266 passed, Vitest 13 passed. No live-site check.
+
 ## Status update — 2026-12-01 (footer shows one site map link)
 
 The footer showed two links side by side: "Site map" (`/site-map`, the visitor
