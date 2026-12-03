@@ -101,3 +101,7 @@ Web Analytics Plus is a paid add-on. This change does not buy it and does not tu
 | Playwright, after the change, local preview | 266 | 266 | 0 |
 
 `npm run seo:verify-silos` passed. `npm run seo:verify-schedule` exits 1 because publishing is frozen at 2026-11-30. That freeze was already in the repo. This work did not change it.
+
+## 2026-12-03 — website leads go to email only
+
+Mirsad asked that proposal and chat leads not be saved to the ops database. `submitLeadToOps` is removed from the proposal form and from the chat widget. `src/lib/leads.ts` is deleted. The email still goes through Web3Forms, with the same attribution fields. The proposal conversion still fires only after Web3Forms accepts the post. Supabase remains on the site for owner sign-in and the staff knowledge page, not for leads. Test: “MOCKED proposal submit does not request any supabase.co host”.

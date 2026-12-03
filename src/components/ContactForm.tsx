@@ -8,7 +8,6 @@ import {
   captureFirstTouch,
   type FirstTouch,
 } from '../lib/attribution';
-import { submitLeadToOps } from '../lib/leads';
 import { resolveLeadSource } from '../lib/leadSource';
 import { trackEvent } from '../lib/track';
 import { newSubmissionId, web3FormsAccepted } from '../lib/web3formsResult';
@@ -189,26 +188,6 @@ export function ContactForm({ source, embedded = false }: ContactFormProps = {})
     const touch = captureFirstTouch();
     setAttribution(touch);
 
-    const leadSummary = isBoardInquiry
-      ? [
-          `Property: ${formData.property_address}`,
-          `Type: ${formData.property_type}`,
-          `Units: ${formData.number_of_units}`,
-          `Board role: ${formData.board_role}`,
-          `Contract timing: ${formData.contract_timing || 'Not provided'}`,
-          `Primary concern: ${formData.primary_concern}`,
-          `Preferred contact: ${formData.preferred_contact}`,
-          `Preferred time: ${formData.preferred_time || 'Not provided'}`,
-          `What is prompting the search: ${formData.reason || 'Not provided'}`,
-          `How they found Stellar: ${formData.how_heard || 'Not provided'}`,
-          `Phone: ${formData.phone || 'Not provided'}`,
-          `Message: ${formData.message || 'No additional message'}`,
-          `Source: ${leadSource}`,
-          `Landing page: ${touch.landing_page || window.location.pathname}`,
-          `Referrer: ${touch.referrer || 'Direct / unavailable'}`,
-        ].join('\n')
-      : `Phone: ${formData.phone || 'Not provided'}\nMessage: ${formData.message}`;
-
     try {
       const emailResponse = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
@@ -242,15 +221,6 @@ export function ContactForm({ source, embedded = false }: ContactFormProps = {})
       if (!(await web3FormsAccepted(emailResponse))) throw new Error('Form submission failed');
       if (acceptedSubmission.current) return;
       acceptedSubmission.current = submissionId;
-
-      // The ops copy is sent only after Web3Forms has accepted this id once.
-      await submitLeadToOps({
-        name: formData.name,
-        email: formData.email,
-        building: formData.company || formData.property_address,
-        source: `contact-${formData.inquiry_type}-${leadSource}`,
-        transcript: leadSummary,
-      });
 
       // One conversion for this accepted submission. No name, email, phone or message.
       trackEvent('Contact Form Submit', {
