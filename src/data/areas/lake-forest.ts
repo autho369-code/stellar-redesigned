@@ -3,7 +3,7 @@ import type { AreaContent } from './types';
 export const lakeForest: AreaContent = {
   slug: 'lake-forest',
   targetQuery: 'condo management lake forest il',
-  title: 'Condo Management in Lake Forest, IL | Stellar',
+  title: 'Lake Forest Condo & HOA Property Management | From $30/Unit',
   metaDescription:
     'Condo, HOA and townhome management for Lake Forest boards: winter contracts, insurance renewals and budget season. Flat fee from $30 per unit per month.',
   // Per-area managed counts are company-private (owner decision, Nov 27, 2026), so this stays null and nothing is shown.

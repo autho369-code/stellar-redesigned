@@ -3,7 +3,7 @@ import type { AreaContent } from './types';
 export const wilmette: AreaContent = {
   slug: 'wilmette',
   targetQuery: 'condo management wilmette',
-  title: 'Condo Management in Wilmette, IL | From $30/Unit | Stellar',
+  title: 'Wilmette Condo & HOA Property Management | From $30/Unit',
   metaDescription:
     'Condo, HOA and townhome management for Wilmette boards: vintage condos near the Metra, snow contracts and reserves. Flat fee from $30 per unit per month.',
   // Per-area managed counts are company-private (owner decision, Nov 27, 2026), so this stays null and nothing is shown.

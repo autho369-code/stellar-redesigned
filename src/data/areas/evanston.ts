@@ -3,7 +3,7 @@ import type { AreaContent } from './types';
 export const evanston: AreaContent = {
   slug: 'evanston',
   targetQuery: 'condo management evanston il',
-  title: 'Condo Management in Evanston, IL | From $30/Unit | Stellar',
+  title: 'Evanston Condo & HOA Property Management | From $30/Unit',
   metaDescription:
     'Condo and HOA management for Evanston boards: vintage lakefront condos, courtyard buildings, elections and resales. Flat fee from $30 per unit per month.',
   // Per-area managed counts are company-private (owner decision, Nov 27, 2026), so this stays null and nothing is shown.
