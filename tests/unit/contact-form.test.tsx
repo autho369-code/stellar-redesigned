@@ -3,12 +3,7 @@ import userEvent from '@testing-library/user-event';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { ContactForm } from '../../src/components/ContactForm';
-import { submitLeadToOps } from '../../src/lib/leads';
 import { trackEvent } from '../../src/lib/track';
-
-vi.mock('../../src/lib/leads', () => ({
-  submitLeadToOps: vi.fn(async () => true),
-}));
 
 vi.mock('../../src/lib/track', () => ({
   trackEvent: vi.fn(),
@@ -37,7 +32,6 @@ describe('proposal form submission', () => {
     fetchMock.mockReset();
     vi.stubGlobal('fetch', fetchMock);
     vi.mocked(trackEvent).mockClear();
-    vi.mocked(submitLeadToOps).mockClear();
   });
 
   it('uses type=button for Next and Back so they cannot submit', async () => {
@@ -78,7 +72,7 @@ describe('proposal form submission', () => {
       landing_page: '/pricing',
     });
     expect(body.submission_id).toEqual(expect.any(String));
-    expect(submitLeadToOps).toHaveBeenCalledTimes(1);
+    expect(fetchMock.mock.calls.every((call) => !String(call[0]).includes('supabase.co'))).toBe(true);
     expect(trackEvent).toHaveBeenCalledTimes(1);
     const eventProps = vi.mocked(trackEvent).mock.calls[0][1] as Record<string, string>;
     expect(eventProps).not.toHaveProperty('name');
@@ -101,7 +95,6 @@ describe('proposal form submission', () => {
     expect(screen.getByLabelText(/^Email/i)).toHaveValue('ada@example.com');
     expect(screen.queryByText('Thanks page')).not.toBeInTheDocument();
     expect(trackEvent).not.toHaveBeenCalled();
-    expect(submitLeadToOps).not.toHaveBeenCalled();
 
     fetchMock.mockResolvedValue(jsonResponse(200, { success: true }));
     await user.click(screen.getByRole('button', { name: /Request My Board Consultation/i }));
@@ -141,6 +134,5 @@ describe('proposal form submission', () => {
     expect(await screen.findByText('Thanks page')).toBeInTheDocument();
     expect(fetchMock).not.toHaveBeenCalled();
     expect(trackEvent).not.toHaveBeenCalled();
-    expect(submitLeadToOps).not.toHaveBeenCalled();
   });
 });

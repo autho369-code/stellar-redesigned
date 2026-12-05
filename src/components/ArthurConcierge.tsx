@@ -1,6 +1,5 @@
 import { useState, useRef, useEffect } from 'react';
 import { MessageCircle, X, Send, ArrowUpRight } from 'lucide-react';
-import { submitLeadToOps } from '../lib/leads';
 import {
   fetchOwnerProfile,
   signInWithPassword,
@@ -351,9 +350,7 @@ export default function ArthurConcierge({ initialOpen = false }: { initialOpen?:
     setBusy(true);
     const transcript = messages.map((m) => `${m.role}: ${m.content}`).join('\n').slice(0, 4000);
     try {
-      // Delivered two ways: email (Web3Forms) + the stellar-ops database
-      // (website_leads), so the ops app sees every website lead.
-      const [emailResult] = await Promise.allSettled([
+      await Promise.allSettled([
         fetch('https://api.web3forms.com/submit', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
@@ -367,9 +364,7 @@ export default function ArthurConcierge({ initialOpen = false }: { initialOpen?:
             transcript,
           }),
         }),
-        submitLeadToOps({ name: lead.name, email: lead.email, building: lead.building, transcript }),
       ]);
-      void emailResult;
       setLeadSent(true);
       setLeadMode(false);
       setMessages((m) => [
