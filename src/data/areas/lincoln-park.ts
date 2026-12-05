@@ -3,7 +3,7 @@ import type { AreaContent } from './types';
 export const lincolnPark: AreaContent = {
   slug: 'lincoln-park',
   targetQuery: 'condo management lincoln park chicago',
-  title: 'Condo Management in Lincoln Park, Chicago | From $30/Unit',
+  title: 'Lincoln Park Condo & HOA Property Management | From $30/Unit',
   metaDescription:
     'Condo and HOA management for Lincoln Park boards, Sheffield to Wrightwood: resale disclosures, lender questions, reserves. Flat fee from $30 per unit.',
   // Per-area managed counts are company-private (owner decision, Nov 27, 2026), so this stays null and nothing is shown.

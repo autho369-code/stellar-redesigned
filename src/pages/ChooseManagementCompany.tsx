@@ -81,7 +81,7 @@ export default function ChooseManagementCompany() {
   return (
     <>
       <SEOHead
-        title="How to Choose a Condo Management Company in Chicago"
+        title="How to Choose a Condo or HOA Management Company in Chicago"
         description="How a Chicago condo, HOA or townhome board picks a management company: licenses, the assigned manager, service model, total cost, contract terms and references."
         canonical={URL}
         ogType="article"
@@ -92,7 +92,7 @@ export default function ChooseManagementCompany() {
         <div className="mx-auto max-w-4xl px-5 pb-12 pt-36 sm:px-8 lg:px-10 lg:pt-44">
           <p className="eyebrow mb-6 text-gold-600">For condo, HOA and townhome boards</p>
           <h1 className="mb-7 text-balance font-display text-4xl font-light leading-[1.05] text-ink lg:text-6xl">
-            How to choose a condo management company in <em className="font-medium text-gold-600">Chicago.</em>
+            How to choose a condo or HOA management company in <em className="font-medium text-gold-600">Chicago.</em>
           </h1>
           <div className="border-l-4 border-gold-500 bg-white p-6 shadow-card" data-answer-block>
             <p className="text-lg leading-relaxed text-ink">

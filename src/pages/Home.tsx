@@ -303,7 +303,7 @@ export default function Home() {
 
               <p className="text-base text-paper/75 font-light leading-relaxed mb-9 max-w-xl">
                 Condominium, HOA and townhome associations are all we do. We do
-                not manage apartment rentals. See{' '}
+                not manage apartment rentals. Looking for a Chicago condo management company? See{' '}
                 <Link to="/services/condominium-management" className="underline decoration-gold-500 underline-offset-4 hover:text-gold-300">
                   condo management in Chicago
                 </Link>

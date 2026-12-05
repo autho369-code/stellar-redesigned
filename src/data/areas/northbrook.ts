@@ -3,7 +3,7 @@ import type { AreaContent } from './types';
 export const northbrook: AreaContent = {
   slug: 'northbrook',
   targetQuery: 'hoa management northbrook il',
-  title: 'HOA & Condo Management in Northbrook, IL | From $30/Unit',
+  title: 'Northbrook Condo & HOA Property Management | From $30/Unit',
   metaDescription:
     'HOA, townhome and condo management for Northbrook boards: roofing, siding and private road projects, bids and reserves. Flat fee from $30 per unit a month.',
   // Per-area managed counts are company-private (owner decision, Nov 27, 2026), so this stays null and nothing is shown.

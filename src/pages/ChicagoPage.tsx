@@ -195,8 +195,8 @@ export default function ChicagoPage() {
   return (
     <>
       <SEOHead
-        title="Condo & HOA Management in Chicago | From $30/Unit | Stellar"
-        description="Chicago condo, HOA and townhome association management. Facade ordinance and heat compliance, reserve planning, flat fees, 24/7 response."
+        title="Chicago Condo & HOA Management Company | From $30/Unit"
+        description="Condo, HOA and townhome management company for Chicago boards. Dedicated manager, reserve planning, facade and heat compliance. Flat fee from $30 per unit per month."
         canonical="https://www.stellarpropertygroup.com/property-management-chicago"
       />
       <Helmet>
@@ -229,7 +229,7 @@ export default function ChicagoPage() {
                 The Atlas · The City of Chicago
               </p>
               <h1 className="font-display font-light text-5xl lg:text-6xl xl:text-7xl text-ink leading-[1.04] text-balance">
-                Condo &amp; HOA Management
+                Condo &amp; HOA Management Company
                 {' '}<br />
                 in <em className="font-medium text-gold-600">Chicago</em>
               </h1>

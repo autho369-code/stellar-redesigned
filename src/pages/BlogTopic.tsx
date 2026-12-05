@@ -112,7 +112,15 @@ export default function BlogTopic() {
               <p className="eyebrow text-gold-600 mb-6 flex items-center gap-4"><span className="accent-rule" />Board Resource Center</p>
               <h1 className="font-display font-light text-5xl lg:text-6xl xl:text-7xl text-ink leading-[1.03] text-balance">{cluster.label}</h1>
             </div>
-            <p className="lg:col-span-4 text-lg text-slate-600 font-light leading-relaxed">{seo.intro}</p>
+            <p className="lg:col-span-4 text-lg text-slate-600 font-light leading-relaxed">
+              {seo.intro}
+              {clusterKey === 'management' && (
+                <>
+                  {' '}Start with our guide:{' '}
+                  <Link to="/how-to-choose-condo-management-company-chicago" className="underline underline-offset-2 hover:text-gold-600">how to choose a condo management company in Chicago</Link>.
+                </>
+              )}
+            </p>
           </div>
         </div>
       </header>

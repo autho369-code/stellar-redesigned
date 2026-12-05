@@ -101,3 +101,7 @@ Web Analytics Plus is a paid add-on. This change does not buy it and does not tu
 | Playwright, after the change, local preview | 266 | 266 | 0 |
 
 `npm run seo:verify-silos` passed. `npm run seo:verify-schedule` exits 1 because publishing is frozen at 2026-11-30. That freeze was already in the repo. This work did not change it.
+
+## 2026-12-05 — title and heading wording only
+
+Mirsad approved wording changes for the Chicago page, seven area title tags, one homepage sentence, the how-to-choose title and H1, and one sentence on the choosing-management topic hub. Prices, numbers, URLs, canonicals, robots rules, and the sitemap were not changed.
