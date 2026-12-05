@@ -375,4 +375,25 @@ test.describe('mocked proposal submission', () => {
     expect(JSON.stringify(hit.data)).not.toContain('ada@example.com');
     expect(JSON.stringify(hit.data)).not.toContain('Ada Board');
   });
+
+  test('MOCKED proposal submit does not request any supabase.co host', async ({ page }) => {
+    await page.route('https://api.web3forms.com/**', (route) =>
+      route.fulfill({ status: 200, contentType: 'application/json', body: '{"success":true}' }));
+    await page.goto('/pricing');
+    await page.waitForSelector('#proposal-form form');
+    await page.waitForLoadState('networkidle');
+    const hits: string[] = [];
+    let watch = false;
+    page.on('request', (req) => {
+      if (watch && req.url().includes('supabase.co')) hits.push(req.url());
+    });
+    const form = page.locator('#proposal-form');
+    await form.locator('#name').fill('Ada Board');
+    await form.locator('#email').fill('ada@example.com');
+    watch = true;
+    await form.locator('button[type="submit"]').click();
+    await page.waitForURL('**/contact/thanks');
+    await page.waitForTimeout(500);
+    expect(hits).toEqual([]);
+  });
 });
