@@ -163,7 +163,7 @@ const schema = {
     {
       '@type': 'Service',
       '@id': 'https://www.stellarpropertygroup.com/property-management-chicago#service',
-      name: 'Property Management in Chicago',
+      name: 'Condo and HOA Management in Chicago',
       description:
         'Condominium, HOA, and townhome association management across 55+ Chicago neighborhoods. Dedicated managers, flat-fee pricing, 24/7 emergency response. Since 2007.',
       url: 'https://www.stellarpropertygroup.com/property-management-chicago',

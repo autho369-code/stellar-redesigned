@@ -11,6 +11,7 @@ export const scheduledDeadlines2027Posts: BlogPost[] = [
   {
     slug: 'illinois-condo-hoa-collection-policy-january-2027',
     title: 'Illinois Condo and HOA Collection Policy Law: What Boards Must Adopt by January 1, 2027',
+    seoTitle: 'Illinois Condo & HOA Collection Policy Law: January 2027',
     metaDescription:
       'Public Act 104-0734 bars Illinois associations from suing to collect assessments without a written collection policy. What it must say, by January 1, 2027.',
     date: '2026-10-22',

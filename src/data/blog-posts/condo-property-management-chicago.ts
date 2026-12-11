@@ -2,6 +2,7 @@ export const condoPropertyManagementChicago = {
   slug: 'condominium-property-management-chicago-what-board-members-should-expect',
   title:
     'Condominium Property Management in Chicago: What Board Members Should Expect From a Professional Management Company',
+  seoTitle: 'Condominium Property Management in Chicago: Board Guide',
   metaDescription:
     'What Chicago condo board members should expect from a management company: financial oversight, maintenance coordination, compliance and communication.',
   date: '2024-11-15',

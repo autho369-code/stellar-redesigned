@@ -100,6 +100,7 @@ export const scheduledIllinoisStatutePosts: BlogPost[] = [
   {
     slug: 'illinois-condo-assessment-collection-possession-action',
     title: 'Collecting Unpaid Assessments in Illinois: The Possession Action',
+    seoTitle: 'Collecting Unpaid Assessments in Illinois: Possession Action',
     metaDescription:
       'Illinois lets a condo association take possession of a delinquent unit and lease it to recover the debt. How the Section 9-102 process works.',
     date: '2026-08-31',

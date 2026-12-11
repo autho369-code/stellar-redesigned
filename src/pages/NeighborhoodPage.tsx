@@ -108,7 +108,7 @@ export default function NeighborhoodPage() {
   const placeName = isSuburb ? `${neighborhood.name}, IL` : `${neighborhood.name}, Chicago, IL`;
   const atlasLabel = isSuburb ? 'The Atlas · North Shore' : 'The Atlas · Chicago';
   const parentHub = isSuburb ? '/property-management-north-shore' : '/property-management-chicago';
-  const parentLabel = isSuburb ? 'North Shore Property Management' : 'Chicago Property Management';
+  const parentLabel = isSuburb ? 'North Shore Property Management' : 'Chicago condo & HOA management';
   const leadSource = `area-${neighborhood.slug}`;
   // Geo qualifier in the title: searches are "condo management <name> Chicago",
   // not the bare neighborhood name. Longest name yields 62 chars — under the

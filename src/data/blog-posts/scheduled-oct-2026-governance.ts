@@ -13,6 +13,7 @@ export const scheduledOct2026GovernancePosts: BlogPost[] = [
   {
     slug: 'illinois-condo-board-elections-proxies-ballots',
     title: 'Illinois Condo Board Elections: Nominations, Proxies and Secret Ballots',
+    seoTitle: 'Illinois Condo Board Elections: Proxies and Secret Ballots',
     metaDescription:
       'How Illinois condo board elections work under Section 18: candidate deadlines, proxy rules, ballot-only elections, secret ballots, and the HOA differences.',
     date: '2026-10-24',
@@ -115,6 +116,7 @@ export const scheduledOct2026GovernancePosts: BlogPost[] = [
   {
     slug: 'illinois-association-fines-notice-hearing',
     title: 'Can an Illinois Association Fine an Owner? Notice and Hearing Rules',
+    seoTitle: 'Can an Illinois Association Fine an Owner? Notice & Hearing',
     metaDescription:
       'Illinois condo and HOA boards may fine owners only after notice and a chance to be heard. What Section 18.4(l) and CICAA 1-30(g) require, step by step.',
     date: '2026-10-26',
@@ -442,6 +444,7 @@ export const scheduledOct2026GovernancePosts: BlogPost[] = [
   {
     slug: 'illinois-condo-board-conflicts-of-interest',
     title: 'Conflicts of Interest on Illinois Association Boards: Contracts With Directors',
+    seoTitle: 'Conflicts of Interest on Illinois Association Boards',
     metaDescription:
       'Can an Illinois condo or HOA board hire a director’s family business? Section 18(a)(16), CICAA 1-30(b), the 25% rule, owner notice and petitions.',
     date: '2026-11-01',

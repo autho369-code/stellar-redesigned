@@ -18,7 +18,17 @@ import {
 
 const columns: Array<{ title: string; links: NavLink[] }> = [
   { title: 'Services', links: [...servicesByBuilding.links, ...servicesByTask.links, allServicesLink] },
-  { title: 'Neighborhoods', links: [...regionLinks.links, ...topNeighborhoods.links] },
+  {
+    title: 'Neighborhoods',
+    links: [
+      ...regionLinks.links.map((link) =>
+        link.href === '/property-management-chicago'
+          ? { ...link, name: 'Chicago condo & HOA management' }
+          : link,
+      ),
+      ...topNeighborhoods.links,
+    ],
+  },
   { title: 'Resources', links: [...boardResources.links, ...residentResources.links] },
   { title: 'Company', links: [aboutLinks.links[0], { name: 'Our founder', href: '/about/mirsad-cerimovic' }, pricingLink, ...aboutLinks.links.slice(2)] },
 ];

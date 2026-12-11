@@ -3,7 +3,7 @@ import type { AreaContent } from './types';
 export const palatine: AreaContent = {
   slug: 'palatine',
   targetQuery: 'condo management palatine il',
-  title: 'Condo Management in Palatine, IL | Stellar',
+  title: 'Palatine Condo & HOA Property Management | From $30/Unit',
   metaDescription:
     'Condo and HOA management for Palatine boards: a third of homes are condos, with village rental licensing and creek flood planning. From $30 per unit.',
   // Per-area managed counts are company-private (owner decision, Nov 27, 2026), so this stays null and nothing is shown.

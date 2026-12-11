@@ -3,7 +3,7 @@ import type { AreaContent } from './types';
 export const glenview: AreaContent = {
   slug: 'glenview',
   targetQuery: 'hoa management glenview il',
-  title: 'HOA & Condo Management in Glenview, IL | From $30/Unit',
+  title: 'Glenview Condo & HOA Property Management | From $30/Unit',
   metaDescription:
     'HOA, townhome and condo management for Glenview boards: The Glen, snow contracts, roofing bids and reserves. Flat fee from $30 per unit per month.',
   // Per-area managed counts are company-private (owner decision, Nov 27, 2026), so this stays null and nothing is shown.

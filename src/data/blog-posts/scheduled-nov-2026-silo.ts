@@ -236,6 +236,7 @@ export const scheduledNov2026SiloPosts: BlogPost[] = [
   {
     slug: 'illinois-resale-disclosure-fees-turnaround',
     title: 'Resale Disclosure Fees and Deadlines in Illinois: Condo vs. HOA',
+    seoTitle: 'Resale Disclosure Fees and Deadlines in Illinois: Condo vs HOA',
     metaDescription:
       'Illinois condo 22.1 disclosures: 10 business days, fee capped at $375 adjusted by CPI, $100 rush in 72 hours. HOAs under CICAA 1-35: 30 days, cost-based fee.',
     date: '2026-11-27',

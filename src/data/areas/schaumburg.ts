@@ -3,7 +3,7 @@ import type { AreaContent } from './types';
 export const schaumburg: AreaContent = {
   slug: 'schaumburg',
   targetQuery: 'condo management schaumburg il',
-  title: 'Condo Management in Schaumburg, IL | Stellar',
+  title: 'Schaumburg Condo & HOA Property Management | From $30/Unit',
   metaDescription:
     'Condo and HOA management for Schaumburg boards: association rental licenses, detention inspections and 1970s quad and townhome stock. From $30 per unit.',
   // Per-area managed counts are company-private (owner decision, Nov 27, 2026), so this stays null and nothing is shown.

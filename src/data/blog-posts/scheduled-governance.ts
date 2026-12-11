@@ -4,6 +4,7 @@ export const scheduledGovernancePosts: BlogPost[] = [
   {
     slug: 'which-illinois-law-governs-condo-hoa-townhome',
     title: 'Which Illinois Law Governs Your Condo, HOA, or Townhome Association?',
+    seoTitle: 'Which Illinois Law Governs Your Condo, HOA or Townhome?',
     metaDescription:
       'Illinois boards are governed by the Condominium Property Act or CICAA depending on ownership form. Learn which statute applies and how to confirm it.',
     date: '2026-08-18',
@@ -469,6 +470,7 @@ export const scheduledGovernancePosts: BlogPost[] = [
   {
     slug: 'illinois-condo-developer-turnover-checklist',
     title: 'Developer Turnover: What an Illinois Association Board Should Collect',
+    seoTitle: 'Developer Turnover: What an Illinois Board Should Collect',
     metaDescription:
       'A collection checklist for Illinois associations at developer turnover: documents, financial records, warranties, as-builts, keys, and professional reviews.',
     date: '2026-09-11',
@@ -639,6 +641,7 @@ export const scheduledGovernancePosts: BlogPost[] = [
   {
     slug: 'illinois-association-annual-meeting-guide',
     title: 'Illinois Association Annual Meetings: Notice, Quorum, and Minutes',
+    seoTitle: 'Illinois Association Annual Meetings: Notice, Quorum, Minutes',
     metaDescription:
       'How Illinois condo and HOA boards plan an annual meeting that holds up: notice logistics, quorum and proxy handling, election mechanics, and minute drafting.',
     date: '2026-09-19',

@@ -3,7 +3,7 @@ import type { AreaContent } from './types';
 export const desPlaines: AreaContent = {
   slug: 'des-plaines',
   targetQuery: 'condo management des plaines il',
-  title: 'Condo Management in Des Plaines, IL | Stellar',
+  title: 'Des Plaines Condo & HOA Property Management | From $30/Unit',
   metaDescription:
     'Condo and HOA management for Des Plaines boards: rental licensing for investor-owned units, river floodplain rules, 1960s buildings. From $30 per unit.',
   // Per-area managed counts are company-private (owner decision, Nov 27, 2026), so this stays null and nothing is shown.
