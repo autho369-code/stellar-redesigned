@@ -1,11 +1,12 @@
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
-import { ArrowRight, Linkedin, Mail, Phone } from 'lucide-react';
+import { ArrowRight, Linkedin, Mail, Phone, Youtube } from 'lucide-react';
 import { SEOHead } from '../components/seo/SEOHead';
 import { ServiceFAQ } from '../components/seo/ServiceFAQ';
 import { founderFaqs } from '../data/founder-faqs';
 import { blogPosts } from '../data/blog-posts';
 import { brand } from '../brand/brand.config';
+import { profiles } from '../data/business';
 
 const PROFILE_URL = 'https://www.stellarpropertygroup.com/about/mirsad-cerimovic';
 
@@ -114,7 +115,7 @@ export default function AuthorMirsadCerimovic() {
 
         telephone: '+1-773-728-0652',
         worksFor: { '@type': 'Organization', '@id': 'https://www.stellarpropertygroup.com/#organization', name: 'Stellar Property Management' },
-        sameAs: [LINKEDIN_URL],
+        sameAs: [LINKEDIN_URL, profiles.youtube],
         workLocation: {
           '@type': 'Place',
           address: {
@@ -421,6 +422,15 @@ export default function AuthorMirsadCerimovic() {
                   >
                     <Linkedin className="w-4 h-4 shrink-0" strokeWidth={1.5} />
                     LinkedIn profile
+                  </a>
+                  <a
+                    href={profiles.youtube}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-3 text-slate-600 hover:text-gold-600 transition-colors"
+                  >
+                    <Youtube className="w-4 h-4 shrink-0" strokeWidth={1.5} />
+                    The Condo Files on YouTube
                   </a>
                 </div>
               </div>

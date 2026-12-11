@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { ArrowRight, ArrowUpRight, Phone } from 'lucide-react';
 import { SEOHead } from '../components/seo/SEOHead';
-import { canonicalFaqs, faqPageSchema, SITE_URL } from '../data/business';
+import { canonicalFaqs, faqPageSchema, SITE_URL, profiles } from '../data/business';
 import TrustBar from '../components/TrustBar';
 import OfficeHallwayImage from '../components/OfficeHallwayImage';
 import { brand } from '../brand/brand.config';
@@ -61,6 +61,10 @@ const areas = [
   'Highland Park', 'Northbrook', 'Glencoe', 'Kenilworth', 'Lake Forest', 'Deerfield',
 ];
 
+// Same personal LinkedIn URL as the founder page, so both copies of this
+// Person @id list the same profiles.
+const LINKEDIN_URL = 'https://www.linkedin.com/in/mirsad-cerimovic-0a1a62bb';
+
 // Substantiates the author entity that every blog post's Article schema
 // points at (author.@id = /about#mirsad-cerimovic in BlogPost.tsx). The node
 // keeps that @id for continuity, but its url/mainEntityOfPage resolve to the
@@ -102,6 +106,7 @@ const aboutSchema = {
         caption: 'Mirsad Cerimovic, founder and principal of Stellar Property Management',
       },
       email: 'mirsad@stellarpropertygroup.com',
+      sameAs: [LINKEDIN_URL, profiles.youtube],
       worksFor: { '@type': 'Organization', '@id': 'https://www.stellarpropertygroup.com/#organization', name: 'Stellar Property Management' },
       memberOf: [
         { '@type': 'Organization', name: 'Community Associations Institute', url: 'https://www.caionline.org/' },

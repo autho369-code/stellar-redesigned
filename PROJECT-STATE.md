@@ -19,9 +19,9 @@ the rounded "30+" and "approximately 1,500". 96% retention since 2007.
 - **Email:** mirsad@stellarpropertygroup.com
 - **Resident portal (AppFolio):** https://stellarpropertygrp.appfolio.com/connect/
 
-## Status update — 2026-12-11 (SEO title batch, not published)
+## Status update — 2026-12-11 (SEO title batch and YouTube, not published)
 
-Open pull request only. Not merged. Five suburb title tags, 26 blog `seoTitle` tags, and Chicago link wording. The header menu still says “Chicago”. The footer link says “Chicago condo & HOA management” and wraps to two lines in its column. Sitemap and robots.txt are unchanged. Local preview: Playwright 267 passed at 1440 and at 390, Vitest 15 passed.
+Open pull request only. Not merged. Five suburb title tags, 26 blog `seoTitle` tags, and Chicago link wording. The header menu still says “Chicago”. The footer link says “Chicago condo & HOA management” and wraps to two lines in its column. The same pull request adds Mirsad’s YouTube profile on `/about` and the founder page, plus three Condo Files videos on their matching guides. The written opening stays above the video. Sitemap and robots.txt are unchanged. Local preview: Playwright 267 passed at 1440 and at 390, Vitest 15 passed. Form submits in those tests are mocked.
 
 ## Status update — 2026-12-02 (proposal conversion repair, not published)
 
