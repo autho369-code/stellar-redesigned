@@ -35,7 +35,7 @@ export function ServiceAreasStrip({ service }: ServiceAreasStripProps) {
             </p>
             <div className="flex flex-col items-start gap-3">
               <Link to="/property-management-chicago" className="inline-flex items-center gap-2 text-sm text-gold-600 hover:text-gold-500 transition-colors">
-                Chicago Property Management <ArrowRight className="w-4 h-4" />
+                Chicago condo & HOA management <ArrowRight className="w-4 h-4" />
               </Link>
               <Link to="/property-management-north-shore" className="inline-flex items-center gap-2 text-sm text-gold-600 hover:text-gold-500 transition-colors">
                 North Shore Property Management <ArrowRight className="w-4 h-4" />

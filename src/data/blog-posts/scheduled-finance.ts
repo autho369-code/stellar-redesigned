@@ -379,6 +379,7 @@ export const scheduledFinancePosts: BlogPost[] = [
   {
     slug: 'illinois-association-late-fees-interest-policy',
     title: 'Late Fees and Interest: Building a Defensible Association Policy',
+    seoTitle: 'Late Fees and Interest: A Defensible Association Policy',
     metaDescription:
       'How Illinois condo and HOA boards build a late fee and interest policy that their documents authorize, that is applied consistently and that survives challenge.',
     date: '2026-09-04',
@@ -469,6 +470,7 @@ export const scheduledFinancePosts: BlogPost[] = [
   {
     slug: 'illinois-condo-association-liens-delinquency',
     title: 'Association Liens and Delinquencies: What Boards Need Organized',
+    seoTitle: 'Association Liens and Delinquencies: What Boards Need',
     metaDescription:
       'Illinois condo and HOA boards can protect assessment income by organizing delinquency records, ledgers and lien documentation before counsel gets involved.',
     date: '2026-09-08',
@@ -826,6 +828,7 @@ export const scheduledFinancePosts: BlogPost[] = [
   {
     slug: 'illinois-22-1-response-workflow',
     title: 'The 22.1 Response Workflow: Faster Closings Without Risky Shortcuts',
+    seoTitle: 'The 22.1 Response Workflow: Faster Closings, Lower Risk',
     metaDescription:
       'Build a repeatable Illinois 22.1 response workflow: intake, verification, review, and release steps that speed closings without compromising accuracy.',
     date: '2026-09-24',

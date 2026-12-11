@@ -48,6 +48,21 @@ export const guideVideos: Record<string, GuideVideo> = {
     'Who Is Responsible for a Condo Leak? Board, Manager or Owner',
     '2026-10-17T12:47:47+00:00',
   ),
+  'new-condo-board-member-first-30-days': video(
+    'eVZBP-BBlEI',
+    "What Can Your Condo Board Actually Do? (And What It Can't)",
+    '2026-10-16T17:58:15Z',
+  ),
+  'how-to-read-condo-reserve-study': video(
+    'VlEKDH4jP2M',
+    'Low Condo Fees Can Cost You More: The Reserve Fund Problem',
+    '2026-10-16T14:56:26Z',
+  ),
+  'first-time-condo-buyer-guide-chicago': video(
+    'PT11-oCrbnU',
+    'Before You Buy a Condo, Check These 6 Things',
+    '2026-10-16T11:24:54Z',
+  ),
 };
 
 export function getGuideVideo(slug: string): GuideVideo | undefined {

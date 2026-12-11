@@ -11,6 +11,7 @@ export const scheduledOct2026BuildingPosts: BlogPost[] = [
   {
     slug: 'chicago-condo-porch-deck-safety-board-guide',
     title: 'Chicago Condo Porch and Deck Safety: What Boards of 3-Flats and Courtyard Buildings Should Do',
+    seoTitle: 'Chicago Condo Porch and Deck Safety: A Board Guide',
     metaDescription:
       'Chicago porch rules for condo boards: when a permit is required, what City inspectors check, the 100 psf live load, and a yearly porch checklist.',
     date: '2026-11-03',
@@ -107,6 +108,7 @@ export const scheduledOct2026BuildingPosts: BlogPost[] = [
   {
     slug: 'chicago-condo-elevator-inspection-board-guide',
     title: 'Chicago Elevator Inspections and Certificates: What a Condo Board Is Responsible For',
+    seoTitle: 'Chicago Condo Elevator Inspections: Board Responsibilities',
     metaDescription:
       'How elevator inspection works for Chicago condo buildings: City inspection, the Annual Inspection Certification program, and what the board must track.',
     date: '2026-11-04',
@@ -319,6 +321,7 @@ export const scheduledOct2026BuildingPosts: BlogPost[] = [
   {
     slug: 'illinois-community-association-manager-what-they-can-do',
     title: 'What an Illinois Licensed Community Association Manager Can and Cannot Do',
+    seoTitle: 'What an Illinois Licensed Community Association Manager Does',
     metaDescription:
       'What an Illinois licensed manager does under the CAM Act, what support staff and boards keep, and the firm, insurance and disclosure rules to know.',
     date: '2026-11-06',

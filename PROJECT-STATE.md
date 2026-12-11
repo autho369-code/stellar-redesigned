@@ -19,6 +19,10 @@ the rounded "30+" and "approximately 1,500". 96% retention since 2007.
 - **Email:** mirsad@stellarpropertygroup.com
 - **Resident portal (AppFolio):** https://stellarpropertygrp.appfolio.com/connect/
 
+## Status update — 2026-12-11 (SEO title batch and YouTube, not published)
+
+Open pull request only. Not merged. Five suburb title tags, 26 blog `seoTitle` tags, and Chicago link wording. The header menu still says “Chicago”. The footer link says “Chicago condo & HOA management” and wraps to two lines in its column. The same pull request adds Mirsad’s YouTube profile on `/about` and the founder page, plus three Condo Files videos on their matching guides. The written opening stays above the video. Sitemap and robots.txt are unchanged. Local preview: Playwright 267 passed at 1440 and at 390, Vitest 15 passed. Form submits in those tests are mocked.
+
 ## Status update — 2026-12-02 (proposal conversion repair, not published)
 
 Open pull request only. Not merged. The pricing hero, pricing close, header, and phone-menu proposal buttons send one tracked click and land on `#proposal-form`. A proposal is accepted only when Web3Forms returns HTTP 2xx and `success: true`. The first-touch campaign is stored and sent with the lead, separate from the button's source. Name, email, phone, and message are not sent to analytics. Local preview: Playwright 266 passed, Vitest 13 passed. No live-site check.

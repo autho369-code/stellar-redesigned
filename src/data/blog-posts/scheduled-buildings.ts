@@ -4,6 +4,7 @@ export const scheduledBuildingPosts: BlogPost[] = [
   {
     slug: 'fannie-freddie-condo-eligibility-board-guide',
     title: 'Fannie Mae and Freddie Mac Condo Eligibility: A Board Readiness Guide',
+    seoTitle: 'Fannie Mae and Freddie Mac Condo Eligibility for Boards',
     metaDescription:
       'How Illinois condo boards prepare for Fannie Mae and Freddie Mac project reviews: reserves, questionnaires, insurance, litigation and deferred maintenance.',
     date: '2026-08-20',
@@ -354,6 +355,7 @@ export const scheduledBuildingPosts: BlogPost[] = [
   {
     slug: 'condo-hoa-directors-officers-insurance-guide',
     title: 'Directors and Officers Insurance: Questions Every Volunteer Board Should Ask',
+    seoTitle: 'D&O Insurance: Questions Every Volunteer Board Should Ask',
     metaDescription:
       'D and O insurance for Illinois condo and HOA boards: what it typically covers, common exclusions, and the questions volunteer directors should ask at renewal.',
     date: '2026-09-09',
@@ -420,6 +422,7 @@ export const scheduledBuildingPosts: BlogPost[] = [
   {
     slug: 'illinois-condo-hoa-ev-charging-board-process',
     title: 'EV Charging Requests: A Process for Illinois Association Boards',
+    seoTitle: 'EV Charging Requests: A Process for Illinois Boards',
     metaDescription:
       'How Illinois condo and HOA boards build a consistent, documented process for EV charging requests: electrical capacity, metering, insurance, approvals.',
     date: '2026-09-13',

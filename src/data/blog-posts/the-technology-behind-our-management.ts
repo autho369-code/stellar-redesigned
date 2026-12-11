@@ -1,6 +1,7 @@
 export const technologyBehindOurManagement = {
   slug: 'the-technology-behind-our-management',
   title: 'The Technology Behind Our Management: Why Stellar Runs on Portier369',
+  seoTitle: 'The Technology Behind Our Management: Portier369',
   metaDescription:
     'Inside the platform Stellar Property Management uses to run Chicago condo and HOA associations: owner portals, board financials and violation workflows.',
   date: '2026-07-06',

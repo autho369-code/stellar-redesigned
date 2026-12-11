@@ -387,7 +387,7 @@ export default function AreaPageUpgraded({ neighborhood, content, guides, guideT
               ))}
               {neighborhood.region !== 'northwest-suburb' && (
                 <Link to={isSuburb ? '/property-management-north-shore' : '/property-management-chicago'} className="text-ink transition-colors hover:text-gold-600">
-                  {isSuburb ? 'North Shore property management' : 'Chicago property management'}
+                  {isSuburb ? 'North Shore property management' : 'Chicago condo & HOA management'}
                 </Link>
               )}
               <Link to="/service-areas" className="text-ink transition-colors hover:text-gold-600">All service areas</Link>

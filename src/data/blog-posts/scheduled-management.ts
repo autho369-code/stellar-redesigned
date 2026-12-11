@@ -218,6 +218,7 @@ export const scheduledManagementPosts: BlogPost[] = [
   {
     slug: 'condo-hoa-delinquency-escalation-process',
     title: 'Delinquency Escalation: A Consistent Process for Association Boards',
+    seoTitle: 'Delinquency Escalation: A Consistent Process for Boards',
     metaDescription:
       'How Illinois condo and HOA boards build a written, consistently applied delinquency escalation policy that protects cash flow and limits legal risk.',
     date: '2026-08-29',
@@ -412,6 +413,7 @@ export const scheduledManagementPosts: BlogPost[] = [
   {
     slug: 'illinois-condominium-ombudsperson-act-board-duties',
     title: 'The Illinois Condominium Ombudsperson Act: Current Board Duties',
+    seoTitle: 'Illinois Condominium Ombudsperson Act: Board Duties',
     metaDescription:
       'What Illinois condo and common interest community boards should know about the Ombudsperson Act, and how to verify the duties that apply today.',
     date: '2026-09-06',
@@ -618,6 +620,7 @@ export const scheduledManagementPosts: BlogPost[] = [
   {
     slug: 'condo-hoa-board-communication-systems',
     title: 'Board Communication Systems That Reduce Conflict and Lost Decisions',
+    seoTitle: 'Board Communication Systems That Reduce Conflict',
     metaDescription:
       'How Illinois condo and HOA boards can structure meetings, minutes, owner communication, and records so decisions are documented, findable, and defensible.',
     date: '2026-09-14',
@@ -719,6 +722,7 @@ export const scheduledManagementPosts: BlogPost[] = [
   {
     slug: 'condo-hoa-insurance-renewal-checklist',
     title: 'Preparing for Insurance Renewal: An Association Board Checklist',
+    seoTitle: 'Insurance Renewal Checklist for Association Boards',
     metaDescription:
       'A preparation checklist for Illinois condo and HOA boards before insurance renewal: documentation, coverage review, deductibles and owner communication.',
     date: '2026-09-18',

@@ -409,6 +409,7 @@ export const scheduledOct2026FinancePosts: BlogPost[] = [
   {
     slug: 'illinois-condo-insurance-deductible-charge-owner',
     title: 'Illinois Condo Insurance Deductibles: When Can the Board Charge an Owner?',
+    seoTitle: 'Illinois Condo Insurance Deductibles: Charging an Owner',
     metaDescription:
       'Section 12(c) of the Illinois Condo Act gives boards three ways to handle a master policy deductible. When an owner can be charged and the hearing step.',
     date: '2026-11-02',

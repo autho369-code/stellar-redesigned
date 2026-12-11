@@ -109,3 +109,9 @@ Mirsad asked that proposal and chat leads not be saved to the ops database. `sub
 ## 2026-12-05 — title and heading wording only
 
 Mirsad approved wording changes for the Chicago page, seven area title tags, one homepage sentence, the how-to-choose title and H1, and one sentence on the choosing-management topic hub. Prices, numbers, URLs, canonicals, robots rules, and the sitemap were not changed.
+
+## 2026-12-11 — SEO title batch and three YouTube additions
+
+Five more suburb title tags, 26 blog title tags (`seoTitle`, so the H1 stays the full headline), and a few Chicago link labels. The header menu still says “Chicago” because the longer label wraps in the desktop menu column. The footer link says “Chicago condo & HOA management”. The homepage “condo management in Chicago” link now goes to `/property-management-chicago`. The Chicago page schema name is “Condo and HOA Management in Chicago”. Prices, the “55+” wording, the how-to guide’s “best”, URLs, canonicals, robots, and the sitemap were not changed.
+
+The same pull request also adds three site-side YouTube items. Mirsad’s Person record on `/about` and `/about/mirsad-cerimovic` lists his LinkedIn profile and `https://www.youtube.com/@TheCondoFiles`. The founder page shows a “The Condo Files on YouTube” link under the LinkedIn link. Three more long-form videos sit on their matching guides (`new-condo-board-member-first-30-days`, `how-to-read-condo-reserve-study`, `first-time-condo-buyer-guide-chicago`). On a guide, the written opening comes first and the video follows it. The footer YouTube link was already live and was not changed.

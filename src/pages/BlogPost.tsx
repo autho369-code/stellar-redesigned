@@ -322,15 +322,18 @@ export default function BlogPost() {
           </div>
         )}
         <div className="max-w-3xl mx-auto px-5 sm:px-8 lg:px-10">
-          {guideVideo && <GuideVideo video={guideVideo} />}
           {bodyParts ? (
             <>
               <div data-article-body className={PROSE_CLASS} dangerouslySetInnerHTML={{ __html: bodyParts[0] }} />
+              {guideVideo && <GuideVideo video={guideVideo} />}
               <ProposalCta variant="mid" source={`blog-${post.slug}-mid`} page={post.slug} hook={cta.hook} />
               <div data-article-body className={PROSE_CLASS} dangerouslySetInnerHTML={{ __html: bodyParts[1] }} />
             </>
           ) : (
-            <div data-article-body className={PROSE_CLASS} dangerouslySetInnerHTML={{ __html: bodyWithIds }} />
+            <>
+              <div data-article-body className={PROSE_CLASS} dangerouslySetInnerHTML={{ __html: bodyWithIds }} />
+              {guideVideo && <GuideVideo video={guideVideo} />}
+            </>
           )}
           {seriesNav && clusterEntry && (
             <SeriesNav links={seriesNav} clusterName={clusterEntry.cluster.name} titles={guideTitles} />
@@ -431,7 +434,7 @@ export default function BlogPost() {
               ))}
             </div>}
             <div className="flex flex-wrap gap-x-8 gap-y-3">
-              {postRegion !== 'north-shore' && <Link to="/property-management-chicago" className="text-sm text-ink hover:text-gold-600">Chicago management</Link>}
+              {postRegion !== 'north-shore' && <Link to="/property-management-chicago" className="text-sm text-ink hover:text-gold-600">Chicago condo & HOA management</Link>}
               {postRegion !== 'chicago' && <Link to="/property-management-north-shore" className="text-sm text-ink hover:text-gold-600">North Shore management</Link>}
               <Link to="/service-areas" className="text-sm text-ink hover:text-gold-600">All service areas</Link>
             </div>

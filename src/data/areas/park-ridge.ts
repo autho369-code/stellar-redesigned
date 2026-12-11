@@ -3,7 +3,7 @@ import type { AreaContent } from './types';
 export const parkRidge: AreaContent = {
   slug: 'park-ridge',
   targetQuery: 'condo management park ridge il',
-  title: 'Condo Management in Park Ridge, IL | Stellar',
+  title: 'Park Ridge Condo & HOA Property Management | From $30/Unit',
   metaDescription:
     'Condo and HOA management for Park Ridge boards: mid-century buildings, Appearance Commission review and flood planning. Flat fee from $30 per unit a month.',
   // Per-area managed counts are company-private (owner decision, Nov 27, 2026), so this stays null and nothing is shown.
