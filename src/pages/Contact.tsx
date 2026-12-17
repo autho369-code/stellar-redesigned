@@ -7,13 +7,13 @@ import { Phone, ArrowRight, ArrowUpRight } from 'lucide-react';
 import { ContactForm } from '../components/ContactForm';
 import BoardServiceLinks from '../components/BoardServiceLinks';
 import { SEOHead } from '../components/seo/SEOHead';
-import { business, contactPoints, openingHoursSpecification, ORG_ID } from '../data/business';
+import { business, contactPoints, openingHoursSpecification, ORG_ID, profiles } from '../data/business';
 
 const contactDetails = [
   {
     title: 'Office Address',
     lines: ['5107 N Western Ave #1S', 'Chicago, Illinois 60625'],
-    href: 'https://maps.google.com/?q=5107+N+Western+Ave+Suite+1S+Chicago+IL+60625',
+    href: profiles.google,
     linkLabel: 'Get Directions',
   },
   {
@@ -64,7 +64,7 @@ export default function Contact() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.stellarpropertygroup.com' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.stellarpropertygroup.com/' },
           { '@type': 'ListItem', position: 2, name: 'Contact', item: 'https://www.stellarpropertygroup.com/contact' },
         ],
       },
@@ -120,13 +120,13 @@ export default function Contact() {
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
           <div className="grid lg:grid-cols-12 gap-14 lg:gap-16">
             {/* Left: Contact Form */}
-            <div className="lg:col-span-7">
+            <div className="lg:col-span-7 min-w-0">
               <ContactForm />
             </div>
 
             {/* Right: Contact details as definition rows. The phone and email
                 links here report location "contact" (ConversionTracking). */}
-            <div className="lg:col-span-5" data-track-location="contact">
+            <div className="lg:col-span-5 min-w-0" data-track-location="contact">
               <div className="border-t border-slate-200">
                 {contactDetails.map(({ title, lines, href, linkLabel, sub }) => (
                   <div key={title} className="py-7 border-b border-slate-200">
@@ -138,7 +138,7 @@ export default function Contact() {
                           href={href}
                           target={href.startsWith('http') ? '_blank' : undefined}
                           rel={href.startsWith('http') ? 'noopener noreferrer' : undefined}
-                          className="block font-display text-lg text-ink hover:text-gold-600 transition-colors leading-snug"
+                          className="block font-display text-lg text-ink hover:text-gold-600 transition-colors leading-snug break-words"
                         >
                           {line}
                         </a>
@@ -242,7 +242,7 @@ export default function Contact() {
           <div className="border border-slate-200">
             <iframe
               title="Stellar Property Management Office Location"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2964.5!2d-87.6935!3d41.9745!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fd1e8c10fb5e5%3A0x0!2s5107+N+Western+Ave%2C+Chicago%2C+IL+60625!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2964.5!2d-87.6887278!3d41.974506!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fd1e8c10fb5e5%3A0x0!2s5107+N+Western+Ave+%231S%2C+Chicago%2C+IL+60625!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
               width="100%"
               height="400"
               style={{ border: 0 }}

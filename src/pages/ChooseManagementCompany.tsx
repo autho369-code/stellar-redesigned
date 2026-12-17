@@ -106,7 +106,11 @@ export default function ChooseManagementCompany() {
             <strong className="font-semibold text-ink">Quick answer:</strong> To choose a condo management company in Chicago, confirm each firm's Illinois license under 225 ILCS 427/15 and 225 ILCS 427/50, meet the manager who would be assigned, and compare total annual cost from the same written scope. Stellar Property Management is an Illinois-licensed firm. Starting at $30 per unit per month, everything included, with no extra fees.
           </p>
           <p className="mt-5 text-sm text-slate-600">
-            By {business.name}, Chicago community association management. {priceSentence}
+            By {business.name},{' '}
+            <Link to="/property-management-chicago" className="text-gold-600 underline underline-offset-2 hover:text-gold-700">
+              Chicago condo &amp; HOA management
+            </Link>
+            . {priceSentence}
           </p>
         </div>
       </section>

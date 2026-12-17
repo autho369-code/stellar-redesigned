@@ -243,7 +243,7 @@ export default function Home() {
             /property-management-chicago, for "condo / HOA management companies
             Chicago" (629 impressions, avg position 26.9), so the homepage now
             carries that head term and the brand. */}
-        <title>{`${brand.name} | Chicago Condo & HOA Management`}</title>
+        <title>{`${brand.name} | Chicago & North Shore Associations`}</title>
         <meta
           name="description"
           content={`${brand.name} provides Chicago condo, HOA and townhome association management. Dedicated managers, flat-fee pricing, 24/7 response, since 2007.`}
@@ -251,7 +251,7 @@ export default function Home() {
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
         <meta name="theme-color" content="#0d2740" />
         <link rel="canonical" href="https://www.stellarpropertygroup.com/" />
-        <meta property="og:title" content={`${brand.name} | Chicago Condo & HOA Management`} />
+        <meta property="og:title" content={`${brand.name} | Chicago & North Shore Associations`} />
         <meta property="og:description" content={`${brand.name} provides Chicago condo, HOA and townhome association management. Dedicated managers, flat-fee pricing, 24/7 response, since 2007.`} />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="Stellar Property Management" />
@@ -261,7 +261,7 @@ export default function Home() {
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={`${brand.name} | Chicago Condo & HOA Management`} />
+        <meta name="twitter:title" content={`${brand.name} | Chicago & North Shore Associations`} />
         <meta name="twitter:description" content={`${brand.name} provides Chicago condo, HOA and townhome association management. Dedicated managers, flat-fee pricing, 24/7 response, since 2007.`} />
         <meta name="twitter:image" content="https://www.stellarpropertygroup.com/images/stellar-property-management-og.jpg" />
         <script type="application/ld+json">{JSON.stringify(schema)}</script>
@@ -305,11 +305,11 @@ export default function Home() {
                 Condominium, HOA and townhome associations are all we do. We do
                 not manage apartment rentals. Looking for a Chicago condo management company? See{' '}
                 <Link to="/property-management-chicago" className="underline decoration-gold-500 underline-offset-4 hover:text-gold-300">
-                  condo management in Chicago
+                  Chicago condo &amp; HOA management
                 </Link>
                 {' '}and{' '}
                 <Link to="/services/hoa-management" className="underline decoration-gold-500 underline-offset-4 hover:text-gold-300">
-                  Chicago HOA management
+                  HOA association management services
                 </Link>
                 .
               </p>

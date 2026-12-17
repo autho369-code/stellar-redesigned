@@ -47,7 +47,7 @@ export default function ServiceAreas() {
   return (
     <>
       <SEOHead
-        title="Chicago Condo & HOA Management Areas | Stellar"
+        title="Service Areas: Chicago Neighborhoods & North Shore | Stellar"
         description="Condo, HOA, and townhome association management across Chicago and the North Shore, including Evanston, Wilmette, Winnetka, and Highland Park."
         canonical="https://www.stellarpropertygroup.com/service-areas"
       />

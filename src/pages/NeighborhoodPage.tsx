@@ -159,21 +159,35 @@ export default function NeighborhoodPage() {
         description: seoDescription,
         url: `https://www.stellarpropertygroup.com/property-management-${neighborhood.slug}`,
         serviceType: 'Community Association Management',
-        areaServed: {
-          '@type': 'Place',
-          name: placeName
-        },
+        areaServed: isSuburb
+          ? { '@type': 'Place', name: placeName }
+          : {
+              '@type': 'Place',
+              name: placeName,
+              containedInPlace: {
+                '@type': 'City',
+                name: 'Chicago',
+                containedInPlace: { '@type': 'State', name: 'Illinois' },
+              },
+            },
         provider: {
           '@id': 'https://www.stellarpropertygroup.com/#organization'
         }
       },
       {
         '@type': 'BreadcrumbList',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.stellarpropertygroup.com' },
-          { '@type': 'ListItem', position: 2, name: 'Service Areas', item: 'https://www.stellarpropertygroup.com/service-areas' },
-          { '@type': 'ListItem', position: 3, name: neighborhood.name, item: `https://www.stellarpropertygroup.com/property-management-${neighborhood.slug}` }
-        ]
+        itemListElement: isSuburb
+          ? [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.stellarpropertygroup.com/' },
+              { '@type': 'ListItem', position: 2, name: 'Service Areas', item: 'https://www.stellarpropertygroup.com/service-areas' },
+              { '@type': 'ListItem', position: 3, name: neighborhood.name, item: `https://www.stellarpropertygroup.com/property-management-${neighborhood.slug}` },
+            ]
+          : [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.stellarpropertygroup.com/' },
+              { '@type': 'ListItem', position: 2, name: 'Service Areas', item: 'https://www.stellarpropertygroup.com/service-areas' },
+              { '@type': 'ListItem', position: 3, name: 'Chicago', item: 'https://www.stellarpropertygroup.com/property-management-chicago' },
+              { '@type': 'ListItem', position: 4, name: neighborhood.name, item: `https://www.stellarpropertygroup.com/property-management-${neighborhood.slug}` },
+            ],
       },
       {
         '@type': 'FAQPage',
@@ -209,10 +223,16 @@ export default function NeighborhoodPage() {
           }}
         />
         <div className="relative max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 pt-36 lg:pt-44 pb-20 lg:pb-24">
-          <nav className="flex items-center gap-2 text-xs tracking-wide text-slate-500 mb-10">
+          <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-xs tracking-wide text-slate-500 mb-10">
             <Link to="/" className="hover:text-gold-600 transition-colors">Home</Link>
             <span>/</span>
             <Link to="/service-areas" className="hover:text-gold-600 transition-colors">Service Areas</Link>
+            {!isSuburb && (
+              <>
+                <span>/</span>
+                <Link to="/property-management-chicago" className="hover:text-gold-600 transition-colors">Chicago</Link>
+              </>
+            )}
             <span>/</span>
             <span className="text-ink">{neighborhood.name}</span>
           </nav>
