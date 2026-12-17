@@ -1,5 +1,6 @@
 import ReviewSection from '../components/ReviewSection';
-import { business } from '../data/business';
+import { business, ORG_ID, profiles, openingHoursSpecification, contactPoints } from '../data/business';
+import LeadFormSection from '../components/LeadFormSection';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { Phone, ArrowRight, ArrowUpRight, Plus } from 'lucide-react';
@@ -34,17 +35,17 @@ const disciplines = [
     href: '/services/maintenance-coordination',
   },
   {
-    n: '05', title: 'Capital & Reserve Planning',
+    n: '04', title: 'Capital & Reserve Planning',
     desc: 'Reserve studies translated into funding plans a board can actually adopt, and capital projects scoped by someone who can read the mechanical plant rather than only the bid.',
     href: '/services/financial-management',
   },
   {
-    n: '06', title: 'Violation & Rule Enforcement',
+    n: '05', title: 'Violation & Rule Enforcement',
     desc: 'Consistent, documented enforcement under your declaration — the process that holds up when a dispute reaches counsel.',
     href: '/services/violation-management',
   },
   {
-    n: '04', title: 'Board Support & Compliance',
+    n: '06', title: 'Board Support & Compliance',
     desc: 'Meeting facilitation, elections, director onboarding, and full alignment with the Illinois Condominium Property Act and Chicago ordinances.',
     href: '/services/board-support',
   },
@@ -54,7 +55,7 @@ const practice = [
   { t: 'Reserve studies', d: 'Read as a building rather than a spreadsheet \u2014 which components are genuinely near end of life, and which are padding.' },
   { t: 'Contractor bids', d: 'Scope reviewed against what the plant actually needs, before the board votes on a number.' },
   { t: 'Emergencies', d: 'A boiler down in January is diagnosed, not just dispatched.' },
-  { t: 'Engineering staff', d: 'Hired, evaluated and supported by someone who has held the same licence.' },
+  { t: 'Engineering staff', d: 'Hired, evaluated and supported by someone who has held the same license.' },
 ];
 
 const buildingStock = [
@@ -94,7 +95,7 @@ const compliance = [
   {
     title: 'Facade — Exterior Wall Program',
     detail:
-      'Buildings 80 feet and taller must run ongoing visual inspections and a critical examination on a four-to-twelve-year cycle depending on construction type, filed with the Department of Buildings. Every report classifies the building as safe, safe with a repair programme, or unsafe — and that classification drives the reserve conversation for years afterwards.',
+      'Buildings 80 feet and taller must run ongoing visual inspections and a critical examination on a four-to-twelve-year cycle depending on construction type, filed with the Department of Buildings. Every report classifies the building as safe, safe with a repair program, or unsafe — and that classification drives the reserve conversation for years afterwards.',
   },
   {
     title: 'Heat — 15 September to 1 June',
@@ -116,6 +117,59 @@ const compliance = [
     detail:
       'Chicago inspects porch construction closely, and wood porch systems age faster than boards budget for. Condition surveys belong in the reserve study, not in the year the inspector arrives.',
   },
+];
+
+const directAnswerBlocks = [
+  {
+    heading: 'Chicago condo & HOA management overview',
+    answer:
+      'Stellar Property Management is an Illinois-licensed community association management firm (Firm License #291000211) serving condominium, HOA, and townhome associations across 55+ Chicago neighborhoods and the suburbs since 2007. From our Chicago office at 5107 N Western Ave #1S, we manage 30+ associations and approximately 1,500 residences with 96% retention, exclusively for community associations, never rental apartments.',
+  },
+  {
+    heading: 'Condo & HOA management cost in Chicago',
+    answer:
+      'Stellar Property Management pricing is clear and predictable: Starting at $30 per unit per month, everything included, with no extra fees. Each Chicago association receives a customized flat monthly fee in a written proposal after a building walkthrough, never a percentage of the association budget. Contract terms are straightforward: No long-term contracts — cancel with 60 days notice.',
+  },
+  {
+    heading: 'Switching condo management companies in Chicago',
+    answer:
+      'Switching condo or HOA management companies in Chicago starts with reviewing your current contract’s notice clause and approving the change by board vote at an open meeting. Under the Illinois Condominium Property Act (765 ILCS 605/19), association records belong to the association. Stellar Property Management coordinates banking transfer, vendor onboarding, owner notices, and AppFolio portal setup.',
+  },
+  {
+    heading: 'Illinois licensing & principal credentials',
+    answer:
+      'Under the Illinois Community Association Manager Licensing and Disciplinary Act (225 ILCS 427/15), firms managing Illinois associations must hold an active license unless exempt. Stellar Property Management holds Illinois Firm License #291000211. Principal Mirsad Cerimovic holds Individual CAM License #261000524, CMCA and AMS designations, and a City of Chicago Stationary Engineer’s License, verifiable through IDFPR.',
+  },
+  {
+    heading: 'Full-service vs. financial-only management in Chicago',
+    answer:
+      'Chicago condo, HOA, and townhome boards can hire Stellar Property Management for full-service operations or financial-only management. Full-service covers monthly financial reporting, reserve planning, 24/7 emergency coordination, vendor bidding, and board compliance support. Both models include the AppFolio portal for boards and owners, segregated association accounts, and transparent flat-fee billing with no rental brokerage conflicts.',
+  },
+];
+
+const firmFacts: Array<{ label: string; value: string; link?: { href: string; text: string } }> = [
+  { label: 'Brand Name (Legal Name)', value: 'Stellar Property Management (Stellar Property Group Inc.; also known as Stellar Property Group)' },
+  { label: 'Founded', value: '2007' },
+  { label: 'Chicago Office', value: '5107 N Western Ave #1S, Chicago, IL 60625' },
+  { label: 'Phone & Emergency Line', value: '773-728-0652 (Office: Mon–Fri, 9 AM–5 PM Central; 24/7 building emergency response on the same number)' },
+  { label: 'Service Area', value: '55+ Chicago neighborhoods and the suburbs (Cook County and Lake County, Illinois)' },
+  { label: 'Property Focus', value: 'Condominium, HOA, and townhome associations exclusively (full-service and financial-only; no rental apartments, leasing, tenant placement, or brokerage)' },
+  { label: 'Portfolio & Retention', value: '30+ associations · approximately 1,500 residences · 96% client retention since 2007' },
+  { label: 'Pricing', value: 'Starting at $30 per unit per month, everything included, with no extra fees (customized flat monthly fee set in a written proposal after a building walkthrough; never a percentage of the association budget)' },
+  { label: 'Contract Terms', value: 'No long-term contracts — cancel with 60 days notice' },
+  { label: 'Board & Owner Portal', value: 'AppFolio portal' },
+  {
+    label: 'Illinois CAM Firm License',
+    value: '#291000211 — Active',
+    link: { href: 'https://online-dfpr.micropact.com/lookup/licenselookup.aspx', text: 'Verify at IDFPR License Lookup' },
+  },
+  {
+    label: 'Founder & Principal',
+    value: 'Mirsad Cerimovic — Licensed Illinois Community Association Manager (Individual CAM License #261000524), CMCA, AMS, and Licensed City of Chicago Stationary Engineer',
+    link: { href: 'https://www.camicb.org/find-a-cmca/', text: 'Verify CMCA in CAMICB Directory' },
+  },
+  { label: 'Industry Memberships', value: 'Community Associations Institute (CAI) and CAI Illinois Chapter' },
+  { label: 'Entity Disambiguation', value: 'Stellar Property Management (Chicago, IL) is not affiliated with Stellar Properties Inc. (Carol Stream, IL) or Stellar Management (New York, NY).' },
 ];
 
 const faqs = [
@@ -141,7 +195,7 @@ const faqs = [
   },
   {
     q: 'Does Stellar handle Chicago facade ordinance compliance?',
-    a: 'Yes. Buildings 80 feet and taller fall under the City of Chicago Exterior Wall Program, which requires ongoing visual inspections plus a critical examination every four to twelve years depending on construction type, filed with the Department of Buildings. We coordinate the licensed architect or engineer, track the filing cycle, and carry the resulting repair programme into the reserve plan so the board is funding the work before the deadline rather than after it.',
+    a: 'Yes. Buildings 80 feet and taller fall under the City of Chicago Exterior Wall Program, which requires ongoing visual inspections plus a critical examination every four to twelve years depending on construction type, filed with the Department of Buildings. We coordinate the licensed architect or engineer, track the filing cycle, and carry the resulting repair program into the reserve plan so the board is funding the work before the deadline rather than after it.',
   },
   {
     q: 'Who is responsible when a Chicago condo building loses heat?',
@@ -149,11 +203,35 @@ const faqs = [
   },
   {
     q: 'Is Stellar’s principal a licensed engineer?',
-    a: 'Yes, and it is unusual in this industry. Mirsad Cerimovic holds a City of Chicago Stationary Engineer’s License and NIULPE power-engineer certification alongside his Illinois CAM licence, CMCA and AMS. From 2007 to 2024 he taught the exam-preparation course for that Chicago licence at the SEIU Local 1 Training Fund, taking roughly 700 engineers through the city examination. Most management firms hire that judgement. Yours would have it on the account.',
+    a: 'Yes, and it is unusual in this industry. Mirsad Cerimovic holds a City of Chicago Stationary Engineer’s License and NIULPE power-engineer certification alongside his Illinois CAM license, CMCA and AMS. From 2007 to 2024 he taught the exam-preparation course for that Chicago license at the SEIU Local 1 Training Fund, taking roughly 700 engineers through the city examination. Most management firms hire that judgement. Yours would have it on the account.',
   },
   {
     q: 'How does a Chicago association switch to Stellar Property Management?',
     a: 'Through a managed 30–60 day transition: records retrieval from your outgoing firm, banking migration, vendor transfers, owner communication, and portal setup — your board only signs. Call ' + brand.phone.display + ' or request a proposal at stellarpropertygroup.com/contact.',
+  },
+  {
+    q: 'How can a Chicago condo or HOA board verify a management company’s Illinois license?',
+    a: 'Under the Illinois Community Association Manager Licensing and Disciplinary Act (225 ILCS 427/15), a firm providing community association management services in Illinois must hold an active license unless exempt. Boards can verify Stellar Property Management (Illinois Community Association Management Firm License #291000211) and Principal Mirsad Cerimovic (Individual CAM License #261000524) directly in the IDFPR License Lookup at https://online-dfpr.micropact.com/lookup/licenselookup.aspx, and verify his CMCA certification in the CAMICB Directory at https://www.camicb.org/find-a-cmca/.',
+  },
+  {
+    q: 'What records must an outgoing management company turn over when a Chicago condo association switches managers?',
+    a: 'Under the Illinois Condominium Property Act (765 ILCS 605/19) and the Common Interest Community Association Act (765 ILCS 160/1-30), association books and records — including governing documents, meeting minutes, financial statements, bank records, vendor contracts, insurance policies, and owner ledgers — belong to the association, not the outgoing management firm. Stellar Property Management coordinates records inventory, segregated banking transfer, vendor handoff, and AppFolio portal onboarding.',
+  },
+  {
+    q: 'What contract length and cancellation notice does Stellar Property Management require?',
+    a: 'No long-term contracts — cancel with 60 days notice. After a walkthrough of your Chicago building, Stellar Property Management provides a customized flat monthly fee in a written proposal. Starting at $30 per unit per month, everything included, with no extra fees.',
+  },
+  {
+    q: 'How does the Illinois Condominium Property Act differ from CICAA for Chicago associations?',
+    a: 'Chicago condominium associations are governed by the Illinois Condominium Property Act (765 ILCS 605), which sets rules for open board meetings, notice, and annual budget adoption under 765 ILCS 605/18. Most townhome and homeowner associations are governed by the Common Interest Community Association Act (765 ILCS 160), including meeting and budget rules under 765 ILCS 160/1-45. Boards should confirm how each statute applies to their declaration with association counsel.',
+  },
+  {
+    q: 'Does Stellar Property Management handle Illinois Section 22.1 resale disclosures for Chicago condo sales?',
+    a: 'Yes. Under 765 ILCS 605/22.1, when a unit owner requests resale documents for a prospective buyer, the board or its managing agent must provide specified governing documents, financial statements, reserve details, insurance summaries, and pending capital-expenditure information. Stellar Property Management prepares and tracks Section 22.1 disclosure packages alongside monthly financial reporting.',
+  },
+  {
+    q: 'Does Stellar Property Management offer financial-only management or manage rental apartments in Chicago?',
+    a: 'Stellar Property Management offers both full-service and financial-only management for condominium, HOA, and townhome associations across Chicago and the suburbs, with board and resident access through the AppFolio portal. We manage community associations exclusively and do not manage rental apartments, single-family rentals, leasing, tenant placement, or real estate brokerage.',
   },
 ];
 
@@ -161,20 +239,140 @@ const schema = {
   '@context': 'https://schema.org',
   '@graph': [
     {
+      '@type': ['ProfessionalService', 'LocalBusiness'],
+      '@id': ORG_ID,
+      name: business.name,
+      legalName: business.legalName,
+      alternateName: [business.alternateName, 'Stellar Management Chicago'],
+      disambiguatingDescription:
+        'Chicago community association (condo, HOA and townhome) management firm at 5107 N Western Ave #1S. Not affiliated with Stellar Properties Inc. of Carol Stream or Stellar Management of New York.',
+      description:
+        'Illinois-licensed community association management firm (Firm License #291000211) serving condominium, HOA, and townhome associations across 55+ Chicago neighborhoods and the suburbs since 2007. 30+ associations and approximately 1,500 residences under management, 96% client retention. Community association management exclusively.',
+      url: 'https://www.stellarpropertygroup.com/',
+      telephone: business.phoneE164,
+      email: business.email,
+      foundingDate: business.foundingYear,
+      priceRange: `From ${business.priceFrom}/unit/month`,
+      hasMap: profiles.google,
+      geo: {
+        '@type': 'GeoCoordinates',
+        latitude: 41.974506,
+        longitude: -87.6887278,
+      },
+      openingHoursSpecification,
+      contactPoint: contactPoints,
+      identifier: [
+        {
+          '@type': 'PropertyValue',
+          name: business.licenseName,
+          value: business.licenseNumber,
+          url: 'https://online-dfpr.micropact.com/lookup/licenselookup.aspx',
+        },
+      ],
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: business.address.street,
+        addressLocality: business.address.city,
+        addressRegion: business.address.region,
+        postalCode: business.address.postalCode,
+        addressCountry: business.address.country,
+      },
+      areaServed: [
+        { '@type': 'City', name: 'Chicago', containedInPlace: { '@type': 'State', name: 'Illinois' } },
+        { '@type': 'AdministrativeArea', name: 'Cook County, Illinois' },
+        { '@type': 'AdministrativeArea', name: 'Lake County, Illinois' },
+      ],
+      founder: { '@id': 'https://www.stellarpropertygroup.com/#mirsad-cerimovic' },
+      memberOf: [
+        { '@type': 'Organization', name: 'Community Associations Institute (CAI)' },
+        { '@type': 'Organization', name: 'Community Associations Institute — Illinois Chapter' },
+      ],
+      sameAs: [
+        profiles.linkedin,
+        profiles.youtube,
+        profiles.yelp,
+        profiles.google,
+        'https://comparehoamanagers.com/illinois/companies/stellar-property-group-inc/',
+      ],
+    },
+    {
+      '@type': 'Person',
+      '@id': 'https://www.stellarpropertygroup.com/#mirsad-cerimovic',
+      name: 'Mirsad Cerimovic',
+      jobTitle: 'Founder & Principal',
+      url: 'https://www.stellarpropertygroup.com/about/mirsad-cerimovic',
+      worksFor: { '@id': ORG_ID },
+      hasCredential: [
+        {
+          '@type': 'EducationalOccupationalCredential',
+          credentialCategory: 'license',
+          name: 'Licensed Illinois Community Association Manager (CAM)',
+          identifier: '261000524',
+          recognizedBy: {
+            '@type': 'GovernmentOrganization',
+            name: 'Illinois Department of Financial and Professional Regulation (IDFPR)',
+          },
+        },
+        {
+          '@type': 'EducationalOccupationalCredential',
+          credentialCategory: 'certification',
+          name: 'Certified Manager of Community Associations (CMCA)',
+          recognizedBy: {
+            '@type': 'Organization',
+            name: 'Community Association Managers International Certification Board (CAMICB)',
+          },
+        },
+        {
+          '@type': 'EducationalOccupationalCredential',
+          credentialCategory: 'designation',
+          name: 'Association Management Specialist (AMS)',
+          recognizedBy: {
+            '@type': 'Organization',
+            name: 'Community Associations Institute (CAI)',
+          },
+        },
+        {
+          '@type': 'EducationalOccupationalCredential',
+          credentialCategory: 'license',
+          name: 'City of Chicago Stationary Engineer’s License',
+          recognizedBy: {
+            '@type': 'GovernmentOrganization',
+            name: 'City of Chicago',
+          },
+        },
+      ],
+    },
+    {
       '@type': 'Service',
       '@id': 'https://www.stellarpropertygroup.com/property-management-chicago#service',
       name: 'Condo and HOA Management in Chicago',
       description:
-        'Condominium, HOA, and townhome association management across 55+ Chicago neighborhoods. Dedicated managers, flat-fee pricing, 24/7 emergency response. Since 2007.',
+        'Full-service and financial-only condominium, HOA, and townhome association management across 55+ Chicago neighborhoods and the suburbs. Illinois Firm License #291000211. Starting at $30 per unit per month, everything included, with no extra fees. No long-term contracts — cancel with 60 days notice.',
       url: 'https://www.stellarpropertygroup.com/property-management-chicago',
+      mainEntityOfPage: 'https://www.stellarpropertygroup.com/property-management-chicago',
       serviceType: 'Community Association Management',
       areaServed: { '@type': 'City', name: 'Chicago', containedInPlace: { '@type': 'State', name: 'Illinois' } },
-      provider: { '@id': 'https://www.stellarpropertygroup.com/#organization' },
+      provider: { '@id': ORG_ID },
+      offers: {
+        '@type': 'Offer',
+        url: 'https://www.stellarpropertygroup.com/pricing',
+        priceCurrency: 'USD',
+        description:
+          'Starting at $30 per unit per month, everything included, with no extra fees. Customized flat monthly fee set in a written proposal after a building walkthrough. No long-term contracts — cancel with 60 days notice.',
+        priceSpecification: {
+          '@type': 'UnitPriceSpecification',
+          price: String(business.priceFrom),
+          minPrice: String(business.priceFrom),
+          priceCurrency: 'USD',
+          unitText: 'per unit per month',
+        },
+      },
     },
     {
       '@type': 'BreadcrumbList',
+      '@id': 'https://www.stellarpropertygroup.com/property-management-chicago#breadcrumb',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.stellarpropertygroup.com' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.stellarpropertygroup.com/' },
         { '@type': 'ListItem', position: 2, name: 'Service Areas', item: 'https://www.stellarpropertygroup.com/service-areas' },
         { '@type': 'ListItem', position: 3, name: 'Chicago', item: 'https://www.stellarpropertygroup.com/property-management-chicago' },
       ],
@@ -241,8 +439,32 @@ export default function ChicagoPage() {
             </div>
           </div>
           <p data-quick-answer className="mt-10 max-w-3xl text-lg font-light leading-relaxed text-slate-600">
-            <strong className="font-semibold text-ink">Quick answer:</strong> Illinois-licensed firms provide condo and HOA management in Chicago, including work that follows the City’s exterior wall program for buildings 80 feet and taller and winter heat rules for centrally heated buildings. 225 ILCS 427/15 requires a current license to provide community association management services, unless exempt. Stellar Property Management serves condominium, HOA and townhome associations across Chicago and the suburbs. Starting at $30 per unit per month, everything included, with no extra fees.
+            <strong className="font-semibold text-ink">Quick answer:</strong> Illinois-licensed firms provide condo and HOA management in Chicago, including work that follows the City’s exterior wall program for buildings 80 feet and taller and winter heat rules for centrally heated buildings. 225 ILCS 427/15 requires a current license to provide community association management services, unless exempt. Stellar Property Management serves condominium, HOA and townhome associations across 55+ Chicago neighborhoods and the suburbs. Starting at $30 per unit per month, everything included, with no extra fees.
           </p>
+          <p className="mt-5 text-xs sm:text-sm tracking-wide text-slate-600">
+            IL Licensed CAM Firm #{business.licenseNumber} &middot; Individual CAM #261000524 &middot; Est. {business.foundingYear} &middot; CMCA &amp; AMS &middot; Lincoln Square Office ({business.addressLine}) &middot;{' '}
+            <a href={business.phoneHref} className="font-medium text-ink underline decoration-gold-500 underline-offset-2 hover:text-gold-600">
+              {business.phoneDisplay}
+            </a>
+          </p>
+          <div className="mt-8 flex flex-wrap items-center gap-5">
+            <a
+              href="#proposal-form"
+              data-proposal-cta="chicago-hero"
+              data-proposal-page="/property-management-chicago"
+              className="group inline-flex items-center gap-3 bg-ink text-paper hover:bg-navy-700 font-medium px-8 py-4 transition-colors duration-300 text-sm tracking-wide"
+            >
+              Get your written flat-fee proposal
+              <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
+            </a>
+            <a
+              href={business.phoneHref}
+              data-track-location="chicago-hero-phone"
+              className="inline-flex items-center gap-2 text-sm font-medium text-ink hover:text-gold-600 transition-colors"
+            >
+              <Phone className="w-4 h-4 text-gold-600" /> Call {business.phoneDisplay}
+            </a>
+          </div>
         </div>
 
         {/* Stat strip */}
@@ -260,6 +482,29 @@ export default function ChicagoPage() {
         </div>
       </section>
       <TrustBar />
+
+      {/* ── Direct Answers for Chicago Boards (AEO / GEO) ─────── */}
+      <section className="py-16 lg:py-20 bg-ivory-50 border-b border-slate-200" aria-labelledby="chicago-direct-answers">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+          <div className="max-w-3xl mb-10">
+            <p className="eyebrow text-gold-600 mb-4 flex items-center gap-4">
+              <span className="accent-rule" />
+              Key Answers for Chicago Boards
+            </p>
+            <h2 id="chicago-direct-answers" className="font-display font-light text-3xl lg:text-4xl text-ink leading-[1.1]">
+              Direct answers on cost, licensing, switching, and scope.
+            </h2>
+          </div>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {directAnswerBlocks.map(({ heading, answer }) => (
+              <article key={heading} className="bg-white border border-slate-200 p-6 lg:p-7">
+                <h3 className="font-display text-lg text-ink mb-3">{heading}</h3>
+                <p className="text-sm text-slate-600 font-light leading-relaxed">{answer}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* ── Chicago expertise ──────────────────────────────────── */}
       <section className="py-24 lg:py-32 bg-white">
@@ -287,13 +532,15 @@ export default function ChicagoPage() {
                 why boards from the Gold Coast to Rogers Park keep us at a 96%
                 retention rate.
               </p>
-              <Link
-                to="/contact"
+              <a
+                href="#proposal-form"
+                data-proposal-cta="chicago-mid"
+                data-proposal-page="/property-management-chicago"
                 className="group inline-flex items-center gap-3 bg-ink text-paper hover:bg-navy-700 font-medium px-9 py-4 transition-colors duration-300 text-sm tracking-wide"
               >
-                Request a Proposal
+                Get your written flat-fee proposal
                 <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
-              </Link>
+              </a>
             </div>
 
             <div className="lg:col-span-7">
@@ -343,9 +590,9 @@ export default function ChicagoPage() {
               <p className="text-paper/70 font-light leading-relaxed">
                 Stellar&rsquo;s principal holds a City of Chicago Stationary
                 Engineer&rsquo;s License and NIULPE power-engineer certification
-                alongside an Illinois CAM licence, CMCA and AMS. From 2007 to
+                alongside an Illinois CAM license, CMCA and AMS. From 2007 to
                 2024 he taught the exam-preparation course for that Chicago
-                licence at the SEIU Local 1 Training Fund &mdash; roughly 700
+                license at the SEIU Local 1 Training Fund &mdash; roughly 700
                 engineers through the city examination. Many of them now run the
                 plants in buildings like yours.
               </p>
@@ -371,6 +618,54 @@ export default function ChicagoPage() {
                 ))}
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Firm facts & credentials table */}
+      <section className="py-20 lg:py-24 bg-paper border-b border-slate-200" aria-labelledby="chicago-firm-facts">
+        <div className="max-w-5xl mx-auto px-5 sm:px-8 lg:px-10">
+          <p className="eyebrow text-gold-600 mb-4 flex items-center gap-4">
+            <span className="accent-rule" />
+            Verified Credentials &amp; Firm Facts
+          </p>
+          <h2 id="chicago-firm-facts" className="font-display font-light text-3xl lg:text-4xl text-ink leading-[1.1] mb-8">
+            Stellar Property Management: Chicago Firm Facts, Licensing &amp; Principal Credentials
+          </h2>
+          <div className="overflow-x-auto border border-slate-200 bg-white">
+            <table className="w-full border-collapse text-left text-sm">
+              <thead>
+                <tr className="border-b border-slate-200 bg-ivory-50 text-ink">
+                  <th scope="col" className="py-3.5 px-4 sm:px-6 font-medium w-1/3">Fact / Credential</th>
+                  <th scope="col" className="py-3.5 px-4 sm:px-6 font-medium">Verified Detail</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-200">
+                {firmFacts.map(({ label, value, link }) => (
+                  <tr key={label} className="align-top">
+                    <th scope="row" className="py-3.5 px-4 sm:px-6 font-medium text-ink">{label}</th>
+                    <td className="py-3.5 px-4 sm:px-6 font-light text-slate-700 leading-relaxed">
+                      {value}
+                      {link && (
+                        <>
+                          {' '}
+                          (
+                          <a
+                            href={link.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-gold-600 underline underline-offset-2 hover:text-gold-700"
+                          >
+                            {link.text}
+                          </a>
+                          )
+                        </>
+                      )}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
         </div>
       </section>
@@ -467,11 +762,14 @@ export default function ChicagoPage() {
           <div className="mb-14">
             <p className="eyebrow text-gold-600 mb-6 flex items-center gap-4">
               <span className="accent-rule" />
-              {chicagoNeighborhoods.length} Chicago Neighborhoods
+              55+ Chicago Neighborhoods
             </p>
             <h2 className="font-display font-light text-4xl lg:text-5xl text-ink leading-[1.08]">
               Your neighborhood, <em className="font-medium text-gold-600">covered.</em>
             </h2>
+            <p className="mt-4 max-w-2xl text-sm text-slate-600 font-light leading-relaxed">
+              We serve associations across 55+ Chicago neighborhoods. Explore our {chicagoNeighborhoods.length} featured neighborhood guides below.
+            </p>
           </div>
 
           <div className="columns-2 md:columns-3 lg:columns-4 gap-x-10 border-t border-slate-200 pt-10">
@@ -603,11 +901,28 @@ export default function ChicagoPage() {
                 City of Chicago House Share Prohibited Buildings List
               </a>
             </li>
+            <li>
+              <a href="https://online-dfpr.micropact.com/lookup/licenselookup.aspx" target="_blank" rel="noopener noreferrer" className="text-gold-600 underline underline-offset-2 hover:text-gold-700">
+                Illinois IDFPR License Lookup (Verify Firm License #291000211 &amp; CAM #261000524)
+              </a>
+            </li>
+            <li>
+              <a href="https://www.camicb.org/find-a-cmca/" target="_blank" rel="noopener noreferrer" className="text-gold-600 underline underline-offset-2 hover:text-gold-700">
+                CAMICB Find a CMCA Directory
+              </a>
+            </li>
           </ul>
         </div>
       </section>
 
       <ReviewSection placement="chicago-hub" />
+
+      <LeadFormSection
+        source="chicago-form"
+        eyebrow="Request a Proposal"
+        heading="Get your written flat-fee proposal"
+        tone="ivory"
+      />
 
       {/* ── CTA ────────────────────────────────────────────────── */}
       <section className="relative py-28 lg:py-36 bg-ink text-paper overflow-hidden">
@@ -634,13 +949,15 @@ export default function ChicagoPage() {
             free, no-obligation consultation and a proposal tailored to your building.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-5">
-            <Link
-              to="/contact"
+            <a
+              href="#proposal-form"
+              data-proposal-cta="chicago-bottom"
+              data-proposal-page="/property-management-chicago"
               className="group inline-flex items-center gap-3 bg-gold-400 hover:bg-gold-300 text-ink font-medium px-9 py-4 transition-colors duration-300 text-sm tracking-wide"
             >
-              Request a Proposal
+              Get your written flat-fee proposal
               <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
-            </Link>
+            </a>
             <a
               href={`tel:${brand.phone.e164}`}
               className="inline-flex items-center gap-3 border border-paper/25 text-paper hover:border-gold-400 hover:text-gold-300 font-medium px-9 py-4 transition-colors duration-300 text-sm tracking-wide"

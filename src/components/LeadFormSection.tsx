@@ -21,7 +21,7 @@ export default function LeadFormSection({ source, heading = 'Request a flat-fee 
   return (
     <section id="proposal-form" aria-labelledby="lead-form-heading" tabIndex={-1} className={`scroll-mt-32 scroll-mb-24 border-t border-slate-200 py-12 md:scroll-mb-0 lg:py-14 ${tone === 'white' ? 'bg-white' : 'bg-ivory-100'}`}>
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 grid gap-10 lg:grid-cols-12 lg:gap-14 items-start">
-        <div className="lg:col-span-4">
+        <div className="lg:col-span-4 min-w-0">
           {eyebrow && <p className="eyebrow text-gold-600 mb-4">{eyebrow}</p>}
           <h2 id="lead-form-heading" className="font-display font-light text-3xl lg:text-4xl text-ink leading-[1.1] mb-4 text-balance">
             {heading}
@@ -34,7 +34,7 @@ export default function LeadFormSection({ source, heading = 'Request a flat-fee 
             <Phone className="h-4 w-4" aria-hidden /> Or call {business.phoneDisplay}
           </a>
         </div>
-        <div className="lg:col-span-8 rounded-[var(--radius-lg)] bg-white p-6 sm:p-8 shadow-card min-h-[640px]">
+        <div className="lg:col-span-8 min-w-0 rounded-[var(--radius-lg)] bg-white p-6 sm:p-8 shadow-card min-h-[640px]">
           <ContactForm source={source} embedded />
         </div>
       </div>

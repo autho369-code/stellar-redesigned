@@ -43,7 +43,7 @@ export default function TownhomeManagement() {
   return (
     <>
       <SEOHead
-        title="Chicago Townhome Management From $30/Unit | Stellar"
+        title="Townhome Association Management | From $30/Unit | Stellar"
         description="Chicago townhome association management from $30 per unit, with shared-exterior planning, transparent financials, and no separate capital-project oversight fee."
         canonical="https://www.stellarpropertygroup.com/services/townhome-management"
       />
@@ -86,6 +86,9 @@ export default function TownhomeManagement() {
             </Link>
             <Link to="/pricing" className="inline-flex items-center gap-2 text-sm text-gold-600 hover:text-gold-500 transition-colors">
               See pricing from $30 per unit <ArrowRight className="w-4 h-4" />
+            </Link>
+            <Link to="/property-management-chicago" className="inline-flex items-center gap-2 text-sm text-gold-600 hover:text-gold-500 transition-colors">
+              Chicago condo &amp; HOA management <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
           <HeroOffer />

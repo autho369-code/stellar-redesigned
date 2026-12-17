@@ -72,16 +72,33 @@ export default function AreaPageUpgraded({ neighborhood, content, guides, guideT
         description: content.metaDescription,
         url,
         serviceType: 'Community Association Management',
-        areaServed: { '@type': 'Place', name: placeName },
+        areaServed: isSuburb
+          ? { '@type': 'Place', name: placeName }
+          : {
+              '@type': 'Place',
+              name: placeName,
+              containedInPlace: {
+                '@type': 'City',
+                name: 'Chicago',
+                containedInPlace: { '@type': 'State', name: 'Illinois' },
+              },
+            },
         provider: { '@id': `${SITE}/#organization` },
       },
       {
         '@type': 'BreadcrumbList',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: SITE },
-          { '@type': 'ListItem', position: 2, name: 'Service Areas', item: `${SITE}/service-areas` },
-          { '@type': 'ListItem', position: 3, name, item: url },
-        ],
+        itemListElement: isSuburb
+          ? [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+              { '@type': 'ListItem', position: 2, name: 'Service Areas', item: `${SITE}/service-areas` },
+              { '@type': 'ListItem', position: 3, name, item: url },
+            ]
+          : [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+              { '@type': 'ListItem', position: 2, name: 'Service Areas', item: `${SITE}/service-areas` },
+              { '@type': 'ListItem', position: 3, name: 'Chicago', item: `${SITE}/property-management-chicago` },
+              { '@type': 'ListItem', position: 4, name, item: url },
+            ],
       },
       // Mirrors the visible FAQ text word for word.
       ...(content.faqs.length
@@ -114,10 +131,16 @@ export default function AreaPageUpgraded({ neighborhood, content, guides, guideT
             aria-hidden
           />
           <div className={`relative ${innerClass} pb-16 pt-36 lg:pb-20 lg:pt-44`}>
-            <nav aria-label="Breadcrumb" className="mb-10 flex items-center gap-2 text-xs tracking-wide text-slate-500">
+            <nav aria-label="Breadcrumb" className="mb-10 flex flex-wrap items-center gap-2 text-xs tracking-wide text-slate-500">
               <Link to="/" className="transition-colors hover:text-gold-600">Home</Link>
               <span>/</span>
               <Link to="/service-areas" className="transition-colors hover:text-gold-600">Service Areas</Link>
+              {!isSuburb && (
+                <>
+                  <span>/</span>
+                  <Link to="/property-management-chicago" className="transition-colors hover:text-gold-600">Chicago</Link>
+                </>
+              )}
               <span>/</span>
               <span className="text-ink">{name}</span>
             </nav>

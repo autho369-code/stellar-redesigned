@@ -96,11 +96,11 @@ export default function HOAManagement() {
   return (
     <>
       <SEOHead
-        title="Chicago HOA Management Company | From $30/Unit | Stellar"
+        title="HOA Association Management Services | From $30/Unit | Stellar"
         description="Chicago HOA and townhome management with monthly board-ready financials and common-area operations. Flat fee from $30 per unit, everything included."
         canonical="https://www.stellarpropertygroup.com/services/hoa-management"
       />
-      <ServiceSchema name="Chicago HOA Management" description="Homeowners association management with governance, financial reporting, maintenance coordination, owner communication, and 24/7 response." canonical="https://www.stellarpropertygroup.com/services/hoa-management" serviceType="Homeowners Association Management" />
+      <ServiceSchema name="HOA Association Management" description="Homeowners association management with governance, financial reporting, maintenance coordination, owner communication, and 24/7 response." canonical="https://www.stellarpropertygroup.com/services/hoa-management" serviceType="Homeowners Association Management" />
 
       {/* ── Hero ───────────────────────────────────────────────── */}
       <section className="relative bg-paper overflow-hidden">
@@ -355,7 +355,7 @@ export default function HOAManagement() {
               Pricing from $30 per unit <ArrowRight className="w-4 h-4" />
             </Link>
             <Link to="/property-management-chicago" className="inline-flex items-center gap-2 text-sm text-gold-600 hover:text-gold-500 transition-colors">
-              Chicago service areas <ArrowRight className="w-4 h-4" />
+              Chicago condo &amp; HOA management <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
         </div>
