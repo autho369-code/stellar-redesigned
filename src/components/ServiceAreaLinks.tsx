@@ -71,7 +71,6 @@ const VARIANTS: Record<
     intro: 'Condominium boards in these communities can see how we manage associations on their blocks and on the North Shore.',
     links: [
       { to: '/property-management-streeterville', label: 'Streeterville condo management' },
-      { to: '/property-management-kenwood', label: 'Kenwood condo association management' },
       { to: '/property-management-old-town', label: 'Old Town condo management' },
       { to: '/property-management-edgewater', label: 'Edgewater condo management' },
       { to: '/property-management-uptown', label: 'Uptown condo association management' },
