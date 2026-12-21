@@ -63,6 +63,7 @@ const AiInfo = page(() => import('./pages/AiInfo'));
 const CompareProposals = page(() => import('./pages/CompareProposals'));
 const BoardToolkit = page(() => import('./pages/BoardToolkit'));
 const ChooseManagementCompany = page(() => import('./pages/ChooseManagementCompany'));
+const SwitchManagementCompanyIllinois = page(() => import('./pages/SwitchManagementCompanyIllinois'));
 const FactSheet = page(() => import('./pages/FactSheet'));
 const SiteMap = page(() => import('./pages/SiteMap'));
 const AuthorMirsadCerimovic = page(() => import('./pages/AuthorMirsadCerimovic'));
@@ -120,6 +121,7 @@ const PRELOAD_ROUTES: [string, Preloadable][] = [
   ['/tools/compare-management-proposals', CompareProposals],
   ['/board-toolkit', BoardToolkit],
   ['/how-to-choose-condo-management-company-chicago', ChooseManagementCompany],
+  ['/how-to-switch-condo-management-companies-illinois', SwitchManagementCompanyIllinois],
   ['/fact-sheet', FactSheet],
   ['/site-map', SiteMap],
   ['/privacy-policy', PrivacyPolicy],
@@ -213,6 +215,7 @@ export default function App() {
           <Route path="/tools/compare-management-proposals" element={<CompareProposals />} />
           <Route path="/board-toolkit" element={<BoardToolkit />} />
           <Route path="/how-to-choose-condo-management-company-chicago" element={<ChooseManagementCompany />} />
+          <Route path="/how-to-switch-condo-management-companies-illinois" element={<SwitchManagementCompanyIllinois />} />
           <Route path="/fact-sheet" element={<FactSheet />} />
           <Route path="/site-map" element={<SiteMap />} />
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />

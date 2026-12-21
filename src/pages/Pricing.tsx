@@ -252,6 +252,9 @@ export default function Pricing() {
             {[
               ['/tools/compare-management-proposals', 'Management proposal scorecard'],
               ['/how-to-choose-condo-management-company-chicago', 'How to choose a condo management company in Chicago'],
+              ['/how-to-switch-condo-management-companies-illinois', 'How to switch condo management companies in Illinois'],
+              ['/services/condominium-management', 'Condominium association management (765 ILCS 605)'],
+              ['/services/hoa-management', 'HOA & common interest community management (765 ILCS 160)'],
               ['/board-toolkit', 'Board toolkit: RFP outline, interview questions, transition checklist'],
               ['/blog/score-condo-hoa-management-proposals', 'How to compare Chicago condo and HOA management companies'],
               ['/blog/community-association-management-agreement-review', 'What to review in a management agreement'],

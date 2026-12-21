@@ -50,6 +50,7 @@ import AiInfo from './pages/AiInfo';
 import CompareProposals from './pages/CompareProposals';
 import BoardToolkit from './pages/BoardToolkit';
 import ChooseManagementCompany from './pages/ChooseManagementCompany';
+import SwitchManagementCompanyIllinois from './pages/SwitchManagementCompanyIllinois';
 import FactSheet from './pages/FactSheet';
 import SiteMap from './pages/SiteMap';
 import PrivacyPolicy from './pages/PrivacyPolicy';
@@ -105,6 +106,7 @@ export function render(url: string): { appHtml: string; helmet: HelmetServerStat
             <Route path="/tools/compare-management-proposals" element={<CompareProposals />} />
             <Route path="/board-toolkit" element={<BoardToolkit />} />
             <Route path="/how-to-choose-condo-management-company-chicago" element={<ChooseManagementCompany />} />
+            <Route path="/how-to-switch-condo-management-companies-illinois" element={<SwitchManagementCompanyIllinois />} />
             <Route path="/fact-sheet" element={<FactSheet />} />
             <Route path="/site-map" element={<SiteMap />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />

@@ -54,6 +54,7 @@ export const staticRoutes = [
   '/tools/compare-management-proposals',
   '/board-toolkit',
   '/how-to-choose-condo-management-company-chicago',
+  '/how-to-switch-condo-management-companies-illinois',
   '/privacy-policy',
   '/terms-of-service',
 ];
