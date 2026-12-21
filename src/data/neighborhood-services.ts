@@ -120,5 +120,7 @@ export function getServiceNeighborhoods(serviceSlug: string, count = 8): Neighbo
   const sorted = [...eligible].sort((a, b) => rank(a) - rank(b));
   const northShore = sorted.filter((n) => n.region === 'north-shore').slice(0, 2);
   const chicago = sorted.filter((n) => !n.region || n.region === 'chicago').slice(0, count - northShore.length);
-  return [...chicago, ...northShore];
+  const selected = [...chicago, ...northShore];
+  // Owner instruction 2026-12-21: remove the Kenwood (South Side) link from the HOA management page only.
+  return serviceSlug === 'hoa-management' ? selected.filter((n) => n.slug !== 'kenwood') : selected;
 }
