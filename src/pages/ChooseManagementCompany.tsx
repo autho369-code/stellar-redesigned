@@ -219,7 +219,9 @@ export default function ChooseManagementCompany() {
             <p className="mt-5 text-sm font-light text-slate-500">
               General educational information for association boards, not legal advice. Have association counsel review any
               management agreement before the board votes.{' '}
-              <Link to="/blog/switch-condo-management-companies-chicago" className={linkClass}>Switching firms, step by step</Link>
+              <Link to="/how-to-switch-condo-management-companies-illinois" className={linkClass}>How to switch condo management companies in Illinois</Link>,{' '}
+              <Link to="/services/condominium-management" className={linkClass}>Condominium management</Link>, or{' '}
+              <Link to="/services/hoa-management" className={linkClass}>HOA management</Link>
               <ArrowRight className="ml-1 inline h-3.5 w-3.5" aria-hidden />
             </p>
           </section>

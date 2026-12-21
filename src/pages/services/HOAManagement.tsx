@@ -97,7 +97,7 @@ export default function HOAManagement() {
     <>
       <SEOHead
         title="HOA Association Management Services | From $30/Unit | Stellar"
-        description="Chicago HOA and townhome management with monthly board-ready financials and common-area operations. Flat fee from $30 per unit, everything included."
+        description="Illinois HOA management (765 ILCS 160) across 55+ Chicago neighborhoods and the North Shore. Board governance, assessments, reserves, and flat fee from $30/unit."
         canonical="https://www.stellarpropertygroup.com/services/hoa-management"
       />
       <ServiceSchema name="HOA Association Management" description="Homeowners association management with governance, financial reporting, maintenance coordination, owner communication, and 24/7 response." canonical="https://www.stellarpropertygroup.com/services/hoa-management" serviceType="Homeowners Association Management" />
@@ -120,7 +120,7 @@ export default function HOAManagement() {
                 The Practice · 02 · Property Management
               </p>
               <h1 className="font-display font-light text-4xl sm:text-5xl lg:text-6xl text-ink leading-[1.04] text-balance">
-                HOA Management Services in <em className="font-medium text-gold-600">Chicago</em>
+                HOA &amp; Common Interest Community <em className="font-medium text-gold-600">Management</em>
               </h1>
             </div>
             <div className="lg:col-span-4 lg:col-start-9">
@@ -145,6 +145,24 @@ export default function HOAManagement() {
             </Link>
           </div>
           <HeroOffer />
+          <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs text-slate-600">
+            <div className="border border-slate-200 bg-white px-4 py-3">
+              <span className="block font-medium text-ink">Illinois Licensed</span>
+              CAM Firm #291000211 · Individual CAM #261000524
+            </div>
+            <div className="border border-slate-200 bg-white px-4 py-3">
+              <span className="block font-medium text-ink">Portfolio &amp; Retention</span>
+              30+ associations · ~1,500 doors · 96% retention
+            </div>
+            <div className="border border-slate-200 bg-white px-4 py-3">
+              <span className="block font-medium text-ink">AppFolio &amp; Flexible Terms</span>
+              No long-term contracts — cancel with 60 days notice
+            </div>
+            <div className="border border-slate-200 bg-white px-4 py-3">
+              <span className="block font-medium text-ink">Chicago Office</span>
+              5107 N Western Ave #1S, Chicago, IL 60625 · 773-728-0652
+            </div>
+          </div>
         </div>
       </section>
       <TrustBar />
@@ -249,25 +267,68 @@ export default function HOAManagement() {
         </div>
       </section>
 
-      {/* ── In depth ───────────────────────────────────────────── */}
+      {/* ── In depth: Illinois CICAA (765 ILCS 160) Operations ──── */}
       <section className="py-24 lg:py-32 bg-white">
-        <div className="max-w-3xl mx-auto px-5 sm:px-8 lg:px-10">
+        <div className="max-w-4xl mx-auto px-5 sm:px-8 lg:px-10">
           <p className="eyebrow text-gold-600 mb-6 flex items-center gap-4">
             <span className="accent-rule" />
-            In Depth
+            Illinois CICAA Operations · 765 ILCS 160
           </p>
-          <h2 className="font-display font-light text-3xl lg:text-4xl text-ink leading-[1.1] mb-8">
-            More Than Management: Building <em className="font-medium text-gold-600">Community</em>
+          <h2 className="font-display font-light text-3xl lg:text-4xl text-ink leading-[1.1] mb-6">
+            Structured Governance for Illinois <em className="font-medium text-gold-600">HOAs</em>
           </h2>
-          <p className="text-lg text-slate-600 font-light leading-relaxed mb-6">
-            The best homeowners associations are the ones where residents feel a genuine sense of belonging. Our community engagement programs go beyond maintaining common areas and collecting dues. We help your board create traditions, foster connections, and build the kind of neighborhood where people want to put down roots.
+          <p className="text-lg text-slate-600 font-light leading-relaxed mb-8">
+            Illinois homeowners associations and townhome communities governed under the Common Interest Community Association Act (765 ILCS 160) carry strict duties for open board meetings, assessment collection, reserve planning, and member records. Stellar delivers those operations across 55+ Chicago neighborhoods and the North Shore on one flat monthly fee starting at $30 per unit per month, everything included, with no extra fees.
           </p>
-          <p className="text-lg text-slate-600 font-light leading-relaxed mb-6">
-            From seasonal block parties and holiday lighting ceremonies to community garden programs and neighborhood watch coordination, we bring the organizational expertise and vendor relationships to make community events happen smoothly. Our online community portal gives homeowners a centralized place to stay informed, submit requests, and connect with their neighbors.
-          </p>
-          <p className="text-lg text-slate-600 font-light leading-relaxed">
-            We also conduct annual community satisfaction surveys to identify priorities and measure how well the association is meeting homeowner expectations. This data-driven approach ensures your board makes decisions that reflect the community values and helps us continuously improve the services we provide.
-          </p>
+          <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table: Illinois HOA management scope under 765 ILCS 160">
+            <table className="w-full min-w-[560px] border-collapse text-left text-sm">
+              <thead>
+                <tr className="border-b-2 border-slate-300 text-ink">
+                  <th className="py-3 pr-4 font-medium w-48">HOA Function</th>
+                  <th className="py-3 pr-4 font-medium w-44">Illinois Reference</th>
+                  <th className="py-3 font-medium">What Stellar delivers every month</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b border-slate-200 align-top">
+                  <th scope="row" className="py-4 pr-4 font-medium text-ink">Board governance &amp; open meetings</th>
+                  <td className="py-4 pr-4 text-slate-700">765 ILCS 160/1-40</td>
+                  <td className="py-4 font-light leading-relaxed text-slate-600">Meeting notices, pre-meeting board packets, owner-comment structure, and clear minutes for every board and annual meeting.</td>
+                </tr>
+                <tr className="border-b border-slate-200 align-top">
+                  <th scope="row" className="py-4 pr-4 font-medium text-ink">Dues, assessments &amp; custodial accounts</th>
+                  <td className="py-4 pr-4 text-slate-700">225 ILCS 427/55 · 68 Ill. Adm. Code 1445.130</td>
+                  <td className="py-4 font-light leading-relaxed text-slate-600">Segregated association bank accounts in the HOA’s own name, monthly reconciliations, paid-invoice backups, and delinquency tracking.</td>
+                </tr>
+                <tr className="border-b border-slate-200 align-top">
+                  <th scope="row" className="py-4 pr-4 font-medium text-ink">CC&amp;R enforcement &amp; architectural review</th>
+                  <td className="py-4 pr-4 text-slate-700">Declaration &amp; Bylaws</td>
+                  <td className="py-4 font-light leading-relaxed text-slate-600">Documented violation logs, due-process hearing notices, and architectural modification tracking so boards enforce rules evenly.</td>
+                </tr>
+                <tr className="border-b border-slate-200 align-top">
+                  <th scope="row" className="py-4 pr-4 font-medium text-ink">Vendor oversight &amp; reserve planning</th>
+                  <td className="py-4 pr-4 text-slate-700">765 ILCS 160/1-45</td>
+                  <td className="py-4 font-light leading-relaxed text-slate-600">Competitive bids for landscaping, snow removal, roofs, and private roads, plus multi-year reserve calendars with no capital-project markup.</td>
+                </tr>
+                <tr className="border-b border-slate-200 align-top">
+                  <th scope="row" className="py-4 pr-4 font-medium text-ink">AppFolio owner &amp; board portal</th>
+                  <td className="py-4 pr-4 text-slate-700">765 ILCS 160/1-30</td>
+                  <td className="py-4 font-light leading-relaxed text-slate-600">Online assessment payments, real-time work orders, governing documents, and board financial visibility 24/7.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div className="mt-8 flex flex-wrap gap-x-8 gap-y-3 text-sm">
+            <Link to="/how-to-switch-condo-management-companies-illinois" className="inline-flex items-center gap-2 text-gold-600 hover:text-gold-500 transition-colors">
+              Illinois 60–90 day management switch guide <ArrowRight className="w-4 h-4" />
+            </Link>
+            <Link to="/services/condominium-management" className="inline-flex items-center gap-2 text-gold-600 hover:text-gold-500 transition-colors">
+              Condominium management (765 ILCS 605) <ArrowRight className="w-4 h-4" />
+            </Link>
+            <Link to="/property-management-chicago" className="inline-flex items-center gap-2 text-gold-600 hover:text-gold-500 transition-colors">
+              Chicago association management overview <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
         </div>
       </section>
 

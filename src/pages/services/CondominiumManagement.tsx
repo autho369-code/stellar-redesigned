@@ -76,7 +76,7 @@ export default function CondominiumManagement() {
     <>
       <SEOHead
         title="Condominium Association Management | From $30/Unit | Stellar"
-        description="Chicago condo management with a dedicated manager and monthly board-ready financials. Flat fee from $30 per unit per month, everything included."
+        description="Illinois condo association management (765 ILCS 605) across 55+ Chicago neighborhoods and the North Shore. Section 22.1 disclosures, monthly financials, from $30/unit."
         canonical="https://www.stellarpropertygroup.com/services/condominium-management"
       />
       <ServiceSchema name="Condominium Association Management" description="Full-service condominium association management with financial reporting, maintenance coordination, governance support, and 24/7 response." canonical="https://www.stellarpropertygroup.com/services/condominium-management" serviceType="Condominium Association Management" />
@@ -99,7 +99,7 @@ export default function CondominiumManagement() {
                 The Practice · 01 · Property Management
               </p>
               <h1 className="font-display font-light text-4xl sm:text-5xl lg:text-6xl text-ink leading-[1.04] text-balance">
-                Condo Management Services in <em className="font-medium text-gold-600">Chicago</em>
+                Illinois Condominium Association <em className="font-medium text-gold-600">Management</em>
               </h1>
             </div>
             <div className="lg:col-span-4 lg:col-start-9">
@@ -124,6 +124,24 @@ export default function CondominiumManagement() {
             </Link>
           </div>
           <HeroOffer />
+          <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs text-slate-600">
+            <div className="border border-slate-200 bg-white px-4 py-3">
+              <span className="block font-medium text-ink">Illinois Licensed</span>
+              CAM Firm #291000211 · Individual CAM #261000524
+            </div>
+            <div className="border border-slate-200 bg-white px-4 py-3">
+              <span className="block font-medium text-ink">Portfolio &amp; Retention</span>
+              30+ associations · ~1,500 doors · 96% retention
+            </div>
+            <div className="border border-slate-200 bg-white px-4 py-3">
+              <span className="block font-medium text-ink">AppFolio &amp; Flexible Terms</span>
+              No long-term contracts — cancel with 60 days notice
+            </div>
+            <div className="border border-slate-200 bg-white px-4 py-3">
+              <span className="block font-medium text-ink">Chicago Office</span>
+              5107 N Western Ave #1S, Chicago, IL 60625 · 773-728-0652
+            </div>
+          </div>
         </div>
       </section>
       <TrustBar />
@@ -258,9 +276,53 @@ export default function CondominiumManagement() {
           <p className="text-lg text-slate-600 font-light leading-relaxed mb-6">
             Our management team stays current with every legislative change and court ruling that affects Illinois condominiums. We ensure your association governing documents, meeting procedures, financial practices, and enforcement policies align with current law. From proper notice requirements to assessment lien procedures, we handle the legal complexities so your board can focus on community-building.
           </p>
-          <p className="text-lg text-slate-600 font-light leading-relaxed">
-            We also work closely with experienced condominium attorneys to address complex legal questions, review proposed bylaw amendments, and navigate disputes. Our proactive approach to compliance has helped our client communities avoid costly litigation and regulatory penalties year after year.
+          <p className="text-lg text-slate-600 font-light leading-relaxed mb-8">
+            We also coordinate with your association’s legal counsel on bylaw amendments, collections, and contract reviews across 55+ Chicago neighborhoods and the North Shore. Every condominium board receives a documented statutory workflow backed by our AppFolio portal:
           </p>
+          <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table: Illinois Condominium Property Act operational scope">
+            <table className="w-full min-w-[540px] border-collapse text-left text-sm">
+              <thead>
+                <tr className="border-b-2 border-slate-300 text-ink">
+                  <th className="py-3 pr-4 font-medium w-44">Condo Requirement</th>
+                  <th className="py-3 pr-4 font-medium w-40">Illinois Reference</th>
+                  <th className="py-3 font-medium">How Stellar executes it</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b border-slate-200 align-top">
+                  <th scope="row" className="py-4 pr-4 font-medium text-ink">Open board meetings &amp; notices</th>
+                  <td className="py-4 pr-4 text-slate-700">765 ILCS 605/18</td>
+                  <td className="py-4 font-light leading-relaxed text-slate-600">48-hour minimum owner notices, structured agendas, board packets in advance, and clear meeting minutes.</td>
+                </tr>
+                <tr className="border-b border-slate-200 align-top">
+                  <th scope="row" className="py-4 pr-4 font-medium text-ink">Records &amp; custodial accounts</th>
+                  <td className="py-4 pr-4 text-slate-700">765 ILCS 605/19 · 225 ILCS 427/55</td>
+                  <td className="py-4 font-light leading-relaxed text-slate-600">Segregated association bank accounts, monthly reconciliations under 68 Ill. Adm. Code 1445.130, and organized digital archives in AppFolio.</td>
+                </tr>
+                <tr className="border-b border-slate-200 align-top">
+                  <th scope="row" className="py-4 pr-4 font-medium text-ink">Resale disclosures &amp; closings</th>
+                  <td className="py-4 pr-4 text-slate-700">765 ILCS 605/22.1</td>
+                  <td className="py-4 font-light leading-relaxed text-slate-600">Timely Section 22.1 disclosure packets, paid-assessment letters, and lender questionnaires so unit sales close on time.</td>
+                </tr>
+                <tr className="border-b border-slate-200 align-top">
+                  <th scope="row" className="py-4 pr-4 font-medium text-ink">Reserves &amp; building maintenance</th>
+                  <td className="py-4 pr-4 text-slate-700">765 ILCS 605/9(c)</td>
+                  <td className="py-4 font-light leading-relaxed text-slate-600">Reserve-study coordination, multi-year roof/masonry/mechanical calendars, competitive vendor bids, and 24/7 local emergency response.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div className="mt-8 flex flex-wrap gap-x-8 gap-y-3 text-sm">
+            <Link to="/how-to-switch-condo-management-companies-illinois" className="inline-flex items-center gap-2 text-gold-600 hover:text-gold-500 transition-colors">
+              How to switch condo management companies in Illinois <ArrowRight className="w-4 h-4" />
+            </Link>
+            <Link to="/services/hoa-management" className="inline-flex items-center gap-2 text-gold-600 hover:text-gold-500 transition-colors">
+              HOA &amp; common interest management (765 ILCS 160) <ArrowRight className="w-4 h-4" />
+            </Link>
+            <Link to="/property-management-chicago" className="inline-flex items-center gap-2 text-gold-600 hover:text-gold-500 transition-colors">
+              Chicago condo &amp; HOA management overview <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
         </div>
       </section>
 

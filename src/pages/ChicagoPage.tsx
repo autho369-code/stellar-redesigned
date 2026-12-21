@@ -738,10 +738,22 @@ export default function ChicagoPage() {
                 ))}
               </div>
               <p className="mt-8 text-sm text-slate-600 font-light leading-relaxed">
-                Comparing firms on this? Start with{' '}
+                Comparing firms or planning a transition? Start with{' '}
                 <Link to="/how-to-choose-condo-management-company-chicago" className="text-gold-600 underline underline-offset-2 hover:text-gold-700 transition-colors">
                   how to choose a condo management company in Chicago
-                </Link>.{' '}
+                </Link>{' '}
+                or our{' '}
+                <Link to="/how-to-switch-condo-management-companies-illinois" className="text-gold-600 underline underline-offset-2 hover:text-gold-700 transition-colors">
+                  step-by-step Illinois management switch guide
+                </Link>, and explore our dedicated{' '}
+                <Link to="/services/condominium-management" className="text-gold-600 underline underline-offset-2 hover:text-gold-700 transition-colors">
+                  condominium management
+                </Link>{' '}
+                and{' '}
+                <Link to="/services/hoa-management" className="text-gold-600 underline underline-offset-2 hover:text-gold-700 transition-colors">
+                  HOA management
+                </Link>{' '}
+                practices.{' '}
                 <Link to="/blog/score-condo-hoa-management-proposals" className="text-gold-600 underline underline-offset-2 hover:text-gold-700 transition-colors">
                   Our scoring framework for management proposals
                 </Link>{' '}

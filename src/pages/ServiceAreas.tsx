@@ -177,6 +177,34 @@ export default function ServiceAreas() {
         </div>
       </section>
 
+      {/* ── Core management practices & board guides ───────────── */}
+      <section className="py-14 bg-white border-t border-slate-200">
+        <div className="max-w-5xl mx-auto px-5 sm:px-8 lg:px-10">
+          <p className="eyebrow text-gold-600 mb-4 flex items-center gap-4">
+            <span className="accent-rule" />
+            Management Practices &amp; Board Guides
+          </p>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+            <Link to="/services/condominium-management" className="border border-slate-200 bg-paper px-5 py-4 hover:border-gold-500 transition-colors flex items-center justify-between gap-2">
+              <span className="font-medium text-ink">Condominium Management</span>
+              <ArrowRight className="w-4 h-4 text-gold-600 shrink-0" aria-hidden />
+            </Link>
+            <Link to="/services/hoa-management" className="border border-slate-200 bg-paper px-5 py-4 hover:border-gold-500 transition-colors flex items-center justify-between gap-2">
+              <span className="font-medium text-ink">HOA Management</span>
+              <ArrowRight className="w-4 h-4 text-gold-600 shrink-0" aria-hidden />
+            </Link>
+            <Link to="/services/townhome-management" className="border border-slate-200 bg-paper px-5 py-4 hover:border-gold-500 transition-colors flex items-center justify-between gap-2">
+              <span className="font-medium text-ink">Townhome Management</span>
+              <ArrowRight className="w-4 h-4 text-gold-600 shrink-0" aria-hidden />
+            </Link>
+            <Link to="/how-to-switch-condo-management-companies-illinois" className="border border-slate-200 bg-paper px-5 py-4 hover:border-gold-500 transition-colors flex items-center justify-between gap-2">
+              <span className="font-medium text-ink">Illinois Switch Guide</span>
+              <ArrowRight className="w-4 h-4 text-gold-600 shrink-0" aria-hidden />
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* ── Quick answers ──────────────────────────────────────── */}
       <section className="py-16 lg:py-20 bg-paper border-t border-slate-200">
         <div className="max-w-4xl mx-auto px-5 sm:px-8 lg:px-10">

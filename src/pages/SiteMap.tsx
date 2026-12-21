@@ -29,6 +29,7 @@ const companyPages = [
 
 const boardTools = [
   { name: 'How to choose a condo management company in Chicago', href: '/how-to-choose-condo-management-company-chicago' },
+  { name: 'How to switch condo management companies in Illinois', href: '/how-to-switch-condo-management-companies-illinois' },
   { name: 'Management proposal scorecard', href: '/tools/compare-management-proposals' },
   { name: 'Board toolkit', href: '/board-toolkit' },
   { name: 'Owner and resident resources', href: '/resources' },

@@ -34,6 +34,14 @@ export const condominiumManagementFaqs: ServiceFAQItem[] = [
     answer: 'Yes. Our high-rise practice covers door staff and engineer supervision, building-system maintenance programs, elevator and life-safety compliance, and the capital planning cadence that towers on the lakefront require. High-rise communities receive the same dedicated-manager model with staffing oversight added to the scope.',
   },
   {
+    question: 'How does Stellar handle Section 22.1 disclosures and 765 ILCS 605/19 records?',
+    answer: 'Stellar prepares Section 22.1 resale disclosure packets and paid-assessment letters promptly so unit closings stay on schedule, and maintains organized digital archives of minutes, contracts, budgets, and monthly financials under 765 ILCS 605/19 inside our AppFolio portal. All association funds stay in segregated custodial bank accounts in the association’s own name under 225 ILCS 427/55.',
+  },
+  {
+    question: 'What contract terms does Stellar use for condominium associations?',
+    answer: 'No long-term contracts — cancel with 60 days notice. Pricing starts at $30 per unit per month, everything included, with no extra fees, and every community works with a dedicated manager licensed in Illinois (Firm License #291000211, Individual CAM #261000524).',
+  },
+  {
     question: 'How should a board compare condo management companies in Chicago?',
     answer: 'Check for an active Illinois Community Association Management Firm license, a credentialed manager (CMCA, AMS or PCAM), a flat fee in writing instead of a percentage of the budget, a local office and a 24/7 emergency line, and a written 30–60 day transition plan. Stellar Property Management is Illinois-licensed (firm license 291000211), is led by a CMCA- and AMS-credentialed principal, prices a flat fee starting at $30 per unit per month, everything included, with no extra fees, and keeps a Chicago office at 5107 N Western Ave that answers building emergencies 24/7.',
   },
@@ -71,6 +79,14 @@ export const hoaManagementFaqs: ServiceFAQItem[] = [
   {
     question: 'How is Stellar different from national HOA management firms?',
     answer: 'One dedicated manager instead of a rotating account team, a flat fee instead of percentage-based pricing, a Chicago office that answers its own 24/7 line instead of a national call center, and monthly board-ready financials instead of quarterly boilerplate. That model is why 96% of our client associations stay with us year over year.',
+  },
+  {
+    question: 'How does Stellar support Illinois CICAA (765 ILCS 160) compliance for HOAs?',
+    answer: 'Stellar structures board meeting notices, annual budgets, reserve schedules, and member record archives around the Illinois Common Interest Community Association Act (765 ILCS 160), while consulting your association’s attorney whenever legal advice is required. All operating and reserve funds remain in segregated custodial accounts in the HOA’s name under 225 ILCS 427/55 and 68 Ill. Adm. Code 1445.130.',
+  },
+  {
+    question: 'Which Chicago neighborhoods and suburbs do you serve for HOA management?',
+    answer: 'Stellar serves HOAs, townhome communities, and condominium associations across 55+ Chicago neighborhoods and the North Shore from our office at 5107 N Western Ave #1S, Chicago, IL 60625. Every community receives AppFolio portal access and 24/7 local emergency response.',
   },
   {
     question: 'What should a board look for in Chicago HOA management?',
